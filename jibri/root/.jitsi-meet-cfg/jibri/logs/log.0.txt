@@ -1,0 +1,772 @@
+Jibri 2026-12-27 18:33:06.950 INFO: [1] MainKt.handleCommandLineArgs#188: Jibri run with args [--config, /etc/jitsi/jibri/config.json]
+Jibri 2026-12-27 18:33:07.095 INFO: [1] MainKt.setupLegacyConfig#213: Checking legacy config file /etc/jitsi/jibri/config.json
+Jibri 2026-12-27 18:33:07.101 INFO: [1] MainKt.setupLegacyConfig#216: Legacy config file /etc/jitsi/jibri/config.json doesn't exist
+Jibri 2026-12-27 18:33:08.995 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: checking for value via suppliers:
+  LambdaSupplier: 'JibriConfig::jibriId'
+  ConfigSourceSupplier: key: 'jibri.id', type: 'kotlin.String', source: 'config'
+Jibri 2026-12-27 18:33:08.996 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: LambdaSupplier: Trying to retrieve value via JibriConfig::jibriId
+Jibri 2026-12-27 18:33:09.000 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: failed to find value via LambdaSupplier: 'JibriConfig::jibriId': org.jitsi.metaconfig.ConfigException$UnableToRetrieve$Error: class java.lang.NullPointerException
+Jibri 2026-12-27 18:33:09.001 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Trying to retrieve key 'jibri.id' from source 'config' as type kotlin.String
+Jibri 2026-12-27 18:33:09.065 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Found value jibri-289997698 for key 'jibri.id' from source 'config' as type kotlin.String
+Jibri 2026-12-27 18:33:09.066 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: value found via ConfigSourceSupplier: key: 'jibri.id', type: 'kotlin.String', source: 'config'
+Jibri 2026-12-27 18:33:09.067 INFO: [1] MainKt.main#55: Jibri starting up with id jibri-289997698
+Jibri 2026-12-27 18:33:09.082 FINE: [1] MetricsContainer.registerCounter#160: Counter 'sessions_started' was renamed to 'sessions_started_total' to ensure consistent metric naming.
+Jibri 2026-12-27 18:33:09.086 FINE: [1] MetricsContainer.registerCounter#160: Counter 'sessions_stopped' was renamed to 'sessions_stopped_total' to ensure consistent metric naming.
+Jibri 2026-12-27 18:33:09.086 FINE: [1] MetricsContainer.registerCounter#160: Counter 'errors' was renamed to 'errors_total' to ensure consistent metric naming.
+Jibri 2026-12-27 18:33:09.087 FINE: [1] MetricsContainer.registerCounter#160: Counter 'busy' was renamed to 'busy_total' to ensure consistent metric naming.
+Jibri 2026-12-27 18:33:09.087 FINE: [1] MetricsContainer.registerCounter#160: Counter 'xmpp_connected' was renamed to 'xmpp_connected_total' to ensure consistent metric naming.
+Jibri 2026-12-27 18:33:09.087 FINE: [1] MetricsContainer.registerCounter#160: Counter 'xmpp_reconnecting' was renamed to 'xmpp_reconnecting_total' to ensure consistent metric naming.
+Jibri 2026-12-27 18:33:09.088 FINE: [1] MetricsContainer.registerCounter#160: Counter 'xmpp_reconnection_failed' was renamed to 'xmpp_reconnection_failed_total' to ensure consistent metric naming.
+Jibri 2026-12-27 18:33:09.088 FINE: [1] MetricsContainer.registerCounter#160: Counter 'xmpp_ping_failed' was renamed to 'xmpp_ping_failed_total' to ensure consistent metric naming.
+Jibri 2026-12-27 18:33:09.089 FINE: [1] MetricsContainer.registerCounter#160: Counter 'xmpp_closed' was renamed to 'xmpp_closed_total' to ensure consistent metric naming.
+Jibri 2026-12-27 18:33:09.089 FINE: [1] MetricsContainer.registerCounter#160: Counter 'xmpp_closed_on_error' was renamed to 'xmpp_closed_on_error_total' to ensure consistent metric naming.
+Jibri 2026-12-27 18:33:09.089 FINE: [1] MetricsContainer.registerCounter#160: Counter 'stopped_on_xmpp_closed' was renamed to 'stopped_on_xmpp_closed_total' to ensure consistent metric naming.
+Jibri 2026-12-27 18:33:09.092 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: checking for value via suppliers:
+  LambdaSupplier: 'JibriConfig::enableStatsD'
+  ConfigSourceSupplier: key: 'jibri.stats.enable-stats-d', type: 'kotlin.Boolean', source: 'config'
+Jibri 2026-12-27 18:33:09.092 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: LambdaSupplier: Trying to retrieve value via JibriConfig::enableStatsD
+Jibri 2026-12-27 18:33:09.092 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: failed to find value via LambdaSupplier: 'JibriConfig::enableStatsD': org.jitsi.metaconfig.ConfigException$UnableToRetrieve$Error: class java.lang.NullPointerException
+Jibri 2026-12-27 18:33:09.093 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Trying to retrieve key 'jibri.stats.enable-stats-d' from source 'config' as type kotlin.Boolean
+Jibri 2026-12-27 18:33:09.095 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Found value true for key 'jibri.stats.enable-stats-d' from source 'config' as type kotlin.Boolean
+Jibri 2026-12-27 18:33:09.096 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: value found via ConfigSourceSupplier: key: 'jibri.stats.enable-stats-d', type: 'kotlin.Boolean', source: 'config'
+Jibri 2026-12-27 18:33:09.100 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Trying to retrieve key 'jibri.stats.host' from source 'config' as type kotlin.String
+Jibri 2026-12-27 18:33:09.101 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Found value localhost for key 'jibri.stats.host' from source 'config' as type kotlin.String
+Jibri 2026-12-27 18:33:09.101 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Trying to retrieve key 'jibri.stats.port' from source 'config' as type kotlin.Int
+Jibri 2026-12-27 18:33:09.104 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Found value 8125 for key 'jibri.stats.port' from source 'config' as type kotlin.Int
+Jibri 2026-12-27 18:33:09.143 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: checking for value via suppliers:
+  ConfigSourceSupplier: key: 'jibri.webhook.subscribers', type: 'kotlin.collections.List<kotlin.String>', source: 'config'
+Jibri 2026-12-27 18:33:09.143 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Trying to retrieve key 'jibri.webhook.subscribers' from source 'config' as type kotlin.collections.List<kotlin.String>
+Jibri 2026-12-27 18:33:09.147 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Found value [] for key 'jibri.webhook.subscribers' from source 'config' as type kotlin.collections.List<kotlin.String>
+Jibri 2026-12-27 18:33:09.147 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: value found via ConfigSourceSupplier: key: 'jibri.webhook.subscribers', type: 'kotlin.collections.List<kotlin.String>', source: 'config'
+Jibri 2026-12-27 18:33:09.622 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Trying to retrieve key 'jibri.jwt-info' from source 'config' as type com.typesafe.config.ConfigObject
+Jibri 2026-12-27 18:33:09.638 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Found value SimpleConfigObject({}) for key 'jibri.jwt-info' from source 'config' as type com.typesafe.config.ConfigObject
+Jibri 2026-12-27 18:33:09.639 INFO: [1] JwtInfo$Companion.fromConfig#40: got jwtConfig: {}
+
+Jibri 2026-12-27 18:33:09.640 INFO: [1] JwtInfo$Companion.fromConfig#50: Unable to create JwtInfo: com.typesafe.config.ConfigException$Missing: reference.conf @ jar:file:/opt/jitsi/jibri/jibri.jar!/reference.conf: 160: No configuration setting found for key 'signing-key-path'
+Jibri 2026-12-27 18:33:09.666 FINE: [1] RefreshingProperty.getValue#44: Refreshing property jwt (not yet initialized or expired)...
+Jibri 2026-12-27 18:33:09.890 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Trying to retrieve key 'jibri.api.http.internal-api-host' from source 'config' as type kotlin.String
+Jibri 2026-12-27 18:33:09.891 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Found value 127.0.0.1 for key 'jibri.api.http.internal-api-host' from source 'config' as type kotlin.String
+Jibri 2026-12-27 18:33:09.892 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: checking for value via suppliers:
+  ConfigSourceSupplier: key: 'internal_http_port', type: 'kotlin.Int', source: 'command line args'
+  ConfigSourceSupplier: key: 'jibri.api.http.internal-api-port', type: 'kotlin.Int', source: 'config'
+Jibri 2026-12-27 18:33:09.892 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Trying to retrieve key 'internal_http_port' from source 'command line args' as type kotlin.Int
+Jibri 2026-12-27 18:33:09.893 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: failed to find value via ConfigSourceSupplier: key: 'internal_http_port', type: 'kotlin.Int', source: 'command line args': org.jitsi.metaconfig.ConfigException$UnableToRetrieve$NotFound: not found
+Jibri 2026-12-27 18:33:09.894 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Trying to retrieve key 'jibri.api.http.internal-api-port' from source 'config' as type kotlin.Int
+Jibri 2026-12-27 18:33:09.894 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Found value 3333 for key 'jibri.api.http.internal-api-port' from source 'config' as type kotlin.Int
+Jibri 2026-12-27 18:33:09.894 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: value found via ConfigSourceSupplier: key: 'jibri.api.http.internal-api-port', type: 'kotlin.Int', source: 'config'
+Jibri 2026-12-27 18:33:09.895 INFO: [1] MainKt.main#128: Using 127.0.0.1:3333 for internal HTTP API
+Jibri 2026-12-27 18:33:09.919 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 18:33:10.326 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: checking for value via suppliers:
+  LambdaSupplier: 'JibriConfig::xmppEnvironments'
+  TypeConvertingSupplier: converting value from ConfigSourceSupplier: key: 'jibri.api.xmpp.environments', type: 'kotlin.collections.List<com.typesafe.config.Config>', source: 'config'
+Jibri 2026-12-27 18:33:10.327 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: LambdaSupplier: Trying to retrieve value via JibriConfig::xmppEnvironments
+Jibri 2026-12-27 18:33:10.327 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: failed to find value via LambdaSupplier: 'JibriConfig::xmppEnvironments': org.jitsi.metaconfig.ConfigException$UnableToRetrieve$NotFound: Considering empty XMPP envs list as not found
+Jibri 2026-12-27 18:33:10.327 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Trying to retrieve key 'jibri.api.xmpp.environments' from source 'config' as type kotlin.collections.List<com.typesafe.config.Config>
+Jibri 2026-12-27 18:33:10.330 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Found value [Config(SimpleConfigObject({"base-url":"https://32.197.78.186","call-login":{"domain":"hidden.meet.jitsi","password":"7c37d63c298509a16360917590a15797","username":"recorder"},"control-login":{"domain":"auth.meet.jitsi","password":"a0b2089de69dc2f0d0c58a73566ee1f7","port":"5222","username":"jibri"},"control-muc":{"domain":"internal-muc.meet.jitsi","nickname":"jibri-289997698","room-name":"jibribrewery"},"name":"<no value>-0","strip-from-room-domain":"muc.","trust-all-xmpp-certs":true,"usage-timeout":"0","xmpp-domain":"meet.jitsi","xmpp-server-hosts":["32.197.78.186"]}))] for key 'jibri.api.xmpp.environments' from source 'config' as type kotlin.collections.List<com.typesafe.config.Config>
+Jibri 2026-12-27 18:33:10.343 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: TypeConvertingSupplier: Converted value type from ConfigSourceSupplier: key: 'jibri.api.xmpp.environments', type: 'kotlin.collections.List<com.typesafe.config.Config>', source: 'config' to [XmppEnvironmentConfig(name=<no value>-0, xmppServerHosts=[32.197.78.186], xmppDomain=meet.jitsi, baseUrl=https://32.197.78.186, controlLogin=XmppCredentials(domain=auth.meet.jitsi, port=5222, username=jibri, password=*****), controlMuc=XmppMuc(domain=internal-muc.meet.jitsi, roomName=jibribrewery, nickname=jibri-289997698), sipControlMuc=null, callLogin=XmppCredentials(domain=hidden.meet.jitsi, port=null, username=recorder, password=*****), stripFromRoomDomain=muc., usageTimeoutMins=0, trustAllXmppCerts=true, securityMode=null)]
+Jibri 2026-12-27 18:33:10.344 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: value found via TypeConvertingSupplier: converting value from ConfigSourceSupplier: key: 'jibri.api.xmpp.environments', type: 'kotlin.collections.List<com.typesafe.config.Config>', source: 'config'
+Jibri 2026-12-27 18:33:10.651 INFO: [1] XmppApi.updatePresence#202: Jibri reports its status is now JibriStatus(busyStatus=IDLE, health=OverallHealth(healthStatus=HEALTHY, details={})), publishing presence to connections
+Jibri 2026-12-27 18:33:10.654 FINE: [1] MucClientManager.setPresenceExtension#160: Setting a presence extension: org.jitsi.xmpp.extensions.jibri.JibriStatusPacketExt@476fe690
+Jibri 2026-12-27 18:33:10.663 INFO: [1] XmppApi.start#149: Connecting to xmpp environment '<no value>-0' on 32.197.78.186
+Jibri 2026-12-27 18:33:10.664 INFO: [1] XmppApi.start#167: The trustAllXmppCerts config is enabled for this domain, all XMPP server provided certificates will be accepted
+Jibri 2026-12-27 18:33:10.696 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Trying to retrieve key 'jibri.api.http.external-api-host' from source 'config' as type kotlin.String
+Jibri 2026-12-27 18:33:10.700 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Found value 127.0.0.1 for key 'jibri.api.http.external-api-host' from source 'config' as type kotlin.String
+Jibri 2026-12-27 18:33:10.703 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: checking for value via suppliers:
+  ConfigSourceSupplier: key: 'http_api_port', type: 'kotlin.Int', source: 'command line args'
+  ConfigSourceSupplier: key: 'jibri.api.http.external-api-port', type: 'kotlin.Int', source: 'config'
+Jibri 2026-12-27 18:33:10.706 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Trying to retrieve key 'http_api_port' from source 'command line args' as type kotlin.Int
+Jibri 2026-12-27 18:33:10.706 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: failed to find value via ConfigSourceSupplier: key: 'http_api_port', type: 'kotlin.Int', source: 'command line args': org.jitsi.metaconfig.ConfigException$UnableToRetrieve$NotFound: not found
+Jibri 2026-12-27 18:33:10.706 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Trying to retrieve key 'jibri.api.http.external-api-port' from source 'config' as type kotlin.Int
+Jibri 2026-12-27 18:33:10.707 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Found value 2222 for key 'jibri.api.http.external-api-port' from source 'config' as type kotlin.Int
+Jibri 2026-12-27 18:33:10.709 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: value found via ConfigSourceSupplier: key: 'jibri.api.http.external-api-port', type: 'kotlin.Int', source: 'config'
+Jibri 2026-12-27 18:33:10.709 INFO: [1] MainKt.main#154: Using 127.0.0.1:2222 for HTTP API
+Jibri 2026-12-27 18:33:10.712 INFO: [30] [hostname=32.197.78.186 id=32.197.78.186] MucClient.initializeConnectAndJoin#300: Initializing a new MucClient for [ org.jitsi.xmpp.mucclient.MucClientConfiguration id=32.197.78.186 domain=auth.meet.jitsi hostname=32.197.78.186 port=5222 username=jibri mucs=[jibribrewery@internal-muc.meet.jitsi] mucNickname=jibri-289997698 disableCertificateVerification=true]
+Jibri 2026-12-27 18:33:10.723 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Trying to retrieve key 'jibri.stats.prometheus.enabled' from source 'config' as type kotlin.Boolean
+Jibri 2026-12-27 18:33:10.728 WARNING: [30] MucClient.createXMPPTCPConnectionConfiguration#119: Disabling certificate verification!
+Jibri 2026-12-27 18:33:10.729 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Found value false for key 'jibri.stats.prometheus.enabled' from source 'config' as type kotlin.Boolean
+Jibri 2026-12-27 18:33:10.774 INFO: [30] [hostname=32.197.78.186 id=32.197.78.186] MucClient.initializeConnectAndJoin#401: Dispatching a thread to connect and login.
+Jibri 2026-12-27 18:33:11.048 FINE: [30] JibriMetrics.incrementStatsDCounter#41: Incrementing statsd counter: xmpp-connected:xmpp_server_host:32.197.78.186
+Jibri 2026-12-27 18:33:11.067 INFO: [30] [hostname=32.197.78.186 id=32.197.78.186] MucClient$2.connected#338: Connected. isSmEnabled:false isSmAvailable:false isSmResumptionPossible:false
+Jibri 2026-12-27 18:33:11.068 INFO: [30] [hostname=32.197.78.186 id=32.197.78.186] MucClient.lambda$getConnectAndLoginCallable$8#703: Logging in.
+Jibri 2026-12-27 18:33:11.227 INFO: [30] [hostname=32.197.78.186 id=32.197.78.186] MucClient$2.authenticated#351: Authenticated, resumed=false
+Jibri 2026-12-27 18:33:11.228 FINE: [30] [hostname=32.197.78.186 id=32.197.78.186] MucClient$MucWrapper.resetLastPresenceSent#901: Resetting lastPresenceSent
+Jibri 2026-12-27 18:33:11.259 INFO: [30] [hostname=32.197.78.186 id=32.197.78.186] MucClient$MucWrapper.join#826: Joined MUC: jibribrewery@internal-muc.meet.jitsi
+Jibri 2026-12-27 18:33:11.271 FINE: [43] org.jitsi.xmpp.extensions.DefaultPacketExtensionProvider.parse: Could not find a provider for element busy-status from namespace http://jitsi.org/protocol/jibri
+Jibri 2026-12-27 18:33:11.273 FINE: [43] org.jitsi.xmpp.extensions.DefaultPacketExtensionProvider.parse: Could not find a provider for element health-status from namespace http://jitsi.org/protocol/health
+Jibri 2026-12-27 18:34:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 18:35:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 18:36:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 18:36:19.297 FINE: [44] [hostname=32.197.78.186 id=32.197.78.186] MucClient$3.handleIQRequest#565: Received an IQ with type set: IQ Stanza (jibri http://jitsi.org/protocol/jibri) [to=jibri@auth.meet.jitsi/NJymCIJmdMgy,from=jibribrewery@internal-muc.meet.jitsi/focus,id=amlicmlAYXV0aC5tZWV0LmppdHNpL05KeW1DSUptZE1neQA0OEFMSi02MABhTAG0WKiETg==,type=set,]
+Jibri 2026-12-27 18:36:19.298 INFO: [44] XmppApi.handleJibriIq#229: Received JibriIq action=start mode=file room=testing@muc.meet.jitsi session=151da995-e6ff-4843-a780-13136d3166db from environment [MucClient id=32.197.78.186 hostname=32.197.78.186]
+Jibri 2026-12-27 18:36:19.300 INFO: [44] XmppApi.handleStartJibriIq#264: Received start request, starting service
+Jibri 2026-12-27 18:36:19.460 INFO: [44] XmppApi.handleStartService#378: Parsed call url info: CallUrlInfo(baseUrl='https://32.197.78.186', callName='testing', urlParams=empty)
+Jibri 2026-12-27 18:36:19.461 INFO: [44] JibriManager.startFileRecording#128: Starting a file recording, sessionId=151da995-e6ff-4843-a780-13136d3166db, call=CallParams(callUrlInfo=CallUrlInfo(baseUrl='https://32.197.78.186', callName='testing', urlParams=empty), email='', passcode=null, callStatsUsernameOverride=, displayName=)
+Jibri 2026-12-27 18:36:19.478 FINE: [44] [session_id=151da995-e6ff-4843-a780-13136d3166db] FfmpegCapturer.<init>#76: Detected OS: LINUX
+Jibri 2026-12-27 18:36:19.482 FINE: [44] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Trying to retrieve key 'jibri.call-status-checks.default-call-empty-timeout' from source 'config' as type java.time.Duration
+Jibri 2026-12-27 18:36:19.484 FINE: [44] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Found value PT30S for key 'jibri.call-status-checks.default-call-empty-timeout' from source 'config' as type java.time.Duration
+Jibri 2026-12-27 18:36:19.497 FINE: [44] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Trying to retrieve key 'jibri.chrome.flags' from source 'config' as type kotlin.collections.List<kotlin.String>
+Jibri 2026-12-27 18:36:19.497 FINE: [44] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Found value [--use-fake-ui-for-media-stream, --start-maximized, --kiosk, --enabled, --autoplay-policy=no-user-gesture-required, --ignore-certificate-errors] for key 'jibri.chrome.flags' from source 'config' as type kotlin.collections.List<kotlin.String>
+Jibri 2026-12-27 18:36:20.745 WARNING: [44] org.openqa.selenium.devtools.CdpVersionFinder.findNearestMatch: Unable to find CDP implementation matching {0}
+Jibri 2026-12-27 18:36:20.746 WARNING: [44] org.openqa.selenium.chromium.ChromiumDriver.lambda$new$3: Unable to find version of CDP to use for 143.0.7499.40. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.43.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Jibri 2026-12-27 18:36:20.757 FINE: [44] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: checking for value via suppliers:
+  LambdaSupplier: 'JibriConfig::recordingDirectory'
+  ConfigSourceSupplier: key: 'jibri.recording.recordings-directory', type: 'kotlin.String', source: 'config'
+Jibri 2026-12-27 18:36:20.758 FINE: [44] MainKt$setupMetaconfigLogger$1.debug#234: LambdaSupplier: Trying to retrieve value via JibriConfig::recordingDirectory
+Jibri 2026-12-27 18:36:20.758 FINE: [44] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: failed to find value via LambdaSupplier: 'JibriConfig::recordingDirectory': org.jitsi.metaconfig.ConfigException$UnableToRetrieve$Error: class java.lang.NullPointerException
+Jibri 2026-12-27 18:36:20.758 FINE: [44] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Trying to retrieve key 'jibri.recording.recordings-directory' from source 'config' as type kotlin.String
+Jibri 2026-12-27 18:36:20.759 FINE: [44] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Found value /config/recordings for key 'jibri.recording.recordings-directory' from source 'config' as type kotlin.String
+Jibri 2026-12-27 18:36:20.759 FINE: [44] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: value found via ConfigSourceSupplier: key: 'jibri.recording.recordings-directory', type: 'kotlin.String', source: 'config'
+Jibri 2026-12-27 18:36:20.760 FINE: [44] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: checking for value via suppliers:
+  LambdaSupplier: 'JibriConfig::finalizeRecordingScriptPath'
+  ConfigSourceSupplier: key: 'jibri.recording.finalize-script', type: 'kotlin.String', source: 'config'
+Jibri 2026-12-27 18:36:20.761 FINE: [44] MainKt$setupMetaconfigLogger$1.debug#234: LambdaSupplier: Trying to retrieve value via JibriConfig::finalizeRecordingScriptPath
+Jibri 2026-12-27 18:36:20.761 FINE: [44] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: failed to find value via LambdaSupplier: 'JibriConfig::finalizeRecordingScriptPath': org.jitsi.metaconfig.ConfigException$UnableToRetrieve$Error: class java.lang.NullPointerException
+Jibri 2026-12-27 18:36:20.762 FINE: [44] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Trying to retrieve key 'jibri.recording.finalize-script' from source 'config' as type kotlin.String
+Jibri 2026-12-27 18:36:20.762 FINE: [44] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Found value /path/to/finalize for key 'jibri.recording.finalize-script' from source 'config' as type kotlin.String
+Jibri 2026-12-27 18:36:20.763 FINE: [44] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: value found via ConfigSourceSupplier: key: 'jibri.recording.finalize-script', type: 'kotlin.String', source: 'config'
+Jibri 2026-12-27 18:36:20.763 INFO: [44] [session_id=151da995-e6ff-4843-a780-13136d3166db] FileRecordingJibriService.<init>#142: Writing recording to /config/recordings/151da995-e6ff-4843-a780-13136d3166db, finalize script path /path/to/finalize
+Jibri 2026-12-27 18:36:20.770 FINE: [44] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Trying to retrieve key 'jibri.ffmpeg.recording-extension' from source 'config' as type kotlin.String
+Jibri 2026-12-27 18:36:20.772 FINE: [44] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Found value mp4 for key 'jibri.ffmpeg.recording-extension' from source 'config' as type kotlin.String
+Jibri 2026-12-27 18:36:20.775 FINE: [44] JibriMetrics.incrementStatsDCounter#41: Incrementing statsd counter: start:recording
+Jibri 2026-12-27 18:36:20.777 INFO: [44] JibriStatusManager$special$$inlined$observable$1.afterChange#75: Busy status has changed: IDLE -> BUSY
+Jibri 2026-12-27 18:36:20.778 FINE: [44] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 18:36:20.778 INFO: [44] XmppApi.updatePresence#202: Jibri reports its status is now JibriStatus(busyStatus=BUSY, health=OverallHealth(healthStatus=HEALTHY, details={})), publishing presence to connections
+Jibri 2026-12-27 18:36:20.779 FINE: [44] MucClientManager.setPresenceExtension#160: Setting a presence extension: org.jitsi.xmpp.extensions.jibri.JibriStatusPacketExt@1ffbe0f1
+Jibri 2026-12-27 18:36:20.780 FINE: [44] MucClientManager.saveExtension#185: Replacing presence extension: org.jitsi.xmpp.extensions.jibri.JibriStatusPacketExt@476fe690
+Jibri 2026-12-27 18:36:20.784 INFO: [44] XmppApi.handleStartJibriIq#277: Sending 'pending' response to start IQ
+Jibri 2026-12-27 18:36:20.784 FINE: [43] org.jitsi.xmpp.extensions.DefaultPacketExtensionProvider.parse: Could not find a provider for element busy-status from namespace http://jitsi.org/protocol/jibri
+Jibri 2026-12-27 18:36:20.786 FINE: [43] org.jitsi.xmpp.extensions.DefaultPacketExtensionProvider.parse: Could not find a provider for element health-status from namespace http://jitsi.org/protocol/health
+Jibri 2026-12-27 18:36:20.804 INFO: [71] AbstractPageObject.visit#33: Visiting url CallUrlInfo(baseUrl='https://32.197.78.186', callName='testing', urlParams=not-empty)
+Jibri 2026-12-27 18:36:21.605 INFO: [71] AbstractPageObject.visit#39: Waited 798.778175ms for driver to load page
+Jibri 2026-12-27 18:36:22.026 FINE: [71] CallPage.visit$lambda$0$0#60: Not joined yet: Cannot read properties of undefined (reading 'isJoined')
+Jibri 2026-12-27 18:36:22.539 INFO: [71] CallPage.visit#73: Waited 930.708231ms to join the conference
+Jibri 2026-12-27 18:36:22.540 INFO: [71] [session_id=151da995-e6ff-4843-a780-13136d3166db] EmptyCallStatusCheck.<init>#26: Starting empty call check with a timeout of PT30S
+Jibri 2026-12-27 18:36:22.560 INFO: [71] [session_id=151da995-e6ff-4843-a780-13136d3166db] JibriSelenium.onSeleniumStateChange#216: Transitioning from state Starting up to Running
+Jibri 2026-12-27 18:36:22.561 INFO: [71] [session_id=151da995-e6ff-4843-a780-13136d3166db] FileRecordingJibriService.start$lambda$0#178: Selenium joined the call, starting the capturer
+Jibri 2026-12-27 18:36:22.585 FINE: [71] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Trying to retrieve key 'jibri.ffmpeg.command-linux-recording' from source 'config' as type kotlin.collections.List<kotlin.String>
+Jibri 2026-12-27 18:36:22.586 FINE: [71] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Found value [ffmpeg, -y, -v, info, -f, x11grab, -draw_mouse, 0, -r, 30, -s, 1280x720, -thread_queue_size, 4096, -i, :0.0+0,0, -f, pulse, -thread_queue_size, 4096, -i, default, -acodec, aac, -strict, -2, -ar, 44100, -b:a, 128k, -af, aresample=async=1, -c:v, libx264, -pix_fmt, yuv420p, -r, 30, -crf, 25, -preset, ultrafast, -profile:v, main, -level, 3.1, -timestamp, now, -f, mp4] for key 'jibri.ffmpeg.command-linux-recording' from source 'config' as type kotlin.collections.List<kotlin.String>
+Jibri 2026-12-27 18:36:22.587 INFO: [71] [session_id=151da995-e6ff-4843-a780-13136d3166db] JibriSubprocess.launch#46: Starting ffmpeg with: [ffmpeg, -y, -v, info, -f, x11grab, -draw_mouse, 0, -r, 30, -s, 1280x720, -thread_queue_size, 4096, -i, :0.0+0,0, -f, pulse, -thread_queue_size, 4096, -i, default, -acodec, aac, -strict, -2, -ar, 44100, -b:a, 128k, -af, aresample=async=1, -c:v, libx264, -pix_fmt, yuv420p, -r, 30, -crf, 25, -preset, ultrafast, -profile:v, main, -level, 3.1, -timestamp, now, -f, mp4, /config/recordings/151da995-e6ff-4843-a780-13136d3166db/testing_2026-12-27-18-36-20.mp4]
+Jibri 2026-12-27 18:36:24.246 INFO: [74] [session_id=151da995-e6ff-4843-a780-13136d3166db] FfmpegCapturer.onFfmpegStateMachineStateChange#130: Ffmpeg capturer transitioning from state Starting up to Running
+Jibri 2026-12-27 18:36:24.249 INFO: [74] [session_id=151da995-e6ff-4843-a780-13136d3166db] StatefulJibriService.onServiceStateChange#39: File recording service transitioning from state Starting up to Running
+Jibri 2026-12-27 18:36:24.250 INFO: [74] XmppApi.createServiceStatusHandler$lambda$0#330: Current service started up successfully, sending on iq status=on
+Jibri 2026-12-27 18:36:28.678 FINE: [46] [hostname=32.197.78.186 id=32.197.78.186] MucClient$3.handleIQRequest#565: Received an IQ with type set: IQ Stanza (jibri http://jitsi.org/protocol/jibri) [to=jibri@auth.meet.jitsi/NJymCIJmdMgy,from=jibribrewery@internal-muc.meet.jitsi/focus,id=amlicmlAYXV0aC5tZWV0LmppdHNpL05KeW1DSUptZE1neQA0OEFMSi03NQDHkfPDlTUc1Q==,type=set,]
+Jibri 2026-12-27 18:36:28.678 INFO: [46] XmppApi.handleJibriIq#229: Received JibriIq action=stop mode=undefined room=null session=151da995-e6ff-4843-a780-13136d3166db from environment [MucClient id=32.197.78.186 hostname=32.197.78.186]
+Jibri 2026-12-27 18:36:28.679 FINE: [46] JibriMetrics.incrementStatsDCounter#41: Incrementing statsd counter: stop:recording
+Jibri 2026-12-27 18:36:28.679 INFO: [46] JibriManager.stopService#253: Stopping the current service
+Jibri 2026-12-27 18:36:28.679 INFO: [46] [session_id=151da995-e6ff-4843-a780-13136d3166db] FileRecordingJibriService.stop#192: Stopping capturer
+Jibri 2026-12-27 18:36:28.679 INFO: [46] [session_id=151da995-e6ff-4843-a780-13136d3166db] JibriSubprocess.stop#91: Stopping ffmpeg process
+Jibri 2026-12-27 18:36:28.772 INFO: [74] [session_id=151da995-e6ff-4843-a780-13136d3166db] FfmpegCapturer.onFfmpegStateMachineStateChange#130: Ffmpeg capturer transitioning from state Running to Finished
+Jibri 2026-12-27 18:36:28.773 INFO: [46] [session_id=151da995-e6ff-4843-a780-13136d3166db] JibriSubprocess.stop#105: ffmpeg exited with value 255
+Jibri 2026-12-27 18:36:28.773 INFO: [46] [session_id=151da995-e6ff-4843-a780-13136d3166db] FileRecordingJibriService.stop#194: Quitting selenium
+Jibri 2026-12-27 18:36:28.774 INFO: [74] [session_id=151da995-e6ff-4843-a780-13136d3166db] StatefulJibriService.onServiceStateChange#39: File recording service transitioning from state Running to Finished
+Jibri 2026-12-27 18:36:28.774 INFO: [74] XmppApi.createServiceStatusHandler$lambda$0#323: Current service finished, sending off iq status=off
+Jibri 2026-12-27 18:36:28.791 INFO: [46] [session_id=151da995-e6ff-4843-a780-13136d3166db] FileRecordingJibriService.stop#221: Participants in this recording: []
+Jibri 2026-12-27 18:36:28.827 INFO: [46] [session_id=151da995-e6ff-4843-a780-13136d3166db] JibriSelenium.leaveCallAndQuitBrowser#402: Leaving call and quitting browser
+Jibri 2026-12-27 18:36:28.827 INFO: [46] [session_id=151da995-e6ff-4843-a780-13136d3166db] JibriSelenium.leaveCallAndQuitBrowser#405: Recurring call status checks cancelled
+Jibri 2026-12-27 18:36:28.885 INFO: [46] [session_id=151da995-e6ff-4843-a780-13136d3166db] JibriSelenium.leaveCallAndQuitBrowser#411: Got 384 log entries for type driver
+Jibri 2026-12-27 18:36:28.935 INFO: [46] [session_id=151da995-e6ff-4843-a780-13136d3166db] JibriSelenium.leaveCallAndQuitBrowser#411: Got 9 log entries for type browser
+Jibri 2026-12-27 18:36:28.936 INFO: [46] [session_id=151da995-e6ff-4843-a780-13136d3166db] JibriSelenium.leaveCallAndQuitBrowser#420: Leaving web call
+Jibri 2026-12-27 18:36:29.042 INFO: [46] [session_id=151da995-e6ff-4843-a780-13136d3166db] JibriSelenium.leaveCallAndQuitBrowser#427: Quitting chrome driver
+Jibri 2026-12-27 18:36:29.120 INFO: [46] [session_id=151da995-e6ff-4843-a780-13136d3166db] JibriSelenium.leaveCallAndQuitBrowser#429: Chrome driver quit
+Jibri 2026-12-27 18:36:29.120 INFO: [46] [session_id=151da995-e6ff-4843-a780-13136d3166db] FileRecordingJibriService.stop#242: Finalizing the recording
+Jibri 2026-12-27 18:36:29.120 INFO: [46] JibriServiceFinalizeCommandRunner.doFinalize#44: Finalizing the jibri service operation using command [/path/to/finalize, /config/recordings/151da995-e6ff-4843-a780-13136d3166db]
+Jibri 2026-12-27 18:36:29.121 SEVERE: [46] JibriServiceFinalizeCommandRunner.doFinalize#63: Failed to run finalize script
+java.io.IOException: Cannot run program "/path/to/finalize": error=2, No such file or directory
+	at java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1143)
+	at java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1073)
+	at org.jitsi.jibri.util.ProcessWrapper._init_$lambda$0(ProcessWrapper.kt:45)
+	at org.jitsi.jibri.util.ProcessWrapper.start(ProcessWrapper.kt:90)
+	at org.jitsi.jibri.service.impl.JibriServiceFinalizeCommandRunner.doFinalize(JibriServiceFinalizeCommandRunner.kt:47)
+	at org.jitsi.jibri.service.impl.FileRecordingJibriService.stop(FileRecordingJibriService.kt:243)
+	at org.jitsi.jibri.JibriManager.stopService(JibriManager.kt:256)
+	at org.jitsi.jibri.api.xmpp.XmppApi.handleStopJibriIq(XmppApi.kt:346)
+	at org.jitsi.jibri.api.xmpp.XmppApi.handleJibriIq(XmppApi.kt:240)
+	at org.jitsi.jibri.api.xmpp.XmppApi.handleIq(XmppApi.kt:218)
+	at org.jitsi.xmpp.mucclient.MucClient.handleIq(MucClient.java:603)
+	at org.jitsi.xmpp.mucclient.MucClient$3.handleIQRequest(MucClient.java:566)
+	at org.jivesoftware.smack.AbstractXMPPConnection$3.run(AbstractXMPPConnection.java:1567)
+	at org.jivesoftware.smack.AbstractXMPPConnection$10.run(AbstractXMPPConnection.java:2156)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: java.io.IOException: error=2, No such file or directory
+	at java.base/java.lang.ProcessImpl.forkAndExec(Native Method)
+	at java.base/java.lang.ProcessImpl.<init>(ProcessImpl.java:314)
+	at java.base/java.lang.ProcessImpl.start(ProcessImpl.java:244)
+	at java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1110)
+	... 16 more
+Jibri 2026-12-27 18:36:29.123 FINE: [46] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: checking for value via suppliers:
+  LambdaSupplier: 'JibriConfig::singleUseMode'
+  ConfigSourceSupplier: key: 'jibri.single-use-mode', type: 'kotlin.Boolean', source: 'config'
+Jibri 2026-12-27 18:36:29.123 FINE: [46] MainKt$setupMetaconfigLogger$1.debug#234: LambdaSupplier: Trying to retrieve value via JibriConfig::singleUseMode
+Jibri 2026-12-27 18:36:29.123 FINE: [46] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: failed to find value via LambdaSupplier: 'JibriConfig::singleUseMode': org.jitsi.metaconfig.ConfigException$UnableToRetrieve$Error: class java.lang.NullPointerException
+Jibri 2026-12-27 18:36:29.124 FINE: [46] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Trying to retrieve key 'jibri.single-use-mode' from source 'config' as type kotlin.Boolean
+Jibri 2026-12-27 18:36:29.124 FINE: [46] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Found value false for key 'jibri.single-use-mode' from source 'config' as type kotlin.Boolean
+Jibri 2026-12-27 18:36:29.124 FINE: [46] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: value found via ConfigSourceSupplier: key: 'jibri.single-use-mode', type: 'kotlin.Boolean', source: 'config'
+Jibri 2026-12-27 18:36:29.124 INFO: [46] JibriStatusManager$special$$inlined$observable$1.afterChange#75: Busy status has changed: BUSY -> IDLE
+Jibri 2026-12-27 18:36:29.124 FINE: [46] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 18:36:29.125 INFO: [46] XmppApi.updatePresence#202: Jibri reports its status is now JibriStatus(busyStatus=IDLE, health=OverallHealth(healthStatus=HEALTHY, details={})), publishing presence to connections
+Jibri 2026-12-27 18:36:29.125 FINE: [46] MucClientManager.setPresenceExtension#160: Setting a presence extension: org.jitsi.xmpp.extensions.jibri.JibriStatusPacketExt@61973993
+Jibri 2026-12-27 18:36:29.125 FINE: [46] MucClientManager.saveExtension#185: Replacing presence extension: org.jitsi.xmpp.extensions.jibri.JibriStatusPacketExt@1ffbe0f1
+Jibri 2026-12-27 18:36:29.125 INFO: [74] JibriManager.stopService#249: No service active, ignoring stop
+Jibri 2026-12-27 18:36:29.127 FINE: [43] org.jitsi.xmpp.extensions.DefaultPacketExtensionProvider.parse: Could not find a provider for element busy-status from namespace http://jitsi.org/protocol/jibri
+Jibri 2026-12-27 18:36:29.128 FINE: [43] org.jitsi.xmpp.extensions.DefaultPacketExtensionProvider.parse: Could not find a provider for element health-status from namespace http://jitsi.org/protocol/health
+Jibri 2026-12-27 18:37:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 18:37:16.116 FINE: [79] [hostname=32.197.78.186 id=32.197.78.186] MucClient$3.handleIQRequest#565: Received an IQ with type set: IQ Stanza (jibri http://jitsi.org/protocol/jibri) [to=jibri@auth.meet.jitsi/NJymCIJmdMgy,from=jibribrewery@internal-muc.meet.jitsi/focus,id=amlicmlAYXV0aC5tZWV0LmppdHNpL05KeW1DSUptZE1neQA0OEFMSi05MQBB50zLlxovAw==,type=set,]
+Jibri 2026-12-27 18:37:16.117 INFO: [79] XmppApi.handleJibriIq#229: Received JibriIq action=start mode=file room=testing@muc.meet.jitsi session=30558d01-937f-498c-b91b-32863d62a41c from environment [MucClient id=32.197.78.186 hostname=32.197.78.186]
+Jibri 2026-12-27 18:37:16.117 INFO: [79] XmppApi.handleStartJibriIq#264: Received start request, starting service
+Jibri 2026-12-27 18:37:16.120 INFO: [79] XmppApi.handleStartService#378: Parsed call url info: CallUrlInfo(baseUrl='https://32.197.78.186', callName='testing', urlParams=empty)
+Jibri 2026-12-27 18:37:16.120 INFO: [79] JibriManager.startFileRecording#128: Starting a file recording, sessionId=30558d01-937f-498c-b91b-32863d62a41c, call=CallParams(callUrlInfo=CallUrlInfo(baseUrl='https://32.197.78.186', callName='testing', urlParams=empty), email='', passcode=null, callStatsUsernameOverride=, displayName=)
+Jibri 2026-12-27 18:37:16.121 FINE: [79] [session_id=30558d01-937f-498c-b91b-32863d62a41c] FfmpegCapturer.<init>#76: Detected OS: LINUX
+Jibri 2026-12-27 18:37:16.121 FINE: [79] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Trying to retrieve key 'jibri.chrome.flags' from source 'config' as type kotlin.collections.List<kotlin.String>
+Jibri 2026-12-27 18:37:16.122 FINE: [79] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Found value [--use-fake-ui-for-media-stream, --start-maximized, --kiosk, --enabled, --autoplay-policy=no-user-gesture-required, --ignore-certificate-errors] for key 'jibri.chrome.flags' from source 'config' as type kotlin.collections.List<kotlin.String>
+Jibri 2026-12-27 18:37:16.552 WARNING: [79] org.openqa.selenium.devtools.CdpVersionFinder.findNearestMatch: Unable to find CDP implementation matching {0}
+Jibri 2026-12-27 18:37:16.555 WARNING: [79] org.openqa.selenium.chromium.ChromiumDriver.lambda$new$3: Unable to find version of CDP to use for 143.0.7499.40. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.43.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Jibri 2026-12-27 18:37:16.564 FINE: [79] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: checking for value via suppliers:
+  LambdaSupplier: 'JibriConfig::recordingDirectory'
+  ConfigSourceSupplier: key: 'jibri.recording.recordings-directory', type: 'kotlin.String', source: 'config'
+Jibri 2026-12-27 18:37:16.566 FINE: [79] MainKt$setupMetaconfigLogger$1.debug#234: LambdaSupplier: Trying to retrieve value via JibriConfig::recordingDirectory
+Jibri 2026-12-27 18:37:16.566 FINE: [79] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: failed to find value via LambdaSupplier: 'JibriConfig::recordingDirectory': org.jitsi.metaconfig.ConfigException$UnableToRetrieve$Error: class java.lang.NullPointerException
+Jibri 2026-12-27 18:37:16.566 FINE: [79] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Trying to retrieve key 'jibri.recording.recordings-directory' from source 'config' as type kotlin.String
+Jibri 2026-12-27 18:37:16.567 FINE: [79] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Found value /config/recordings for key 'jibri.recording.recordings-directory' from source 'config' as type kotlin.String
+Jibri 2026-12-27 18:37:16.570 FINE: [79] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: value found via ConfigSourceSupplier: key: 'jibri.recording.recordings-directory', type: 'kotlin.String', source: 'config'
+Jibri 2026-12-27 18:37:16.570 FINE: [79] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: checking for value via suppliers:
+  LambdaSupplier: 'JibriConfig::finalizeRecordingScriptPath'
+  ConfigSourceSupplier: key: 'jibri.recording.finalize-script', type: 'kotlin.String', source: 'config'
+Jibri 2026-12-27 18:37:16.571 FINE: [79] MainKt$setupMetaconfigLogger$1.debug#234: LambdaSupplier: Trying to retrieve value via JibriConfig::finalizeRecordingScriptPath
+Jibri 2026-12-27 18:37:16.571 FINE: [79] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: failed to find value via LambdaSupplier: 'JibriConfig::finalizeRecordingScriptPath': org.jitsi.metaconfig.ConfigException$UnableToRetrieve$Error: class java.lang.NullPointerException
+Jibri 2026-12-27 18:37:16.572 FINE: [79] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Trying to retrieve key 'jibri.recording.finalize-script' from source 'config' as type kotlin.String
+Jibri 2026-12-27 18:37:16.573 FINE: [79] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Found value /path/to/finalize for key 'jibri.recording.finalize-script' from source 'config' as type kotlin.String
+Jibri 2026-12-27 18:37:16.574 FINE: [79] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: value found via ConfigSourceSupplier: key: 'jibri.recording.finalize-script', type: 'kotlin.String', source: 'config'
+Jibri 2026-12-27 18:37:16.574 INFO: [79] [session_id=30558d01-937f-498c-b91b-32863d62a41c] FileRecordingJibriService.<init>#142: Writing recording to /config/recordings/30558d01-937f-498c-b91b-32863d62a41c, finalize script path /path/to/finalize
+Jibri 2026-12-27 18:37:16.574 FINE: [79] JibriMetrics.incrementStatsDCounter#41: Incrementing statsd counter: start:recording
+Jibri 2026-12-27 18:37:16.575 INFO: [79] JibriStatusManager$special$$inlined$observable$1.afterChange#75: Busy status has changed: IDLE -> BUSY
+Jibri 2026-12-27 18:37:16.576 FINE: [79] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 18:37:16.576 INFO: [79] XmppApi.updatePresence#202: Jibri reports its status is now JibriStatus(busyStatus=BUSY, health=OverallHealth(healthStatus=HEALTHY, details={})), publishing presence to connections
+Jibri 2026-12-27 18:37:16.576 FINE: [79] MucClientManager.setPresenceExtension#160: Setting a presence extension: org.jitsi.xmpp.extensions.jibri.JibriStatusPacketExt@39a788bb
+Jibri 2026-12-27 18:37:16.576 FINE: [79] MucClientManager.saveExtension#185: Replacing presence extension: org.jitsi.xmpp.extensions.jibri.JibriStatusPacketExt@61973993
+Jibri 2026-12-27 18:37:16.578 INFO: [79] XmppApi.handleStartJibriIq#277: Sending 'pending' response to start IQ
+Jibri 2026-12-27 18:37:16.581 FINE: [43] org.jitsi.xmpp.extensions.DefaultPacketExtensionProvider.parse: Could not find a provider for element busy-status from namespace http://jitsi.org/protocol/jibri
+Jibri 2026-12-27 18:37:16.583 INFO: [75] AbstractPageObject.visit#33: Visiting url CallUrlInfo(baseUrl='https://32.197.78.186', callName='testing', urlParams=not-empty)
+Jibri 2026-12-27 18:37:16.583 FINE: [43] org.jitsi.xmpp.extensions.DefaultPacketExtensionProvider.parse: Could not find a provider for element health-status from namespace http://jitsi.org/protocol/health
+Jibri 2026-12-27 18:37:17.250 INFO: [75] AbstractPageObject.visit#39: Waited 666.470512ms for driver to load page
+Jibri 2026-12-27 18:37:17.593 FINE: [75] CallPage.visit$lambda$0$0#60: Not joined yet: Cannot read properties of undefined (reading 'isJoined')
+Jibri 2026-12-27 18:37:18.136 INFO: [75] CallPage.visit#73: Waited 886.196651ms to join the conference
+Jibri 2026-12-27 18:37:18.138 INFO: [75] [session_id=30558d01-937f-498c-b91b-32863d62a41c] EmptyCallStatusCheck.<init>#26: Starting empty call check with a timeout of PT30S
+Jibri 2026-12-27 18:37:18.148 INFO: [75] [session_id=30558d01-937f-498c-b91b-32863d62a41c] JibriSelenium.onSeleniumStateChange#216: Transitioning from state Starting up to Running
+Jibri 2026-12-27 18:37:18.148 INFO: [75] [session_id=30558d01-937f-498c-b91b-32863d62a41c] FileRecordingJibriService.start$lambda$0#178: Selenium joined the call, starting the capturer
+Jibri 2026-12-27 18:37:18.171 INFO: [75] [session_id=30558d01-937f-498c-b91b-32863d62a41c] JibriSubprocess.launch#46: Starting ffmpeg with: [ffmpeg, -y, -v, info, -f, x11grab, -draw_mouse, 0, -r, 30, -s, 1280x720, -thread_queue_size, 4096, -i, :0.0+0,0, -f, pulse, -thread_queue_size, 4096, -i, default, -acodec, aac, -strict, -2, -ar, 44100, -b:a, 128k, -af, aresample=async=1, -c:v, libx264, -pix_fmt, yuv420p, -r, 30, -crf, 25, -preset, ultrafast, -profile:v, main, -level, 3.1, -timestamp, now, -f, mp4, /config/recordings/30558d01-937f-498c-b91b-32863d62a41c/testing_2026-12-27-18-37-16.mp4]
+Jibri 2026-12-27 18:37:19.797 INFO: [70] [session_id=30558d01-937f-498c-b91b-32863d62a41c] FfmpegCapturer.onFfmpegStateMachineStateChange#130: Ffmpeg capturer transitioning from state Starting up to Running
+Jibri 2026-12-27 18:37:19.797 INFO: [70] [session_id=30558d01-937f-498c-b91b-32863d62a41c] StatefulJibriService.onServiceStateChange#39: File recording service transitioning from state Starting up to Running
+Jibri 2026-12-27 18:37:19.797 INFO: [70] XmppApi.createServiceStatusHandler$lambda$0#330: Current service started up successfully, sending on iq status=on
+Jibri 2026-12-27 18:37:33.208 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=0, upload=0}, download=0, upload=0, video={download=0, upload=0}}, num participants: 1, numMutedParticipants: 0, numJigasis: 0, numHiddenParticipants: 0, all clients muted? false
+Jibri 2026-12-27 18:37:33.209 FINE: [15] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Trying to retrieve key 'jibri.call-status-checks.all-muted-timeout' from source 'config' as type java.time.Duration
+Jibri 2026-12-27 18:37:33.210 FINE: [15] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Found value PT10M for key 'jibri.call-status-checks.all-muted-timeout' from source 'config' as type java.time.Duration
+Jibri 2026-12-27 18:37:33.210 FINE: [15] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Trying to retrieve key 'jibri.call-status-checks.no-media-timeout' from source 'config' as type java.time.Duration
+Jibri 2026-12-27 18:37:33.214 FINE: [15] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Found value PT3M for key 'jibri.call-status-checks.no-media-timeout' from source 'config' as type java.time.Duration
+Jibri 2026-12-27 18:37:48.175 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=31, upload=0}, download=190, upload=0, video={download=159, upload=0}}, num participants: 1, numMutedParticipants: 0, numJigasis: 0, numHiddenParticipants: 0, all clients muted? false
+Jibri 2026-12-27 18:38:03.172 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=33, upload=0}, download=143, upload=0, video={download=110, upload=0}}, num participants: 1, numMutedParticipants: 0, numJigasis: 0, numHiddenParticipants: 0, all clients muted? false
+Jibri 2026-12-27 18:38:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 18:38:18.178 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=32, upload=0}, download=266, upload=0, video={download=234, upload=0}}, num participants: 1, numMutedParticipants: 0, numJigasis: 0, numHiddenParticipants: 0, all clients muted? false
+Jibri 2026-12-27 18:38:33.180 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=32, upload=0}, download=526, upload=0, video={download=494, upload=0}}, num participants: 1, numMutedParticipants: 0, numJigasis: 0, numHiddenParticipants: 0, all clients muted? false
+Jibri 2026-12-27 18:38:48.171 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=19, upload=0}, download=188, upload=0, video={download=169, upload=0}}, num participants: 1, numMutedParticipants: 1, numJigasis: 0, numHiddenParticipants: 0, all clients muted? true
+Jibri 2026-12-27 18:39:03.176 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=0, upload=0}, download=0, upload=0, video={download=0, upload=0}}, num participants: 1, numMutedParticipants: 1, numJigasis: 0, numHiddenParticipants: 0, all clients muted? true
+Jibri 2026-12-27 18:39:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 18:39:18.178 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=0, upload=0}, download=0, upload=0, video={download=0, upload=0}}, num participants: 1, numMutedParticipants: 1, numJigasis: 0, numHiddenParticipants: 0, all clients muted? true
+Jibri 2026-12-27 18:39:33.170 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=0, upload=0}, download=0, upload=0, video={download=0, upload=0}}, num participants: 1, numMutedParticipants: 1, numJigasis: 0, numHiddenParticipants: 0, all clients muted? true
+Jibri 2026-12-27 18:39:48.173 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=0, upload=0}, download=0, upload=0, video={download=0, upload=0}}, num participants: 1, numMutedParticipants: 1, numJigasis: 0, numHiddenParticipants: 0, all clients muted? true
+Jibri 2026-12-27 18:40:03.170 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=0, upload=0}, download=0, upload=0, video={download=0, upload=0}}, num participants: 1, numMutedParticipants: 1, numJigasis: 0, numHiddenParticipants: 0, all clients muted? true
+Jibri 2026-12-27 18:40:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 18:40:18.170 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=0, upload=0}, download=0, upload=0, video={download=0, upload=0}}, num participants: 1, numMutedParticipants: 1, numJigasis: 0, numHiddenParticipants: 0, all clients muted? true
+Jibri 2026-12-27 18:40:33.173 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=0, upload=0}, download=0, upload=0, video={download=0, upload=0}}, num participants: 1, numMutedParticipants: 1, numJigasis: 0, numHiddenParticipants: 0, all clients muted? true
+Jibri 2026-12-27 18:40:48.172 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=0, upload=0}, download=0, upload=0, video={download=0, upload=0}}, num participants: 1, numMutedParticipants: 1, numJigasis: 0, numHiddenParticipants: 0, all clients muted? true
+Jibri 2026-12-27 18:41:03.169 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=0, upload=0}, download=0, upload=0, video={download=0, upload=0}}, num participants: 1, numMutedParticipants: 1, numJigasis: 0, numHiddenParticipants: 0, all clients muted? true
+Jibri 2026-12-27 18:41:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 18:41:18.165 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=0, upload=0}, download=0, upload=0, video={download=0, upload=0}}, num participants: 1, numMutedParticipants: 1, numJigasis: 0, numHiddenParticipants: 0, all clients muted? true
+Jibri 2026-12-27 18:41:33.173 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=0, upload=0}, download=0, upload=0, video={download=0, upload=0}}, num participants: 1, numMutedParticipants: 1, numJigasis: 0, numHiddenParticipants: 0, all clients muted? true
+Jibri 2026-12-27 18:41:48.169 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=0, upload=0}, download=0, upload=0, video={download=0, upload=0}}, num participants: 1, numMutedParticipants: 1, numJigasis: 0, numHiddenParticipants: 0, all clients muted? true
+Jibri 2026-12-27 18:42:03.174 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=0, upload=0}, download=0, upload=0, video={download=0, upload=0}}, num participants: 1, numMutedParticipants: 1, numJigasis: 0, numHiddenParticipants: 0, all clients muted? true
+Jibri 2026-12-27 18:42:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 18:42:18.172 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=0, upload=0}, download=0, upload=0, video={download=0, upload=0}}, num participants: 2, numMutedParticipants: 2, numJigasis: 0, numHiddenParticipants: 0, all clients muted? true
+Jibri 2026-12-27 18:42:33.170 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=0, upload=0}, download=0, upload=0, video={download=0, upload=0}}, num participants: 2, numMutedParticipants: 2, numJigasis: 0, numHiddenParticipants: 0, all clients muted? true
+Jibri 2026-12-27 18:42:48.165 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=0, upload=0}, download=0, upload=0, video={download=0, upload=0}}, num participants: 2, numMutedParticipants: 2, numJigasis: 0, numHiddenParticipants: 0, all clients muted? true
+Jibri 2026-12-27 18:43:03.167 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=0, upload=0}, download=0, upload=0, video={download=0, upload=0}}, num participants: 2, numMutedParticipants: 2, numJigasis: 0, numHiddenParticipants: 0, all clients muted? true
+Jibri 2026-12-27 18:43:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 18:43:18.165 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=0, upload=0}, download=0, upload=0, video={download=0, upload=0}}, num participants: 2, numMutedParticipants: 2, numJigasis: 0, numHiddenParticipants: 0, all clients muted? true
+Jibri 2026-12-27 18:43:33.168 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=0, upload=0}, download=0, upload=0, video={download=0, upload=0}}, num participants: 2, numMutedParticipants: 2, numJigasis: 0, numHiddenParticipants: 0, all clients muted? true
+Jibri 2026-12-27 18:43:48.168 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=0, upload=0}, download=0, upload=0, video={download=0, upload=0}}, num participants: 2, numMutedParticipants: 2, numJigasis: 0, numHiddenParticipants: 0, all clients muted? true
+Jibri 2026-12-27 18:44:03.166 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=0, upload=0}, download=0, upload=0, video={download=0, upload=0}}, num participants: 2, numMutedParticipants: 2, numJigasis: 0, numHiddenParticipants: 0, all clients muted? true
+Jibri 2026-12-27 18:44:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 18:44:18.165 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=0, upload=0}, download=0, upload=0, video={download=0, upload=0}}, num participants: 2, numMutedParticipants: 2, numJigasis: 0, numHiddenParticipants: 0, all clients muted? true
+Jibri 2026-12-27 18:44:33.174 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=0, upload=0}, download=0, upload=0, video={download=0, upload=0}}, num participants: 2, numMutedParticipants: 2, numJigasis: 0, numHiddenParticipants: 0, all clients muted? true
+Jibri 2026-12-27 18:44:48.170 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=0, upload=0}, download=0, upload=0, video={download=0, upload=0}}, num participants: 2, numMutedParticipants: 2, numJigasis: 0, numHiddenParticipants: 0, all clients muted? true
+Jibri 2026-12-27 18:45:03.164 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=0, upload=0}, download=0, upload=0, video={download=0, upload=0}}, num participants: 2, numMutedParticipants: 2, numJigasis: 0, numHiddenParticipants: 0, all clients muted? true
+Jibri 2026-12-27 18:45:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 18:45:18.167 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=0, upload=0}, download=0, upload=0, video={download=0, upload=0}}, num participants: 1, numMutedParticipants: 1, numJigasis: 0, numHiddenParticipants: 0, all clients muted? true
+Jibri 2026-12-27 18:45:33.165 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=0, upload=0}, download=0, upload=0, video={download=0, upload=0}}, num participants: 1, numMutedParticipants: 1, numJigasis: 0, numHiddenParticipants: 0, all clients muted? true
+Jibri 2026-12-27 18:45:48.159 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=0, upload=0}, download=0, upload=0, video={download=0, upload=0}}, num participants: 1, numMutedParticipants: 1, numJigasis: 0, numHiddenParticipants: 0, all clients muted? true
+Jibri 2026-12-27 18:46:03.163 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=0, upload=0}, download=0, upload=0, video={download=0, upload=0}}, num participants: 1, numMutedParticipants: 1, numJigasis: 0, numHiddenParticipants: 0, all clients muted? true
+Jibri 2026-12-27 18:46:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 18:46:18.161 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=0, upload=0}, download=0, upload=0, video={download=0, upload=0}}, num participants: 1, numMutedParticipants: 1, numJigasis: 0, numHiddenParticipants: 0, all clients muted? true
+Jibri 2026-12-27 18:46:33.165 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=0, upload=0}, download=0, upload=0, video={download=0, upload=0}}, num participants: 1, numMutedParticipants: 1, numJigasis: 0, numHiddenParticipants: 0, all clients muted? true
+Jibri 2026-12-27 18:46:48.161 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=0, upload=0}, download=0, upload=0, video={download=0, upload=0}}, num participants: 1, numMutedParticipants: 1, numJigasis: 0, numHiddenParticipants: 0, all clients muted? true
+Jibri 2026-12-27 18:47:03.160 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=11, upload=0}, download=11, upload=0, video={download=0, upload=0}}, num participants: 1, numMutedParticipants: 1, numJigasis: 0, numHiddenParticipants: 0, all clients muted? true
+Jibri 2026-12-27 18:47:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 18:47:18.164 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=0, upload=0}, download=0, upload=0, video={download=0, upload=0}}, num participants: 1, numMutedParticipants: 1, numJigasis: 0, numHiddenParticipants: 0, all clients muted? true
+Jibri 2026-12-27 18:47:33.162 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=0, upload=0}, download=0, upload=0, video={download=0, upload=0}}, num participants: 2, numMutedParticipants: 2, numJigasis: 0, numHiddenParticipants: 0, all clients muted? true
+Jibri 2026-12-27 18:47:48.160 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=29, upload=0}, download=29, upload=0, video={download=0, upload=0}}, num participants: 2, numMutedParticipants: 1, numJigasis: 0, numHiddenParticipants: 0, all clients muted? false
+Jibri 2026-12-27 18:48:03.160 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=4, upload=0}, download=4, upload=0, video={download=0, upload=0}}, num participants: 2, numMutedParticipants: 2, numJigasis: 0, numHiddenParticipants: 0, all clients muted? true
+Jibri 2026-12-27 18:48:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 18:48:18.175 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=0, upload=0}, download=0, upload=0, video={download=0, upload=0}}, num participants: 2, numMutedParticipants: 2, numJigasis: 0, numHiddenParticipants: 0, all clients muted? true
+Jibri 2026-12-27 18:48:33.171 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=0, upload=0}, download=0, upload=0, video={download=0, upload=0}}, num participants: 2, numMutedParticipants: 2, numJigasis: 0, numHiddenParticipants: 0, all clients muted? true
+Jibri 2026-12-27 18:48:48.164 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=0, upload=0}, download=0, upload=0, video={download=0, upload=0}}, num participants: 2, numMutedParticipants: 2, numJigasis: 0, numHiddenParticipants: 0, all clients muted? true
+Jibri 2026-12-27 18:49:03.159 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=0, upload=0}, download=0, upload=0, video={download=0, upload=0}}, num participants: 2, numMutedParticipants: 2, numJigasis: 0, numHiddenParticipants: 0, all clients muted? true
+Jibri 2026-12-27 18:49:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 18:49:18.165 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=0, upload=0}, download=0, upload=0, video={download=0, upload=0}}, num participants: 2, numMutedParticipants: 2, numJigasis: 0, numHiddenParticipants: 0, all clients muted? true
+Jibri 2026-12-27 18:49:33.168 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=0, upload=0}, download=0, upload=0, video={download=0, upload=0}}, num participants: 2, numMutedParticipants: 2, numJigasis: 0, numHiddenParticipants: 0, all clients muted? true
+Jibri 2026-12-27 18:49:48.164 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=0, upload=0}, download=0, upload=0, video={download=0, upload=0}}, num participants: 2, numMutedParticipants: 2, numJigasis: 0, numHiddenParticipants: 0, all clients muted? true
+Jibri 2026-12-27 18:50:03.167 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=0, upload=0}, download=0, upload=0, video={download=0, upload=0}}, num participants: 1, numMutedParticipants: 1, numJigasis: 0, numHiddenParticipants: 0, all clients muted? true
+Jibri 2026-12-27 18:50:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 18:50:18.164 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=0, upload=0}, download=0, upload=0, video={download=0, upload=0}}, num participants: 1, numMutedParticipants: 1, numJigasis: 0, numHiddenParticipants: 0, all clients muted? true
+Jibri 2026-12-27 18:50:33.166 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=0, upload=0}, download=0, upload=0, video={download=0, upload=0}}, num participants: 1, numMutedParticipants: 1, numJigasis: 0, numHiddenParticipants: 0, all clients muted? true
+Jibri 2026-12-27 18:50:48.163 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=0, upload=0}, download=0, upload=0, video={download=0, upload=0}}, num participants: 2, numMutedParticipants: 2, numJigasis: 0, numHiddenParticipants: 0, all clients muted? true
+Jibri 2026-12-27 18:51:03.163 INFO: [15] [session_id=30558d01-937f-498c-b91b-32863d62a41c] MediaReceivedStatusCheck.run#46: Jibri client receive bitrates: {audio={download=0, upload=0}, download=0, upload=0, video={download=0, upload=0}}, num participants: 1, numMutedParticipants: 1, numJigasis: 0, numHiddenParticipants: 0, all clients muted? true
+Jibri 2026-12-27 18:51:05.422 FINE: [107] [hostname=32.197.78.186 id=32.197.78.186] MucClient$3.handleIQRequest#565: Received an IQ with type set: IQ Stanza (jibri http://jitsi.org/protocol/jibri) [to=jibri@auth.meet.jitsi/NJymCIJmdMgy,from=jibribrewery@internal-muc.meet.jitsi/focus,id=amlicmlAYXV0aC5tZWV0LmppdHNpL05KeW1DSUptZE1neQA0OEFMSi0yODUAHWBWyOy7rE4=,type=set,]
+Jibri 2026-12-27 18:51:05.422 INFO: [107] XmppApi.handleJibriIq#229: Received JibriIq action=stop mode=undefined room=null session=30558d01-937f-498c-b91b-32863d62a41c from environment [MucClient id=32.197.78.186 hostname=32.197.78.186]
+Jibri 2026-12-27 18:51:05.422 FINE: [107] JibriMetrics.incrementStatsDCounter#41: Incrementing statsd counter: stop:recording
+Jibri 2026-12-27 18:51:05.422 INFO: [107] JibriManager.stopService#253: Stopping the current service
+Jibri 2026-12-27 18:51:05.422 INFO: [107] [session_id=30558d01-937f-498c-b91b-32863d62a41c] FileRecordingJibriService.stop#192: Stopping capturer
+Jibri 2026-12-27 18:51:05.423 INFO: [107] [session_id=30558d01-937f-498c-b91b-32863d62a41c] JibriSubprocess.stop#91: Stopping ffmpeg process
+Jibri 2026-12-27 18:51:05.480 INFO: [70] [session_id=30558d01-937f-498c-b91b-32863d62a41c] FfmpegCapturer.onFfmpegStateMachineStateChange#130: Ffmpeg capturer transitioning from state Running to Finished
+Jibri 2026-12-27 18:51:05.480 INFO: [70] [session_id=30558d01-937f-498c-b91b-32863d62a41c] StatefulJibriService.onServiceStateChange#39: File recording service transitioning from state Running to Finished
+Jibri 2026-12-27 18:51:05.481 INFO: [70] XmppApi.createServiceStatusHandler$lambda$0#323: Current service finished, sending off iq status=off
+Jibri 2026-12-27 18:51:05.481 INFO: [107] [session_id=30558d01-937f-498c-b91b-32863d62a41c] JibriSubprocess.stop#105: ffmpeg exited with value 255
+Jibri 2026-12-27 18:51:05.481 INFO: [107] [session_id=30558d01-937f-498c-b91b-32863d62a41c] FileRecordingJibriService.stop#194: Quitting selenium
+Jibri 2026-12-27 18:51:05.488 INFO: [107] [session_id=30558d01-937f-498c-b91b-32863d62a41c] FileRecordingJibriService.stop#221: Participants in this recording: []
+Jibri 2026-12-27 18:51:05.492 INFO: [107] [session_id=30558d01-937f-498c-b91b-32863d62a41c] JibriSelenium.leaveCallAndQuitBrowser#402: Leaving call and quitting browser
+Jibri 2026-12-27 18:51:05.492 INFO: [107] [session_id=30558d01-937f-498c-b91b-32863d62a41c] JibriSelenium.leaveCallAndQuitBrowser#405: Recurring call status checks cancelled
+Jibri 2026-12-27 18:51:05.703 INFO: [107] [session_id=30558d01-937f-498c-b91b-32863d62a41c] JibriSelenium.leaveCallAndQuitBrowser#411: Got 7644 log entries for type driver
+Jibri 2026-12-27 18:51:05.892 INFO: [107] [session_id=30558d01-937f-498c-b91b-32863d62a41c] JibriSelenium.leaveCallAndQuitBrowser#411: Got 23 log entries for type browser
+Jibri 2026-12-27 18:51:05.893 INFO: [107] [session_id=30558d01-937f-498c-b91b-32863d62a41c] JibriSelenium.leaveCallAndQuitBrowser#420: Leaving web call
+Jibri 2026-12-27 18:51:06.029 INFO: [107] [session_id=30558d01-937f-498c-b91b-32863d62a41c] JibriSelenium.leaveCallAndQuitBrowser#427: Quitting chrome driver
+Jibri 2026-12-27 18:51:06.134 INFO: [107] [session_id=30558d01-937f-498c-b91b-32863d62a41c] JibriSelenium.leaveCallAndQuitBrowser#429: Chrome driver quit
+Jibri 2026-12-27 18:51:06.134 INFO: [107] [session_id=30558d01-937f-498c-b91b-32863d62a41c] FileRecordingJibriService.stop#242: Finalizing the recording
+Jibri 2026-12-27 18:51:06.134 INFO: [107] JibriServiceFinalizeCommandRunner.doFinalize#44: Finalizing the jibri service operation using command [/path/to/finalize, /config/recordings/30558d01-937f-498c-b91b-32863d62a41c]
+Jibri 2026-12-27 18:51:06.136 SEVERE: [107] JibriServiceFinalizeCommandRunner.doFinalize#63: Failed to run finalize script
+java.io.IOException: Cannot run program "/path/to/finalize": error=2, No such file or directory
+	at java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1143)
+	at java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1073)
+	at org.jitsi.jibri.util.ProcessWrapper._init_$lambda$0(ProcessWrapper.kt:45)
+	at org.jitsi.jibri.util.ProcessWrapper.start(ProcessWrapper.kt:90)
+	at org.jitsi.jibri.service.impl.JibriServiceFinalizeCommandRunner.doFinalize(JibriServiceFinalizeCommandRunner.kt:47)
+	at org.jitsi.jibri.service.impl.FileRecordingJibriService.stop(FileRecordingJibriService.kt:243)
+	at org.jitsi.jibri.JibriManager.stopService(JibriManager.kt:256)
+	at org.jitsi.jibri.api.xmpp.XmppApi.handleStopJibriIq(XmppApi.kt:346)
+	at org.jitsi.jibri.api.xmpp.XmppApi.handleJibriIq(XmppApi.kt:240)
+	at org.jitsi.jibri.api.xmpp.XmppApi.handleIq(XmppApi.kt:218)
+	at org.jitsi.xmpp.mucclient.MucClient.handleIq(MucClient.java:603)
+	at org.jitsi.xmpp.mucclient.MucClient$3.handleIQRequest(MucClient.java:566)
+	at org.jivesoftware.smack.AbstractXMPPConnection$3.run(AbstractXMPPConnection.java:1567)
+	at org.jivesoftware.smack.AbstractXMPPConnection$10.run(AbstractXMPPConnection.java:2156)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: java.io.IOException: error=2, No such file or directory
+	at java.base/java.lang.ProcessImpl.forkAndExec(Native Method)
+	at java.base/java.lang.ProcessImpl.<init>(ProcessImpl.java:314)
+	at java.base/java.lang.ProcessImpl.start(ProcessImpl.java:244)
+	at java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1110)
+	... 16 more
+Jibri 2026-12-27 18:51:06.137 INFO: [107] JibriStatusManager$special$$inlined$observable$1.afterChange#75: Busy status has changed: BUSY -> IDLE
+Jibri 2026-12-27 18:51:06.137 FINE: [107] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 18:51:06.137 INFO: [107] XmppApi.updatePresence#202: Jibri reports its status is now JibriStatus(busyStatus=IDLE, health=OverallHealth(healthStatus=HEALTHY, details={})), publishing presence to connections
+Jibri 2026-12-27 18:51:06.137 FINE: [107] MucClientManager.setPresenceExtension#160: Setting a presence extension: org.jitsi.xmpp.extensions.jibri.JibriStatusPacketExt@62c01229
+Jibri 2026-12-27 18:51:06.137 FINE: [107] MucClientManager.saveExtension#185: Replacing presence extension: org.jitsi.xmpp.extensions.jibri.JibriStatusPacketExt@39a788bb
+Jibri 2026-12-27 18:51:06.138 INFO: [70] JibriManager.stopService#249: No service active, ignoring stop
+Jibri 2026-12-27 18:51:06.140 FINE: [43] org.jitsi.xmpp.extensions.DefaultPacketExtensionProvider.parse: Could not find a provider for element busy-status from namespace http://jitsi.org/protocol/jibri
+Jibri 2026-12-27 18:51:06.140 FINE: [43] org.jitsi.xmpp.extensions.DefaultPacketExtensionProvider.parse: Could not find a provider for element health-status from namespace http://jitsi.org/protocol/health
+Jibri 2026-12-27 18:51:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 18:52:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 18:53:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 18:54:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 18:55:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 18:56:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 18:57:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 18:58:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 18:59:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:00:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:01:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:02:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:03:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:04:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:05:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:06:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:07:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:08:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:09:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:10:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:11:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:12:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:13:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:14:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:15:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:16:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:17:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:18:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:19:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:20:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:21:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:22:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:23:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:24:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:25:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:26:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:27:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:28:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:29:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:30:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:31:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:32:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:33:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:34:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:35:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:36:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:37:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:38:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:39:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:40:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:41:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:42:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:43:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:44:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:45:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:46:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:47:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:48:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:49:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:50:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:51:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:52:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:53:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:54:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:55:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:56:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:57:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:58:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 19:59:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:00:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:01:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:02:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:03:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:04:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:05:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:06:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:07:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:08:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:09:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:10:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:11:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:12:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:13:09.654 WARNING: [157] org.jivesoftware.smack.AbstractXMPPConnection.callConnectionClosedOnErrorListener: Connection XMPPTCPConnection[jibri@auth.meet.jitsi/NJymCIJmdMgy] (0) closed with error
+org.jivesoftware.smack.xml.XmlPullParserException: javax.xml.stream.XMLStreamException: ParseError at [row,col]:[1,30304]
+Message: XML document structures must start and end within the same entity.
+	at org.jivesoftware.smack.xml.stax.StaxXmlPullParser.next(StaxXmlPullParser.java:193)
+	at org.jivesoftware.smack.tcp.XMPPTCPConnection$PacketReader.parsePackets(XMPPTCPConnection.java:1143)
+	at org.jivesoftware.smack.tcp.XMPPTCPConnection$PacketReader.access$700(XMPPTCPConnection.java:916)
+	at org.jivesoftware.smack.tcp.XMPPTCPConnection$PacketReader$1.run(XMPPTCPConnection.java:939)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: javax.xml.stream.XMLStreamException: ParseError at [row,col]:[1,30304]
+Message: XML document structures must start and end within the same entity.
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLStreamReaderImpl.next(XMLStreamReaderImpl.java:652)
+	at org.jivesoftware.smack.xml.stax.StaxXmlPullParser.next(StaxXmlPullParser.java:191)
+	... 4 more
+Jibri 2026-12-27 20:13:09.655 FINE: [157] JibriMetrics.incrementStatsDCounter#41: Incrementing statsd counter: xmpp-closed-on-error:xmpp_server_host:32.197.78.186
+Jibri 2026-12-27 20:13:09.655 WARNING: [157] [hostname=32.197.78.186 id=32.197.78.186] MucClient$2.connectionClosedOnError#392: Closed on error:
+org.jivesoftware.smack.xml.XmlPullParserException: javax.xml.stream.XMLStreamException: ParseError at [row,col]:[1,30304]
+Message: XML document structures must start and end within the same entity.
+	at org.jivesoftware.smack.xml.stax.StaxXmlPullParser.next(StaxXmlPullParser.java:193)
+	at org.jivesoftware.smack.tcp.XMPPTCPConnection$PacketReader.parsePackets(XMPPTCPConnection.java:1143)
+	at org.jivesoftware.smack.tcp.XMPPTCPConnection$PacketReader.access$700(XMPPTCPConnection.java:916)
+	at org.jivesoftware.smack.tcp.XMPPTCPConnection$PacketReader$1.run(XMPPTCPConnection.java:939)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: javax.xml.stream.XMLStreamException: ParseError at [row,col]:[1,30304]
+Message: XML document structures must start and end within the same entity.
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLStreamReaderImpl.next(XMLStreamReaderImpl.java:652)
+	at org.jivesoftware.smack.xml.stax.StaxXmlPullParser.next(StaxXmlPullParser.java:191)
+	... 4 more
+Jibri 2026-12-27 20:13:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:13:10.656 FINE: [158] JibriMetrics.incrementStatsDCounter#41: Incrementing statsd counter: xmpp-reconnecting:xmpp_server_host:32.197.78.186
+Jibri 2026-12-27 20:13:10.657 INFO: [158] [hostname=32.197.78.186 id=32.197.78.186] MucClient$1.reconnectingIn#224: Reconnecting in 0
+Jibri 2026-12-27 20:13:10.657 FINE: [158] JibriMetrics.incrementStatsDCounter#41: Incrementing statsd counter: xmpp-reconnecting:xmpp_server_host:32.197.78.186
+Jibri 2026-12-27 20:13:10.657 INFO: [158] [hostname=32.197.78.186 id=32.197.78.186] MucClient$1.reconnectingIn#224: Reconnecting in 0
+Jibri 2026-12-27 20:13:10.659 FINE: [158] JibriMetrics.incrementStatsDCounter#41: Incrementing statsd counter: xmpp-reconnection-failed:xmpp_server_host:32.197.78.186
+Jibri 2026-12-27 20:13:10.659 WARNING: [158] [hostname=32.197.78.186 id=32.197.78.186] MucClient$1.reconnectionFailed#231: Reconnection failed: 
+org.jivesoftware.smack.SmackException$EndpointConnectionException: The following addresses failed: 'RFC 6120 A/AAAA Endpoint + [/32.197.78.186:5222] (/32.197.78.186:5222)' failed because: java.net.ConnectException: Connection refused
+	at org.jivesoftware.smack.SmackException$EndpointConnectionException.from(SmackException.java:334)
+	at org.jivesoftware.smack.tcp.XMPPTCPConnection.connectUsingConfiguration(XMPPTCPConnection.java:664)
+	at org.jivesoftware.smack.tcp.XMPPTCPConnection.connectInternal(XMPPTCPConnection.java:849)
+	at org.jivesoftware.smack.AbstractXMPPConnection.connect(AbstractXMPPConnection.java:525)
+	at org.jivesoftware.smack.ReconnectionManager$2.run(ReconnectionManager.java:282)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Jibri 2026-12-27 20:13:11.659 FINE: [158] JibriMetrics.incrementStatsDCounter#41: Incrementing statsd counter: xmpp-reconnecting:xmpp_server_host:32.197.78.186
+Jibri 2026-12-27 20:13:11.659 INFO: [158] [hostname=32.197.78.186 id=32.197.78.186] MucClient$1.reconnectingIn#224: Reconnecting in 0
+Jibri 2026-12-27 20:13:11.659 FINE: [158] JibriMetrics.incrementStatsDCounter#41: Incrementing statsd counter: xmpp-reconnecting:xmpp_server_host:32.197.78.186
+Jibri 2026-12-27 20:13:11.659 INFO: [158] [hostname=32.197.78.186 id=32.197.78.186] MucClient$1.reconnectingIn#224: Reconnecting in 0
+Jibri 2026-12-27 20:13:11.661 FINE: [158] JibriMetrics.incrementStatsDCounter#41: Incrementing statsd counter: xmpp-reconnection-failed:xmpp_server_host:32.197.78.186
+Jibri 2026-12-27 20:13:11.661 WARNING: [158] [hostname=32.197.78.186 id=32.197.78.186] MucClient$1.reconnectionFailed#231: Reconnection failed: 
+org.jivesoftware.smack.SmackException$EndpointConnectionException: The following addresses failed: 'RFC 6120 A/AAAA Endpoint + [/32.197.78.186:5222] (/32.197.78.186:5222)' failed because: java.net.ConnectException: Connection refused
+	at org.jivesoftware.smack.SmackException$EndpointConnectionException.from(SmackException.java:334)
+	at org.jivesoftware.smack.tcp.XMPPTCPConnection.connectUsingConfiguration(XMPPTCPConnection.java:664)
+	at org.jivesoftware.smack.tcp.XMPPTCPConnection.connectInternal(XMPPTCPConnection.java:849)
+	at org.jivesoftware.smack.AbstractXMPPConnection.connect(AbstractXMPPConnection.java:525)
+	at org.jivesoftware.smack.ReconnectionManager$2.run(ReconnectionManager.java:282)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Jibri 2026-12-27 20:13:12.661 FINE: [158] JibriMetrics.incrementStatsDCounter#41: Incrementing statsd counter: xmpp-reconnecting:xmpp_server_host:32.197.78.186
+Jibri 2026-12-27 20:13:12.661 INFO: [158] [hostname=32.197.78.186 id=32.197.78.186] MucClient$1.reconnectingIn#224: Reconnecting in 0
+Jibri 2026-12-27 20:13:12.661 FINE: [158] JibriMetrics.incrementStatsDCounter#41: Incrementing statsd counter: xmpp-reconnecting:xmpp_server_host:32.197.78.186
+Jibri 2026-12-27 20:13:12.662 INFO: [158] [hostname=32.197.78.186 id=32.197.78.186] MucClient$1.reconnectingIn#224: Reconnecting in 0
+Jibri 2026-12-27 20:13:12.663 FINE: [158] JibriMetrics.incrementStatsDCounter#41: Incrementing statsd counter: xmpp-reconnection-failed:xmpp_server_host:32.197.78.186
+Jibri 2026-12-27 20:13:12.663 WARNING: [158] [hostname=32.197.78.186 id=32.197.78.186] MucClient$1.reconnectionFailed#231: Reconnection failed: 
+org.jivesoftware.smack.SmackException$EndpointConnectionException: The following addresses failed: 'RFC 6120 A/AAAA Endpoint + [/32.197.78.186:5222] (/32.197.78.186:5222)' failed because: java.net.ConnectException: Connection refused
+	at org.jivesoftware.smack.SmackException$EndpointConnectionException.from(SmackException.java:334)
+	at org.jivesoftware.smack.tcp.XMPPTCPConnection.connectUsingConfiguration(XMPPTCPConnection.java:664)
+	at org.jivesoftware.smack.tcp.XMPPTCPConnection.connectInternal(XMPPTCPConnection.java:849)
+	at org.jivesoftware.smack.AbstractXMPPConnection.connect(AbstractXMPPConnection.java:525)
+	at org.jivesoftware.smack.ReconnectionManager$2.run(ReconnectionManager.java:282)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Jibri 2026-12-27 20:13:13.663 FINE: [158] JibriMetrics.incrementStatsDCounter#41: Incrementing statsd counter: xmpp-reconnecting:xmpp_server_host:32.197.78.186
+Jibri 2026-12-27 20:13:13.663 INFO: [158] [hostname=32.197.78.186 id=32.197.78.186] MucClient$1.reconnectingIn#224: Reconnecting in 0
+Jibri 2026-12-27 20:13:13.663 FINE: [158] JibriMetrics.incrementStatsDCounter#41: Incrementing statsd counter: xmpp-reconnecting:xmpp_server_host:32.197.78.186
+Jibri 2026-12-27 20:13:13.664 INFO: [158] [hostname=32.197.78.186 id=32.197.78.186] MucClient$1.reconnectingIn#224: Reconnecting in 0
+Jibri 2026-12-27 20:13:13.666 FINE: [158] JibriMetrics.incrementStatsDCounter#41: Incrementing statsd counter: xmpp-reconnection-failed:xmpp_server_host:32.197.78.186
+Jibri 2026-12-27 20:13:13.666 WARNING: [158] [hostname=32.197.78.186 id=32.197.78.186] MucClient$1.reconnectionFailed#231: Reconnection failed: 
+org.jivesoftware.smack.SmackException$EndpointConnectionException: The following addresses failed: 'RFC 6120 A/AAAA Endpoint + [/32.197.78.186:5222] (/32.197.78.186:5222)' failed because: java.net.ConnectException: Connection refused
+	at org.jivesoftware.smack.SmackException$EndpointConnectionException.from(SmackException.java:334)
+	at org.jivesoftware.smack.tcp.XMPPTCPConnection.connectUsingConfiguration(XMPPTCPConnection.java:664)
+	at org.jivesoftware.smack.tcp.XMPPTCPConnection.connectInternal(XMPPTCPConnection.java:849)
+	at org.jivesoftware.smack.AbstractXMPPConnection.connect(AbstractXMPPConnection.java:525)
+	at org.jivesoftware.smack.ReconnectionManager$2.run(ReconnectionManager.java:282)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Jibri 2026-12-27 20:13:14.666 FINE: [158] JibriMetrics.incrementStatsDCounter#41: Incrementing statsd counter: xmpp-reconnecting:xmpp_server_host:32.197.78.186
+Jibri 2026-12-27 20:13:14.666 INFO: [158] [hostname=32.197.78.186 id=32.197.78.186] MucClient$1.reconnectingIn#224: Reconnecting in 0
+Jibri 2026-12-27 20:13:14.667 FINE: [158] JibriMetrics.incrementStatsDCounter#41: Incrementing statsd counter: xmpp-reconnecting:xmpp_server_host:32.197.78.186
+Jibri 2026-12-27 20:13:14.667 INFO: [158] [hostname=32.197.78.186 id=32.197.78.186] MucClient$1.reconnectingIn#224: Reconnecting in 0
+Jibri 2026-12-27 20:13:14.668 FINE: [158] JibriMetrics.incrementStatsDCounter#41: Incrementing statsd counter: xmpp-reconnection-failed:xmpp_server_host:32.197.78.186
+Jibri 2026-12-27 20:13:14.668 WARNING: [158] [hostname=32.197.78.186 id=32.197.78.186] MucClient$1.reconnectionFailed#231: Reconnection failed: 
+org.jivesoftware.smack.SmackException$EndpointConnectionException: The following addresses failed: 'RFC 6120 A/AAAA Endpoint + [/32.197.78.186:5222] (/32.197.78.186:5222)' failed because: java.net.ConnectException: Connection refused
+	at org.jivesoftware.smack.SmackException$EndpointConnectionException.from(SmackException.java:334)
+	at org.jivesoftware.smack.tcp.XMPPTCPConnection.connectUsingConfiguration(XMPPTCPConnection.java:664)
+	at org.jivesoftware.smack.tcp.XMPPTCPConnection.connectInternal(XMPPTCPConnection.java:849)
+	at org.jivesoftware.smack.AbstractXMPPConnection.connect(AbstractXMPPConnection.java:525)
+	at org.jivesoftware.smack.ReconnectionManager$2.run(ReconnectionManager.java:282)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Jibri 2026-12-27 20:13:15.668 FINE: [158] JibriMetrics.incrementStatsDCounter#41: Incrementing statsd counter: xmpp-reconnecting:xmpp_server_host:32.197.78.186
+Jibri 2026-12-27 20:13:15.668 INFO: [158] [hostname=32.197.78.186 id=32.197.78.186] MucClient$1.reconnectingIn#224: Reconnecting in 0
+Jibri 2026-12-27 20:13:15.668 FINE: [158] JibriMetrics.incrementStatsDCounter#41: Incrementing statsd counter: xmpp-reconnecting:xmpp_server_host:32.197.78.186
+Jibri 2026-12-27 20:13:15.669 INFO: [158] [hostname=32.197.78.186 id=32.197.78.186] MucClient$1.reconnectingIn#224: Reconnecting in 0
+Jibri 2026-12-27 20:13:15.670 FINE: [158] JibriMetrics.incrementStatsDCounter#41: Incrementing statsd counter: xmpp-reconnection-failed:xmpp_server_host:32.197.78.186
+Jibri 2026-12-27 20:13:15.670 WARNING: [158] [hostname=32.197.78.186 id=32.197.78.186] MucClient$1.reconnectionFailed#231: Reconnection failed: 
+org.jivesoftware.smack.SmackException$EndpointConnectionException: The following addresses failed: 'RFC 6120 A/AAAA Endpoint + [/32.197.78.186:5222] (/32.197.78.186:5222)' failed because: java.net.ConnectException: Connection refused
+	at org.jivesoftware.smack.SmackException$EndpointConnectionException.from(SmackException.java:334)
+	at org.jivesoftware.smack.tcp.XMPPTCPConnection.connectUsingConfiguration(XMPPTCPConnection.java:664)
+	at org.jivesoftware.smack.tcp.XMPPTCPConnection.connectInternal(XMPPTCPConnection.java:849)
+	at org.jivesoftware.smack.AbstractXMPPConnection.connect(AbstractXMPPConnection.java:525)
+	at org.jivesoftware.smack.ReconnectionManager$2.run(ReconnectionManager.java:282)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Jibri 2026-12-27 20:13:16.670 FINE: [158] JibriMetrics.incrementStatsDCounter#41: Incrementing statsd counter: xmpp-reconnecting:xmpp_server_host:32.197.78.186
+Jibri 2026-12-27 20:13:16.670 INFO: [158] [hostname=32.197.78.186 id=32.197.78.186] MucClient$1.reconnectingIn#224: Reconnecting in 0
+Jibri 2026-12-27 20:13:16.670 FINE: [158] JibriMetrics.incrementStatsDCounter#41: Incrementing statsd counter: xmpp-reconnecting:xmpp_server_host:32.197.78.186
+Jibri 2026-12-27 20:13:16.671 INFO: [158] [hostname=32.197.78.186 id=32.197.78.186] MucClient$1.reconnectingIn#224: Reconnecting in 0
+Jibri 2026-12-27 20:13:36.211 FINE: [158] JibriMetrics.incrementStatsDCounter#41: Incrementing statsd counter: xmpp-connected:xmpp_server_host:32.197.78.186
+Jibri 2026-12-27 20:13:36.212 INFO: [158] [hostname=32.197.78.186 id=32.197.78.186] MucClient$2.connected#338: Connected. isSmEnabled:true isSmAvailable:false isSmResumptionPossible:true
+Jibri 2026-12-27 20:13:36.298 INFO: [158] [hostname=32.197.78.186 id=32.197.78.186] MucClient$2.authenticated#351: Authenticated, resumed=false
+Jibri 2026-12-27 20:13:36.298 FINE: [158] [hostname=32.197.78.186 id=32.197.78.186] MucClient$MucWrapper.resetLastPresenceSent#901: Resetting lastPresenceSent
+Jibri 2026-12-27 20:13:36.298 INFO: [158] [hostname=32.197.78.186 id=32.197.78.186] MucClient$MucWrapper.join#806: Leaving a MUC we already occupy.
+Jibri 2026-12-27 20:13:36.303 WARNING: [158] [hostname=32.197.78.186 id=32.197.78.186] MucClient$MucWrapper.leave#781: Error while trying to leave a MUC: 
+org.jivesoftware.smack.XMPPException$XMPPErrorException: XMPP error reply received from jibribrewery@internal-muc.meet.jitsi/jibri-289997698: XMPPError: item-not-found - cancel. Generated by internal-muc.meet.jitsi
+	at org.jivesoftware.smack.XMPPException$XMPPErrorException.ifHasErrorThenThrow(XMPPException.java:171)
+	at org.jivesoftware.smack.XMPPException$XMPPErrorException.ifHasErrorThenThrow(XMPPException.java:165)
+	at org.jivesoftware.smack.StanzaCollector.nextResultOrThrow(StanzaCollector.java:284)
+	at org.jivesoftware.smack.StanzaCollector.nextResultOrThrow(StanzaCollector.java:228)
+	at org.jivesoftware.smackx.muc.MultiUserChat.leave(MultiUserChat.java:798)
+	at org.jitsi.xmpp.mucclient.MucClient$MucWrapper.leave(MucClient.java:777)
+	at org.jitsi.xmpp.mucclient.MucClient$MucWrapper.join(MucClient.java:807)
+	at org.jitsi.xmpp.mucclient.MucClient.joinMucs(MucClient.java:422)
+	at org.jitsi.xmpp.mucclient.MucClient$2.authenticated(MucClient.java:357)
+	at org.jivesoftware.smack.AbstractXMPPConnection.callConnectionAuthenticatedListener(AbstractXMPPConnection.java:1713)
+	at org.jivesoftware.smack.AbstractXMPPConnection.afterSuccessfulLogin(AbstractXMPPConnection.java:787)
+	at org.jivesoftware.smack.tcp.XMPPTCPConnection.afterSuccessfulLogin(XMPPTCPConnection.java:372)
+	at org.jivesoftware.smack.tcp.XMPPTCPConnection.loginInternal(XMPPTCPConnection.java:470)
+	at org.jivesoftware.smack.AbstractXMPPConnection.login(AbstractXMPPConnection.java:637)
+	at org.jivesoftware.smack.AbstractXMPPConnection.login(AbstractXMPPConnection.java:594)
+	at org.jivesoftware.smack.ReconnectionManager$2.run(ReconnectionManager.java:287)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Jibri 2026-12-27 20:13:36.357 INFO: [158] [hostname=32.197.78.186 id=32.197.78.186] MucClient$MucWrapper.join#826: Joined MUC: jibribrewery@internal-muc.meet.jitsi
+Jibri 2026-12-27 20:13:36.400 FINE: [160] org.jitsi.xmpp.extensions.DefaultPacketExtensionProvider.parse: Could not find a provider for element busy-status from namespace http://jitsi.org/protocol/jibri
+Jibri 2026-12-27 20:13:36.401 FINE: [160] org.jitsi.xmpp.extensions.DefaultPacketExtensionProvider.parse: Could not find a provider for element health-status from namespace http://jitsi.org/protocol/health
+Jibri 2026-12-27 20:14:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:15:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:16:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:17:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:18:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:19:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:20:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:21:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:22:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:23:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:24:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:25:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:26:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:27:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:28:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:29:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:30:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:31:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:32:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:33:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:34:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:35:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:36:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:37:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:38:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:39:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:40:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:41:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:42:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:43:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:44:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:45:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:46:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:47:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:48:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:49:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:50:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:51:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:52:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:53:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:54:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:55:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:56:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:57:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:58:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 20:59:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:00:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:01:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:02:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:03:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:04:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:05:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:06:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:07:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:08:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:09:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:10:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:11:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:12:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:13:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:14:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:15:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:16:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:17:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:18:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:19:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:20:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:21:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:22:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:23:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:24:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:25:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:26:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:27:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:28:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:29:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:30:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:31:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:32:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:33:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:34:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:35:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:36:09.886 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:37:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:38:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:39:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:40:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:41:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:42:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:43:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:44:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:45:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:46:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:47:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:48:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:49:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:50:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:51:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:52:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:53:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:54:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:55:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:56:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:57:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:58:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 21:59:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:00:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:01:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:02:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:03:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:04:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:05:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:06:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:07:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:08:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:09:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:10:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:11:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:12:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:13:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:14:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:15:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:16:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:17:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:18:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:19:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:20:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:21:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:22:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:23:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:24:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:25:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:26:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:27:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:28:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:29:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:30:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:31:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:32:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:33:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:34:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:35:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:36:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:37:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:38:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:39:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:40:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:41:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:42:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:43:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:44:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:45:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:46:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:47:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:48:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:49:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:50:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:51:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:52:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:53:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:54:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:55:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:56:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:57:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:58:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 22:59:09.885 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status

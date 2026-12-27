@@ -1,0 +1,361 @@
+Jibri 2026-12-27 04:12:22.795 INFO: [1] MainKt.handleCommandLineArgs#188: Jibri run with args [--config, /etc/jitsi/jibri/config.json]
+Jibri 2026-12-27 04:12:22.889 INFO: [1] MainKt.setupLegacyConfig#213: Checking legacy config file /etc/jitsi/jibri/config.json
+Jibri 2026-12-27 04:12:22.893 INFO: [1] MainKt.setupLegacyConfig#216: Legacy config file /etc/jitsi/jibri/config.json doesn't exist
+Jibri 2026-12-27 04:12:23.127 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: checking for value via suppliers:
+  LambdaSupplier: 'JibriConfig::jibriId'
+  ConfigSourceSupplier: key: 'jibri.id', type: 'kotlin.String', source: 'config'
+Jibri 2026-12-27 04:12:23.128 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: LambdaSupplier: Trying to retrieve value via JibriConfig::jibriId
+Jibri 2026-12-27 04:12:23.132 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: failed to find value via LambdaSupplier: 'JibriConfig::jibriId': org.jitsi.metaconfig.ConfigException$UnableToRetrieve$Error: class java.lang.NullPointerException
+Jibri 2026-12-27 04:12:23.133 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Trying to retrieve key 'jibri.id' from source 'config' as type kotlin.String
+Jibri 2026-12-27 04:12:23.177 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Found value jibri-868141377 for key 'jibri.id' from source 'config' as type kotlin.String
+Jibri 2026-12-27 04:12:23.178 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: value found via ConfigSourceSupplier: key: 'jibri.id', type: 'kotlin.String', source: 'config'
+Jibri 2026-12-27 04:12:23.179 INFO: [1] MainKt.main#55: Jibri starting up with id jibri-868141377
+Jibri 2026-12-27 04:12:23.186 FINE: [1] MetricsContainer.registerCounter#160: Counter 'sessions_started' was renamed to 'sessions_started_total' to ensure consistent metric naming.
+Jibri 2026-12-27 04:12:23.189 FINE: [1] MetricsContainer.registerCounter#160: Counter 'sessions_stopped' was renamed to 'sessions_stopped_total' to ensure consistent metric naming.
+Jibri 2026-12-27 04:12:23.189 FINE: [1] MetricsContainer.registerCounter#160: Counter 'errors' was renamed to 'errors_total' to ensure consistent metric naming.
+Jibri 2026-12-27 04:12:23.190 FINE: [1] MetricsContainer.registerCounter#160: Counter 'busy' was renamed to 'busy_total' to ensure consistent metric naming.
+Jibri 2026-12-27 04:12:23.190 FINE: [1] MetricsContainer.registerCounter#160: Counter 'xmpp_connected' was renamed to 'xmpp_connected_total' to ensure consistent metric naming.
+Jibri 2026-12-27 04:12:23.190 FINE: [1] MetricsContainer.registerCounter#160: Counter 'xmpp_reconnecting' was renamed to 'xmpp_reconnecting_total' to ensure consistent metric naming.
+Jibri 2026-12-27 04:12:23.190 FINE: [1] MetricsContainer.registerCounter#160: Counter 'xmpp_reconnection_failed' was renamed to 'xmpp_reconnection_failed_total' to ensure consistent metric naming.
+Jibri 2026-12-27 04:12:23.191 FINE: [1] MetricsContainer.registerCounter#160: Counter 'xmpp_ping_failed' was renamed to 'xmpp_ping_failed_total' to ensure consistent metric naming.
+Jibri 2026-12-27 04:12:23.191 FINE: [1] MetricsContainer.registerCounter#160: Counter 'xmpp_closed' was renamed to 'xmpp_closed_total' to ensure consistent metric naming.
+Jibri 2026-12-27 04:12:23.191 FINE: [1] MetricsContainer.registerCounter#160: Counter 'xmpp_closed_on_error' was renamed to 'xmpp_closed_on_error_total' to ensure consistent metric naming.
+Jibri 2026-12-27 04:12:23.191 FINE: [1] MetricsContainer.registerCounter#160: Counter 'stopped_on_xmpp_closed' was renamed to 'stopped_on_xmpp_closed_total' to ensure consistent metric naming.
+Jibri 2026-12-27 04:12:23.194 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: checking for value via suppliers:
+  LambdaSupplier: 'JibriConfig::enableStatsD'
+  ConfigSourceSupplier: key: 'jibri.stats.enable-stats-d', type: 'kotlin.Boolean', source: 'config'
+Jibri 2026-12-27 04:12:23.194 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: LambdaSupplier: Trying to retrieve value via JibriConfig::enableStatsD
+Jibri 2026-12-27 04:12:23.195 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: failed to find value via LambdaSupplier: 'JibriConfig::enableStatsD': org.jitsi.metaconfig.ConfigException$UnableToRetrieve$Error: class java.lang.NullPointerException
+Jibri 2026-12-27 04:12:23.195 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Trying to retrieve key 'jibri.stats.enable-stats-d' from source 'config' as type kotlin.Boolean
+Jibri 2026-12-27 04:12:23.196 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Found value true for key 'jibri.stats.enable-stats-d' from source 'config' as type kotlin.Boolean
+Jibri 2026-12-27 04:12:23.196 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: value found via ConfigSourceSupplier: key: 'jibri.stats.enable-stats-d', type: 'kotlin.Boolean', source: 'config'
+Jibri 2026-12-27 04:12:23.198 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Trying to retrieve key 'jibri.stats.host' from source 'config' as type kotlin.String
+Jibri 2026-12-27 04:12:23.199 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Found value localhost for key 'jibri.stats.host' from source 'config' as type kotlin.String
+Jibri 2026-12-27 04:12:23.199 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Trying to retrieve key 'jibri.stats.port' from source 'config' as type kotlin.Int
+Jibri 2026-12-27 04:12:23.201 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Found value 8125 for key 'jibri.stats.port' from source 'config' as type kotlin.Int
+Jibri 2026-12-27 04:12:23.215 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: checking for value via suppliers:
+  ConfigSourceSupplier: key: 'jibri.webhook.subscribers', type: 'kotlin.collections.List<kotlin.String>', source: 'config'
+Jibri 2026-12-27 04:12:23.215 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Trying to retrieve key 'jibri.webhook.subscribers' from source 'config' as type kotlin.collections.List<kotlin.String>
+Jibri 2026-12-27 04:12:23.220 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Found value [] for key 'jibri.webhook.subscribers' from source 'config' as type kotlin.collections.List<kotlin.String>
+Jibri 2026-12-27 04:12:23.220 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: value found via ConfigSourceSupplier: key: 'jibri.webhook.subscribers', type: 'kotlin.collections.List<kotlin.String>', source: 'config'
+Jibri 2026-12-27 04:12:23.434 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Trying to retrieve key 'jibri.jwt-info' from source 'config' as type com.typesafe.config.ConfigObject
+Jibri 2026-12-27 04:12:23.441 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Found value SimpleConfigObject({}) for key 'jibri.jwt-info' from source 'config' as type com.typesafe.config.ConfigObject
+Jibri 2026-12-27 04:12:23.441 INFO: [1] JwtInfo$Companion.fromConfig#40: got jwtConfig: {}
+
+Jibri 2026-12-27 04:12:23.442 INFO: [1] JwtInfo$Companion.fromConfig#50: Unable to create JwtInfo: com.typesafe.config.ConfigException$Missing: reference.conf @ jar:file:/opt/jitsi/jibri/jibri.jar!/reference.conf: 160: No configuration setting found for key 'signing-key-path'
+Jibri 2026-12-27 04:12:23.451 FINE: [1] RefreshingProperty.getValue#44: Refreshing property jwt (not yet initialized or expired)...
+Jibri 2026-12-27 04:12:23.566 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Trying to retrieve key 'jibri.api.http.internal-api-host' from source 'config' as type kotlin.String
+Jibri 2026-12-27 04:12:23.570 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Found value 127.0.0.1 for key 'jibri.api.http.internal-api-host' from source 'config' as type kotlin.String
+Jibri 2026-12-27 04:12:23.571 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: checking for value via suppliers:
+  ConfigSourceSupplier: key: 'internal_http_port', type: 'kotlin.Int', source: 'command line args'
+  ConfigSourceSupplier: key: 'jibri.api.http.internal-api-port', type: 'kotlin.Int', source: 'config'
+Jibri 2026-12-27 04:12:23.571 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Trying to retrieve key 'internal_http_port' from source 'command line args' as type kotlin.Int
+Jibri 2026-12-27 04:12:23.572 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: failed to find value via ConfigSourceSupplier: key: 'internal_http_port', type: 'kotlin.Int', source: 'command line args': org.jitsi.metaconfig.ConfigException$UnableToRetrieve$NotFound: not found
+Jibri 2026-12-27 04:12:23.574 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Trying to retrieve key 'jibri.api.http.internal-api-port' from source 'config' as type kotlin.Int
+Jibri 2026-12-27 04:12:23.574 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Found value 3333 for key 'jibri.api.http.internal-api-port' from source 'config' as type kotlin.Int
+Jibri 2026-12-27 04:12:23.574 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: value found via ConfigSourceSupplier: key: 'jibri.api.http.internal-api-port', type: 'kotlin.Int', source: 'config'
+Jibri 2026-12-27 04:12:23.575 INFO: [1] MainKt.main#128: Using 127.0.0.1:3333 for internal HTTP API
+Jibri 2026-12-27 04:12:23.578 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 04:12:23.833 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: checking for value via suppliers:
+  LambdaSupplier: 'JibriConfig::xmppEnvironments'
+  TypeConvertingSupplier: converting value from ConfigSourceSupplier: key: 'jibri.api.xmpp.environments', type: 'kotlin.collections.List<com.typesafe.config.Config>', source: 'config'
+Jibri 2026-12-27 04:12:23.834 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: LambdaSupplier: Trying to retrieve value via JibriConfig::xmppEnvironments
+Jibri 2026-12-27 04:12:23.834 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: failed to find value via LambdaSupplier: 'JibriConfig::xmppEnvironments': org.jitsi.metaconfig.ConfigException$UnableToRetrieve$NotFound: Considering empty XMPP envs list as not found
+Jibri 2026-12-27 04:12:23.834 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Trying to retrieve key 'jibri.api.xmpp.environments' from source 'config' as type kotlin.collections.List<com.typesafe.config.Config>
+Jibri 2026-12-27 04:12:23.837 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Found value [Config(SimpleConfigObject({"base-url":"https://32.197.78.186","call-login":{"domain":"hidden.meet.jitsi","password":"7c37d63c298509a16360917590a15797","username":"recorder"},"control-login":{"domain":"auth.meet.jitsi","password":"a0b2089de69dc2f0d0c58a73566ee1f7","port":"5222","username":"jibri"},"control-muc":{"domain":"internal-muc.meet.jitsi","nickname":"jibri-868141377","room-name":"jibribrewery"},"name":"<no value>-0","strip-from-room-domain":"muc.","trust-all-xmpp-certs":true,"usage-timeout":"0","xmpp-domain":"meet.jitsi","xmpp-server-hosts":["32.197.78.186"]}))] for key 'jibri.api.xmpp.environments' from source 'config' as type kotlin.collections.List<com.typesafe.config.Config>
+Jibri 2026-12-27 04:12:23.848 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: TypeConvertingSupplier: Converted value type from ConfigSourceSupplier: key: 'jibri.api.xmpp.environments', type: 'kotlin.collections.List<com.typesafe.config.Config>', source: 'config' to [XmppEnvironmentConfig(name=<no value>-0, xmppServerHosts=[32.197.78.186], xmppDomain=meet.jitsi, baseUrl=https://32.197.78.186, controlLogin=XmppCredentials(domain=auth.meet.jitsi, port=5222, username=jibri, password=*****), controlMuc=XmppMuc(domain=internal-muc.meet.jitsi, roomName=jibribrewery, nickname=jibri-868141377), sipControlMuc=null, callLogin=XmppCredentials(domain=hidden.meet.jitsi, port=null, username=recorder, password=*****), stripFromRoomDomain=muc., usageTimeoutMins=0, trustAllXmppCerts=true, securityMode=null)]
+Jibri 2026-12-27 04:12:23.850 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: value found via TypeConvertingSupplier: converting value from ConfigSourceSupplier: key: 'jibri.api.xmpp.environments', type: 'kotlin.collections.List<com.typesafe.config.Config>', source: 'config'
+Jibri 2026-12-27 04:12:23.981 INFO: [1] XmppApi.updatePresence#202: Jibri reports its status is now JibriStatus(busyStatus=IDLE, health=OverallHealth(healthStatus=HEALTHY, details={})), publishing presence to connections
+Jibri 2026-12-27 04:12:23.983 FINE: [1] MucClientManager.setPresenceExtension#160: Setting a presence extension: org.jitsi.xmpp.extensions.jibri.JibriStatusPacketExt@476fe690
+Jibri 2026-12-27 04:12:23.991 INFO: [1] XmppApi.start#149: Connecting to xmpp environment '<no value>-0' on 32.197.78.186
+Jibri 2026-12-27 04:12:23.993 INFO: [1] XmppApi.start#167: The trustAllXmppCerts config is enabled for this domain, all XMPP server provided certificates will be accepted
+Jibri 2026-12-27 04:12:24.011 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Trying to retrieve key 'jibri.api.http.external-api-host' from source 'config' as type kotlin.String
+Jibri 2026-12-27 04:12:24.014 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Found value 127.0.0.1 for key 'jibri.api.http.external-api-host' from source 'config' as type kotlin.String
+Jibri 2026-12-27 04:12:24.014 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: checking for value via suppliers:
+  ConfigSourceSupplier: key: 'http_api_port', type: 'kotlin.Int', source: 'command line args'
+  ConfigSourceSupplier: key: 'jibri.api.http.external-api-port', type: 'kotlin.Int', source: 'config'
+Jibri 2026-12-27 04:12:24.015 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Trying to retrieve key 'http_api_port' from source 'command line args' as type kotlin.Int
+Jibri 2026-12-27 04:12:24.015 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: failed to find value via ConfigSourceSupplier: key: 'http_api_port', type: 'kotlin.Int', source: 'command line args': org.jitsi.metaconfig.ConfigException$UnableToRetrieve$NotFound: not found
+Jibri 2026-12-27 04:12:24.015 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Trying to retrieve key 'jibri.api.http.external-api-port' from source 'config' as type kotlin.Int
+Jibri 2026-12-27 04:12:24.015 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Found value 2222 for key 'jibri.api.http.external-api-port' from source 'config' as type kotlin.Int
+Jibri 2026-12-27 04:12:24.016 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: value found via ConfigSourceSupplier: key: 'jibri.api.http.external-api-port', type: 'kotlin.Int', source: 'config'
+Jibri 2026-12-27 04:12:24.018 INFO: [1] MainKt.main#154: Using 127.0.0.1:2222 for HTTP API
+Jibri 2026-12-27 04:12:24.022 INFO: [30] [hostname=32.197.78.186 id=32.197.78.186] MucClient.initializeConnectAndJoin#300: Initializing a new MucClient for [ org.jitsi.xmpp.mucclient.MucClientConfiguration id=32.197.78.186 domain=auth.meet.jitsi hostname=32.197.78.186 port=5222 username=jibri mucs=[jibribrewery@internal-muc.meet.jitsi] mucNickname=jibri-868141377 disableCertificateVerification=true]
+Jibri 2026-12-27 04:12:24.029 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Trying to retrieve key 'jibri.stats.prometheus.enabled' from source 'config' as type kotlin.Boolean
+Jibri 2026-12-27 04:12:24.029 FINE: [1] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Found value false for key 'jibri.stats.prometheus.enabled' from source 'config' as type kotlin.Boolean
+Jibri 2026-12-27 04:12:24.030 WARNING: [30] MucClient.createXMPPTCPConnectionConfiguration#119: Disabling certificate verification!
+Jibri 2026-12-27 04:12:24.063 INFO: [30] [hostname=32.197.78.186 id=32.197.78.186] MucClient.initializeConnectAndJoin#401: Dispatching a thread to connect and login.
+Jibri 2026-12-27 04:12:24.276 FINE: [30] JibriMetrics.incrementStatsDCounter#41: Incrementing statsd counter: xmpp-connected:xmpp_server_host:32.197.78.186
+Jibri 2026-12-27 04:12:24.286 INFO: [30] [hostname=32.197.78.186 id=32.197.78.186] MucClient$2.connected#338: Connected. isSmEnabled:false isSmAvailable:false isSmResumptionPossible:false
+Jibri 2026-12-27 04:12:24.286 INFO: [30] [hostname=32.197.78.186 id=32.197.78.186] MucClient.lambda$getConnectAndLoginCallable$8#703: Logging in.
+Jibri 2026-12-27 04:12:24.427 INFO: [30] [hostname=32.197.78.186 id=32.197.78.186] MucClient$2.authenticated#351: Authenticated, resumed=false
+Jibri 2026-12-27 04:12:24.430 FINE: [30] [hostname=32.197.78.186 id=32.197.78.186] MucClient$MucWrapper.resetLastPresenceSent#901: Resetting lastPresenceSent
+Jibri 2026-12-27 04:12:24.460 INFO: [30] [hostname=32.197.78.186 id=32.197.78.186] MucClient$MucWrapper.join#826: Joined MUC: jibribrewery@internal-muc.meet.jitsi
+Jibri 2026-12-27 04:12:24.474 FINE: [43] org.jitsi.xmpp.extensions.DefaultPacketExtensionProvider.parse: Could not find a provider for element busy-status from namespace http://jitsi.org/protocol/jibri
+Jibri 2026-12-27 04:12:24.476 FINE: [43] org.jitsi.xmpp.extensions.DefaultPacketExtensionProvider.parse: Could not find a provider for element health-status from namespace http://jitsi.org/protocol/health
+Jibri 2026-12-27 04:13:23.559 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 04:13:28.153 FINE: [44] [hostname=32.197.78.186 id=32.197.78.186] MucClient$3.handleIQRequest#565: Received an IQ with type set: IQ Stanza (jibri http://jitsi.org/protocol/jibri) [to=jibri@auth.meet.jitsi/tQaV_ZiuD68b,from=jibribrewery@internal-muc.meet.jitsi/focus,id=amlicmlAYXV0aC5tZWV0LmppdHNpL3RRYVZfWml1RDY4YgBJNVo3Ny0yMzQAJUZRKz3NM2c=,type=set,]
+Jibri 2026-12-27 04:13:28.155 INFO: [44] XmppApi.handleJibriIq#229: Received JibriIq action=start mode=file room=testing@muc.meet.jitsi session=aee3636c-433c-413d-8cfd-b7fde54e212f from environment [MucClient id=32.197.78.186 hostname=32.197.78.186]
+Jibri 2026-12-27 04:13:28.157 INFO: [44] XmppApi.handleStartJibriIq#264: Received start request, starting service
+Jibri 2026-12-27 04:13:28.282 INFO: [44] XmppApi.handleStartService#378: Parsed call url info: CallUrlInfo(baseUrl='https://32.197.78.186', callName='testing', urlParams=empty)
+Jibri 2026-12-27 04:13:28.284 INFO: [44] JibriManager.startFileRecording#128: Starting a file recording, sessionId=aee3636c-433c-413d-8cfd-b7fde54e212f, call=CallParams(callUrlInfo=CallUrlInfo(baseUrl='https://32.197.78.186', callName='testing', urlParams=empty), email='', passcode=null, callStatsUsernameOverride=, displayName=)
+Jibri 2026-12-27 04:13:28.305 FINE: [44] [session_id=aee3636c-433c-413d-8cfd-b7fde54e212f] FfmpegCapturer.<init>#76: Detected OS: LINUX
+Jibri 2026-12-27 04:13:28.311 FINE: [44] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Trying to retrieve key 'jibri.call-status-checks.default-call-empty-timeout' from source 'config' as type java.time.Duration
+Jibri 2026-12-27 04:13:28.314 FINE: [44] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Found value PT30S for key 'jibri.call-status-checks.default-call-empty-timeout' from source 'config' as type java.time.Duration
+Jibri 2026-12-27 04:13:28.327 FINE: [44] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Trying to retrieve key 'jibri.chrome.flags' from source 'config' as type kotlin.collections.List<kotlin.String>
+Jibri 2026-12-27 04:13:28.328 FINE: [44] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Found value [--use-fake-ui-for-media-stream, --start-maximized, --kiosk, --enabled, --autoplay-policy=no-user-gesture-required] for key 'jibri.chrome.flags' from source 'config' as type kotlin.collections.List<kotlin.String>
+Jibri 2026-12-27 04:13:29.293 WARNING: [44] org.openqa.selenium.devtools.CdpVersionFinder.findNearestMatch: Unable to find CDP implementation matching {0}
+Jibri 2026-12-27 04:13:29.294 WARNING: [44] org.openqa.selenium.chromium.ChromiumDriver.lambda$new$3: Unable to find version of CDP to use for 143.0.7499.40. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.43.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Jibri 2026-12-27 04:13:29.314 FINE: [44] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: checking for value via suppliers:
+  LambdaSupplier: 'JibriConfig::recordingDirectory'
+  ConfigSourceSupplier: key: 'jibri.recording.recordings-directory', type: 'kotlin.String', source: 'config'
+Jibri 2026-12-27 04:13:29.314 FINE: [44] MainKt$setupMetaconfigLogger$1.debug#234: LambdaSupplier: Trying to retrieve value via JibriConfig::recordingDirectory
+Jibri 2026-12-27 04:13:29.314 FINE: [44] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: failed to find value via LambdaSupplier: 'JibriConfig::recordingDirectory': org.jitsi.metaconfig.ConfigException$UnableToRetrieve$Error: class java.lang.NullPointerException
+Jibri 2026-12-27 04:13:29.315 FINE: [44] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Trying to retrieve key 'jibri.recording.recordings-directory' from source 'config' as type kotlin.String
+Jibri 2026-12-27 04:13:29.315 FINE: [44] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Found value /config/recordings for key 'jibri.recording.recordings-directory' from source 'config' as type kotlin.String
+Jibri 2026-12-27 04:13:29.315 FINE: [44] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: value found via ConfigSourceSupplier: key: 'jibri.recording.recordings-directory', type: 'kotlin.String', source: 'config'
+Jibri 2026-12-27 04:13:29.316 FINE: [44] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: checking for value via suppliers:
+  LambdaSupplier: 'JibriConfig::finalizeRecordingScriptPath'
+  ConfigSourceSupplier: key: 'jibri.recording.finalize-script', type: 'kotlin.String', source: 'config'
+Jibri 2026-12-27 04:13:29.316 FINE: [44] MainKt$setupMetaconfigLogger$1.debug#234: LambdaSupplier: Trying to retrieve value via JibriConfig::finalizeRecordingScriptPath
+Jibri 2026-12-27 04:13:29.316 FINE: [44] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: failed to find value via LambdaSupplier: 'JibriConfig::finalizeRecordingScriptPath': org.jitsi.metaconfig.ConfigException$UnableToRetrieve$Error: class java.lang.NullPointerException
+Jibri 2026-12-27 04:13:29.317 FINE: [44] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Trying to retrieve key 'jibri.recording.finalize-script' from source 'config' as type kotlin.String
+Jibri 2026-12-27 04:13:29.317 FINE: [44] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Found value /path/to/finalize for key 'jibri.recording.finalize-script' from source 'config' as type kotlin.String
+Jibri 2026-12-27 04:13:29.317 FINE: [44] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: value found via ConfigSourceSupplier: key: 'jibri.recording.finalize-script', type: 'kotlin.String', source: 'config'
+Jibri 2026-12-27 04:13:29.318 INFO: [44] [session_id=aee3636c-433c-413d-8cfd-b7fde54e212f] FileRecordingJibriService.<init>#142: Writing recording to /config/recordings/aee3636c-433c-413d-8cfd-b7fde54e212f, finalize script path /path/to/finalize
+Jibri 2026-12-27 04:13:29.321 FINE: [44] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Trying to retrieve key 'jibri.ffmpeg.recording-extension' from source 'config' as type kotlin.String
+Jibri 2026-12-27 04:13:29.321 FINE: [44] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Found value mp4 for key 'jibri.ffmpeg.recording-extension' from source 'config' as type kotlin.String
+Jibri 2026-12-27 04:13:29.324 FINE: [44] JibriMetrics.incrementStatsDCounter#41: Incrementing statsd counter: start:recording
+Jibri 2026-12-27 04:13:29.325 INFO: [44] JibriStatusManager$special$$inlined$observable$1.afterChange#75: Busy status has changed: IDLE -> BUSY
+Jibri 2026-12-27 04:13:29.325 FINE: [44] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 04:13:29.325 INFO: [44] XmppApi.updatePresence#202: Jibri reports its status is now JibriStatus(busyStatus=BUSY, health=OverallHealth(healthStatus=HEALTHY, details={})), publishing presence to connections
+Jibri 2026-12-27 04:13:29.326 FINE: [44] MucClientManager.setPresenceExtension#160: Setting a presence extension: org.jitsi.xmpp.extensions.jibri.JibriStatusPacketExt@59859c63
+Jibri 2026-12-27 04:13:29.326 FINE: [44] MucClientManager.saveExtension#185: Replacing presence extension: org.jitsi.xmpp.extensions.jibri.JibriStatusPacketExt@476fe690
+Jibri 2026-12-27 04:13:29.328 INFO: [44] XmppApi.handleStartJibriIq#277: Sending 'pending' response to start IQ
+Jibri 2026-12-27 04:13:29.329 FINE: [43] org.jitsi.xmpp.extensions.DefaultPacketExtensionProvider.parse: Could not find a provider for element busy-status from namespace http://jitsi.org/protocol/jibri
+Jibri 2026-12-27 04:13:29.330 FINE: [43] org.jitsi.xmpp.extensions.DefaultPacketExtensionProvider.parse: Could not find a provider for element health-status from namespace http://jitsi.org/protocol/health
+Jibri 2026-12-27 04:13:29.343 INFO: [66] AbstractPageObject.visit#33: Visiting url CallUrlInfo(baseUrl='https://32.197.78.186', callName='testing', urlParams=not-empty)
+Jibri 2026-12-27 04:13:29.461 INFO: [66] AbstractPageObject.visit#39: Waited 116.693645ms for driver to load page
+Jibri 2026-12-27 04:13:29.477 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:29.984 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:30.490 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:30.998 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:31.512 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:32.019 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:32.526 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:33.032 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:33.541 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:34.048 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:34.556 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:35.062 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:35.569 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:36.076 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:36.582 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:37.090 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:37.597 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:38.102 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:38.609 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:39.119 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:39.625 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:40.132 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:40.638 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:41.145 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:41.651 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:42.157 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:42.663 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:43.170 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:43.677 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:44.187 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:44.693 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:45.200 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:45.706 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:46.211 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:46.718 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:47.225 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:47.732 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:48.239 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:48.745 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:49.254 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:49.760 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:50.266 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:50.774 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:51.280 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:51.786 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:52.292 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:52.798 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:53.304 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:53.809 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:54.315 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:54.821 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:55.329 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:55.835 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:56.340 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:56.846 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:57.352 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:57.857 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:58.364 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:58.870 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:59.376 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:59.881 FINE: [66] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:13:59.883 SEVERE: [66] CallPage.visit#67: Timed out waiting for call page to load
+Jibri 2026-12-27 04:13:59.885 INFO: [66] [session_id=aee3636c-433c-413d-8cfd-b7fde54e212f] JibriSelenium.onSeleniumStateChange#216: Transitioning from state Starting up to Error: FailedToJoinCall SESSION Failed to join the call
+Jibri 2026-12-27 04:13:59.886 INFO: [66] [session_id=aee3636c-433c-413d-8cfd-b7fde54e212f] StatefulJibriService.onServiceStateChange#39: File recording service transitioning from state Starting up to Error: FailedToJoinCall SESSION Failed to join the call
+Jibri 2026-12-27 04:13:59.887 INFO: [66] XmppApi.createServiceStatusHandler$lambda$0#313: Current service had an error Error: FailedToJoinCall SESSION Failed to join the call, sending error iq status=off failureReason=error shouldRetry=true
+Jibri 2026-12-27 04:13:59.887 FINE: [66] JibriMetrics.incrementStatsDCounter#41: Incrementing statsd counter: stop:recording
+Jibri 2026-12-27 04:13:59.887 INFO: [66] JibriManager.stopService#253: Stopping the current service
+Jibri 2026-12-27 04:13:59.887 INFO: [66] [session_id=aee3636c-433c-413d-8cfd-b7fde54e212f] FileRecordingJibriService.stop#192: Stopping capturer
+Jibri 2026-12-27 04:13:59.887 INFO: [66] [session_id=aee3636c-433c-413d-8cfd-b7fde54e212f] JibriSubprocess.stop#91: Stopping ffmpeg process
+Jibri 2026-12-27 04:13:59.888 INFO: [66] [session_id=aee3636c-433c-413d-8cfd-b7fde54e212f] JibriSubprocess.stop#105: ffmpeg exited with value null
+Jibri 2026-12-27 04:13:59.888 INFO: [66] [session_id=aee3636c-433c-413d-8cfd-b7fde54e212f] FileRecordingJibriService.stop#194: Quitting selenium
+Jibri 2026-12-27 04:13:59.888 INFO: [66] [session_id=aee3636c-433c-413d-8cfd-b7fde54e212f] FileRecordingJibriService.stop#201: No media was recorded, deleting directory and skipping metadata file & finalize
+Jibri 2026-12-27 04:13:59.888 INFO: [66] [session_id=aee3636c-433c-413d-8cfd-b7fde54e212f] JibriSelenium.leaveCallAndQuitBrowser#402: Leaving call and quitting browser
+Jibri 2026-12-27 04:13:59.889 INFO: [66] [session_id=aee3636c-433c-413d-8cfd-b7fde54e212f] JibriSelenium.leaveCallAndQuitBrowser#405: Recurring call status checks cancelled
+Jibri 2026-12-27 04:13:59.898 INFO: [66] [session_id=aee3636c-433c-413d-8cfd-b7fde54e212f] JibriSelenium.leaveCallAndQuitBrowser#411: Got 0 log entries for type browser
+Jibri 2026-12-27 04:13:59.964 INFO: [66] [session_id=aee3636c-433c-413d-8cfd-b7fde54e212f] JibriSelenium.leaveCallAndQuitBrowser#411: Got 1046 log entries for type driver
+Jibri 2026-12-27 04:14:00.023 INFO: [66] [session_id=aee3636c-433c-413d-8cfd-b7fde54e212f] JibriSelenium.leaveCallAndQuitBrowser#420: Leaving web call
+Jibri 2026-12-27 04:14:00.037 INFO: [66] [session_id=aee3636c-433c-413d-8cfd-b7fde54e212f] JibriSelenium.leaveCallAndQuitBrowser#427: Quitting chrome driver
+Jibri 2026-12-27 04:14:00.116 INFO: [66] [session_id=aee3636c-433c-413d-8cfd-b7fde54e212f] JibriSelenium.leaveCallAndQuitBrowser#429: Chrome driver quit
+Jibri 2026-12-27 04:14:00.116 FINE: [66] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: checking for value via suppliers:
+  LambdaSupplier: 'JibriConfig::singleUseMode'
+  ConfigSourceSupplier: key: 'jibri.single-use-mode', type: 'kotlin.Boolean', source: 'config'
+Jibri 2026-12-27 04:14:00.116 FINE: [66] MainKt$setupMetaconfigLogger$1.debug#234: LambdaSupplier: Trying to retrieve value via JibriConfig::singleUseMode
+Jibri 2026-12-27 04:14:00.117 FINE: [66] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: failed to find value via LambdaSupplier: 'JibriConfig::singleUseMode': org.jitsi.metaconfig.ConfigException$UnableToRetrieve$Error: class java.lang.NullPointerException
+Jibri 2026-12-27 04:14:00.117 FINE: [66] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Trying to retrieve key 'jibri.single-use-mode' from source 'config' as type kotlin.Boolean
+Jibri 2026-12-27 04:14:00.117 FINE: [66] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Found value false for key 'jibri.single-use-mode' from source 'config' as type kotlin.Boolean
+Jibri 2026-12-27 04:14:00.118 FINE: [66] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: value found via ConfigSourceSupplier: key: 'jibri.single-use-mode', type: 'kotlin.Boolean', source: 'config'
+Jibri 2026-12-27 04:14:00.118 INFO: [66] JibriStatusManager$special$$inlined$observable$1.afterChange#75: Busy status has changed: BUSY -> IDLE
+Jibri 2026-12-27 04:14:00.118 FINE: [66] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 04:14:00.118 INFO: [66] XmppApi.updatePresence#202: Jibri reports its status is now JibriStatus(busyStatus=IDLE, health=OverallHealth(healthStatus=HEALTHY, details={})), publishing presence to connections
+Jibri 2026-12-27 04:14:00.119 FINE: [66] MucClientManager.setPresenceExtension#160: Setting a presence extension: org.jitsi.xmpp.extensions.jibri.JibriStatusPacketExt@101e64f1
+Jibri 2026-12-27 04:14:00.119 FINE: [66] MucClientManager.saveExtension#185: Replacing presence extension: org.jitsi.xmpp.extensions.jibri.JibriStatusPacketExt@59859c63
+Jibri 2026-12-27 04:14:00.121 FINE: [43] org.jitsi.xmpp.extensions.DefaultPacketExtensionProvider.parse: Could not find a provider for element busy-status from namespace http://jitsi.org/protocol/jibri
+Jibri 2026-12-27 04:14:00.122 FINE: [43] org.jitsi.xmpp.extensions.DefaultPacketExtensionProvider.parse: Could not find a provider for element health-status from namespace http://jitsi.org/protocol/health
+Jibri 2026-12-27 04:14:23.559 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 04:15:13.168 FINE: [44] [hostname=32.197.78.186 id=32.197.78.186] MucClient$3.handleIQRequest#565: Received an IQ with type set: IQ Stanza (jibri http://jitsi.org/protocol/jibri) [to=jibri@auth.meet.jitsi/tQaV_ZiuD68b,from=jibribrewery@internal-muc.meet.jitsi/focus,id=amlicmlAYXV0aC5tZWV0LmppdHNpL3RRYVZfWml1RDY4YgBJNVo3Ny0yNjkA+kSL9VM8di8=,type=set,]
+Jibri 2026-12-27 04:15:13.168 INFO: [44] XmppApi.handleJibriIq#229: Received JibriIq action=start mode=file room=testing@muc.meet.jitsi session=aa974d2c-f43c-4c12-9db1-0a5f31dd601a from environment [MucClient id=32.197.78.186 hostname=32.197.78.186]
+Jibri 2026-12-27 04:15:13.168 INFO: [44] XmppApi.handleStartJibriIq#264: Received start request, starting service
+Jibri 2026-12-27 04:15:13.171 INFO: [44] XmppApi.handleStartService#378: Parsed call url info: CallUrlInfo(baseUrl='https://32.197.78.186', callName='testing', urlParams=empty)
+Jibri 2026-12-27 04:15:13.171 INFO: [44] JibriManager.startFileRecording#128: Starting a file recording, sessionId=aa974d2c-f43c-4c12-9db1-0a5f31dd601a, call=CallParams(callUrlInfo=CallUrlInfo(baseUrl='https://32.197.78.186', callName='testing', urlParams=empty), email='', passcode=null, callStatsUsernameOverride=, displayName=)
+Jibri 2026-12-27 04:15:13.171 FINE: [44] [session_id=aa974d2c-f43c-4c12-9db1-0a5f31dd601a] FfmpegCapturer.<init>#76: Detected OS: LINUX
+Jibri 2026-12-27 04:15:13.172 FINE: [44] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Trying to retrieve key 'jibri.chrome.flags' from source 'config' as type kotlin.collections.List<kotlin.String>
+Jibri 2026-12-27 04:15:13.172 FINE: [44] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Found value [--use-fake-ui-for-media-stream, --start-maximized, --kiosk, --enabled, --autoplay-policy=no-user-gesture-required] for key 'jibri.chrome.flags' from source 'config' as type kotlin.collections.List<kotlin.String>
+Jibri 2026-12-27 04:15:13.564 WARNING: [44] org.openqa.selenium.devtools.CdpVersionFinder.findNearestMatch: Unable to find CDP implementation matching {0}
+Jibri 2026-12-27 04:15:13.564 WARNING: [44] org.openqa.selenium.chromium.ChromiumDriver.lambda$new$3: Unable to find version of CDP to use for 143.0.7499.40. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.43.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Jibri 2026-12-27 04:15:13.573 FINE: [44] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: checking for value via suppliers:
+  LambdaSupplier: 'JibriConfig::recordingDirectory'
+  ConfigSourceSupplier: key: 'jibri.recording.recordings-directory', type: 'kotlin.String', source: 'config'
+Jibri 2026-12-27 04:15:13.573 FINE: [44] MainKt$setupMetaconfigLogger$1.debug#234: LambdaSupplier: Trying to retrieve value via JibriConfig::recordingDirectory
+Jibri 2026-12-27 04:15:13.573 FINE: [44] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: failed to find value via LambdaSupplier: 'JibriConfig::recordingDirectory': org.jitsi.metaconfig.ConfigException$UnableToRetrieve$Error: class java.lang.NullPointerException
+Jibri 2026-12-27 04:15:13.573 FINE: [44] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Trying to retrieve key 'jibri.recording.recordings-directory' from source 'config' as type kotlin.String
+Jibri 2026-12-27 04:15:13.574 FINE: [44] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Found value /config/recordings for key 'jibri.recording.recordings-directory' from source 'config' as type kotlin.String
+Jibri 2026-12-27 04:15:13.575 FINE: [44] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: value found via ConfigSourceSupplier: key: 'jibri.recording.recordings-directory', type: 'kotlin.String', source: 'config'
+Jibri 2026-12-27 04:15:13.575 FINE: [44] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: checking for value via suppliers:
+  LambdaSupplier: 'JibriConfig::finalizeRecordingScriptPath'
+  ConfigSourceSupplier: key: 'jibri.recording.finalize-script', type: 'kotlin.String', source: 'config'
+Jibri 2026-12-27 04:15:13.575 FINE: [44] MainKt$setupMetaconfigLogger$1.debug#234: LambdaSupplier: Trying to retrieve value via JibriConfig::finalizeRecordingScriptPath
+Jibri 2026-12-27 04:15:13.575 FINE: [44] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: failed to find value via LambdaSupplier: 'JibriConfig::finalizeRecordingScriptPath': org.jitsi.metaconfig.ConfigException$UnableToRetrieve$Error: class java.lang.NullPointerException
+Jibri 2026-12-27 04:15:13.575 FINE: [44] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Trying to retrieve key 'jibri.recording.finalize-script' from source 'config' as type kotlin.String
+Jibri 2026-12-27 04:15:13.576 FINE: [44] MainKt$setupMetaconfigLogger$1.debug#234: ConfigSourceSupplier: Found value /path/to/finalize for key 'jibri.recording.finalize-script' from source 'config' as type kotlin.String
+Jibri 2026-12-27 04:15:13.577 FINE: [44] MainKt$setupMetaconfigLogger$1.debug#234: FallbackSupplier: value found via ConfigSourceSupplier: key: 'jibri.recording.finalize-script', type: 'kotlin.String', source: 'config'
+Jibri 2026-12-27 04:15:13.577 INFO: [44] [session_id=aa974d2c-f43c-4c12-9db1-0a5f31dd601a] FileRecordingJibriService.<init>#142: Writing recording to /config/recordings/aa974d2c-f43c-4c12-9db1-0a5f31dd601a, finalize script path /path/to/finalize
+Jibri 2026-12-27 04:15:13.579 FINE: [44] JibriMetrics.incrementStatsDCounter#41: Incrementing statsd counter: start:recording
+Jibri 2026-12-27 04:15:13.579 INFO: [44] JibriStatusManager$special$$inlined$observable$1.afterChange#75: Busy status has changed: IDLE -> BUSY
+Jibri 2026-12-27 04:15:13.579 FINE: [44] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 04:15:13.580 INFO: [44] XmppApi.updatePresence#202: Jibri reports its status is now JibriStatus(busyStatus=BUSY, health=OverallHealth(healthStatus=HEALTHY, details={})), publishing presence to connections
+Jibri 2026-12-27 04:15:13.580 FINE: [44] MucClientManager.setPresenceExtension#160: Setting a presence extension: org.jitsi.xmpp.extensions.jibri.JibriStatusPacketExt@2e3b90c0
+Jibri 2026-12-27 04:15:13.580 FINE: [44] MucClientManager.saveExtension#185: Replacing presence extension: org.jitsi.xmpp.extensions.jibri.JibriStatusPacketExt@101e64f1
+Jibri 2026-12-27 04:15:13.581 INFO: [44] XmppApi.handleStartJibriIq#277: Sending 'pending' response to start IQ
+Jibri 2026-12-27 04:15:13.584 INFO: [89] AbstractPageObject.visit#33: Visiting url CallUrlInfo(baseUrl='https://32.197.78.186', callName='testing', urlParams=not-empty)
+Jibri 2026-12-27 04:15:13.585 FINE: [43] org.jitsi.xmpp.extensions.DefaultPacketExtensionProvider.parse: Could not find a provider for element busy-status from namespace http://jitsi.org/protocol/jibri
+Jibri 2026-12-27 04:15:13.586 FINE: [43] org.jitsi.xmpp.extensions.DefaultPacketExtensionProvider.parse: Could not find a provider for element health-status from namespace http://jitsi.org/protocol/health
+Jibri 2026-12-27 04:15:13.678 INFO: [89] AbstractPageObject.visit#39: Waited 92.472158ms for driver to load page
+Jibri 2026-12-27 04:15:13.687 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:14.194 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:14.700 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:15.207 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:15.716 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:16.222 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:16.727 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:17.233 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:17.740 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:18.245 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:18.752 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:19.257 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:19.771 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:20.277 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:20.784 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:21.290 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:21.798 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:22.304 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:22.809 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:23.314 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:23.559 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 04:15:23.820 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:24.325 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:24.830 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:25.339 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:25.844 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:26.350 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:26.855 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:27.361 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:27.866 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:28.371 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:28.877 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:29.382 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:29.890 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:30.395 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:30.901 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:31.406 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:31.911 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:32.417 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:32.924 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:33.429 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:33.935 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:34.441 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:34.947 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:35.454 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:35.959 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:36.464 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:36.970 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:37.479 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:37.986 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:38.494 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:39.001 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:39.508 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:40.014 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:40.520 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:41.025 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:41.531 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:42.037 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:42.543 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:43.048 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:43.553 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:44.058 FINE: [89] CallPage.visit$lambda$0$0#60: Not joined yet: APP is not defined
+Jibri 2026-12-27 04:15:44.059 SEVERE: [89] CallPage.visit#67: Timed out waiting for call page to load
+Jibri 2026-12-27 04:15:44.059 INFO: [89] [session_id=aa974d2c-f43c-4c12-9db1-0a5f31dd601a] JibriSelenium.onSeleniumStateChange#216: Transitioning from state Starting up to Error: FailedToJoinCall SESSION Failed to join the call
+Jibri 2026-12-27 04:15:44.059 INFO: [89] [session_id=aa974d2c-f43c-4c12-9db1-0a5f31dd601a] StatefulJibriService.onServiceStateChange#39: File recording service transitioning from state Starting up to Error: FailedToJoinCall SESSION Failed to join the call
+Jibri 2026-12-27 04:15:44.059 INFO: [89] XmppApi.createServiceStatusHandler$lambda$0#313: Current service had an error Error: FailedToJoinCall SESSION Failed to join the call, sending error iq status=off failureReason=error shouldRetry=true
+Jibri 2026-12-27 04:15:44.059 FINE: [89] JibriMetrics.incrementStatsDCounter#41: Incrementing statsd counter: stop:recording
+Jibri 2026-12-27 04:15:44.060 INFO: [89] JibriManager.stopService#253: Stopping the current service
+Jibri 2026-12-27 04:15:44.060 INFO: [89] [session_id=aa974d2c-f43c-4c12-9db1-0a5f31dd601a] FileRecordingJibriService.stop#192: Stopping capturer
+Jibri 2026-12-27 04:15:44.060 INFO: [89] [session_id=aa974d2c-f43c-4c12-9db1-0a5f31dd601a] JibriSubprocess.stop#91: Stopping ffmpeg process
+Jibri 2026-12-27 04:15:44.060 INFO: [89] [session_id=aa974d2c-f43c-4c12-9db1-0a5f31dd601a] JibriSubprocess.stop#105: ffmpeg exited with value null
+Jibri 2026-12-27 04:15:44.060 INFO: [89] [session_id=aa974d2c-f43c-4c12-9db1-0a5f31dd601a] FileRecordingJibriService.stop#194: Quitting selenium
+Jibri 2026-12-27 04:15:44.060 INFO: [89] [session_id=aa974d2c-f43c-4c12-9db1-0a5f31dd601a] FileRecordingJibriService.stop#201: No media was recorded, deleting directory and skipping metadata file & finalize
+Jibri 2026-12-27 04:15:44.060 INFO: [89] [session_id=aa974d2c-f43c-4c12-9db1-0a5f31dd601a] JibriSelenium.leaveCallAndQuitBrowser#402: Leaving call and quitting browser
+Jibri 2026-12-27 04:15:44.060 INFO: [89] [session_id=aa974d2c-f43c-4c12-9db1-0a5f31dd601a] JibriSelenium.leaveCallAndQuitBrowser#405: Recurring call status checks cancelled
+Jibri 2026-12-27 04:15:44.064 INFO: [89] [session_id=aa974d2c-f43c-4c12-9db1-0a5f31dd601a] JibriSelenium.leaveCallAndQuitBrowser#411: Got 0 log entries for type browser
+Jibri 2026-12-27 04:15:44.083 INFO: [89] [session_id=aa974d2c-f43c-4c12-9db1-0a5f31dd601a] JibriSelenium.leaveCallAndQuitBrowser#411: Got 1047 log entries for type driver
+Jibri 2026-12-27 04:15:44.112 INFO: [89] [session_id=aa974d2c-f43c-4c12-9db1-0a5f31dd601a] JibriSelenium.leaveCallAndQuitBrowser#420: Leaving web call
+Jibri 2026-12-27 04:15:44.127 INFO: [89] [session_id=aa974d2c-f43c-4c12-9db1-0a5f31dd601a] JibriSelenium.leaveCallAndQuitBrowser#427: Quitting chrome driver
+Jibri 2026-12-27 04:15:44.200 INFO: [89] [session_id=aa974d2c-f43c-4c12-9db1-0a5f31dd601a] JibriSelenium.leaveCallAndQuitBrowser#429: Chrome driver quit
+Jibri 2026-12-27 04:15:44.200 INFO: [89] JibriStatusManager$special$$inlined$observable$1.afterChange#75: Busy status has changed: BUSY -> IDLE
+Jibri 2026-12-27 04:15:44.201 FINE: [89] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 04:15:44.201 INFO: [89] XmppApi.updatePresence#202: Jibri reports its status is now JibriStatus(busyStatus=IDLE, health=OverallHealth(healthStatus=HEALTHY, details={})), publishing presence to connections
+Jibri 2026-12-27 04:15:44.201 FINE: [89] MucClientManager.setPresenceExtension#160: Setting a presence extension: org.jitsi.xmpp.extensions.jibri.JibriStatusPacketExt@333d561b
+Jibri 2026-12-27 04:15:44.201 FINE: [89] MucClientManager.saveExtension#185: Replacing presence extension: org.jitsi.xmpp.extensions.jibri.JibriStatusPacketExt@2e3b90c0
+Jibri 2026-12-27 04:15:44.203 FINE: [43] org.jitsi.xmpp.extensions.DefaultPacketExtensionProvider.parse: Could not find a provider for element busy-status from namespace http://jitsi.org/protocol/jibri
+Jibri 2026-12-27 04:15:44.204 FINE: [43] org.jitsi.xmpp.extensions.DefaultPacketExtensionProvider.parse: Could not find a provider for element health-status from namespace http://jitsi.org/protocol/health
+Jibri 2026-12-27 04:16:23.559 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 04:17:23.559 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status
+Jibri 2026-12-27 04:18:23.559 FINE: [15] WebhookClient$updateStatus$1.invokeSuspend#91: Updating 0 subscribers of status

@@ -1,0 +1,392 @@
+Jibri 2026-12-27 04:19:20.488 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: ffmpeg version 5.1.9-0+deb12u1 Copyright (c) 2000-2026 the FFmpeg developers
+Jibri 2026-12-27 04:19:20.488 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:   built with gcc 12 (Debian 12.2.0-14+deb12u1)
+Jibri 2026-12-27 04:19:20.558 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:   configuration: --prefix=/usr --extra-version=0+deb12u1 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --enable-gnutls --enable-ladspa --enable-libaom --enable-libass --enable-libbluray --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libjack --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-libpulse --enable-librabbitmq --enable-librist --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-libzmq --enable-libzvbi --enable-lv2 --enable-omx --enable-openal --enable-opencl --enable-opengl --enable-sdl2 --disable-sndio --enable-libjxl --enable-pocketsphinx --enable-librsvg --enable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-libx264 --enable-libplacebo --enable-librav1e --enable-shared
+Jibri 2026-12-27 04:19:20.558 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:   libavutil      57. 28.100 / 57. 28.100
+Jibri 2026-12-27 04:19:20.558 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:   libavcodec     59. 37.100 / 59. 37.100
+Jibri 2026-12-27 04:19:20.559 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:   libavformat    59. 27.100 / 59. 27.100
+Jibri 2026-12-27 04:19:20.559 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:   libavdevice    59.  7.100 / 59.  7.100
+Jibri 2026-12-27 04:19:20.559 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:   libavfilter     8. 44.100 /  8. 44.100
+Jibri 2026-12-27 04:19:20.559 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:   libswscale      6.  7.100 /  6.  7.100
+Jibri 2026-12-27 04:19:20.559 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:   libswresample   4.  7.100 /  4.  7.100
+Jibri 2026-12-27 04:19:20.559 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:   libpostproc    56.  6.100 / 56.  6.100
+Jibri 2026-12-27 04:19:20.559 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: [x11grab @ 0x633fb2c9be80] Stream #0: not enough frames to estimate rate; consider increasing probesize
+Jibri 2026-12-27 04:19:20.559 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: Input #0, x11grab, from ':0.0+0,0':
+Jibri 2026-12-27 04:19:20.559 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:   Duration: N/A, start: 1798327160.518482, bitrate: 884736 kb/s
+Jibri 2026-12-27 04:19:21.560 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:   Stream #0:0: Video: rawvideo (BGR[0] / 0x524742), bgr0, 1280x720, 884736 kb/s, 30 fps, 1000k tbr, 1000k tbn
+Jibri 2026-12-27 04:19:21.598 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: Guessed Channel Layout for Input Stream #1.0 : stereo
+Jibri 2026-12-27 04:19:21.598 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: Input #1, pulse, from 'default':
+Jibri 2026-12-27 04:19:21.598 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:   Duration: N/A, start: 1798327161.190750, bitrate: 1536 kb/s
+Jibri 2026-12-27 04:19:21.598 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:   Stream #1:0: Audio: pcm_s16le, 48000 Hz, stereo, s16, 1536 kb/s
+Jibri 2026-12-27 04:19:21.598 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: timestamp is deprecated, set the 'creation_time' metadata tag instead.
+Jibri 2026-12-27 04:19:21.598 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: Stream mapping:
+Jibri 2026-12-27 04:19:21.598 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:   Stream #0:0 -> #0:0 (rawvideo (native) -> h264 (libx264))
+Jibri 2026-12-27 04:19:21.598 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:   Stream #1:0 -> #0:1 (pcm_s16le (native) -> aac (native))
+Jibri 2026-12-27 04:19:21.598 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: Press [q] to stop, [?] for help
+Jibri 2026-12-27 04:19:21.598 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x633fb2cb4bc0] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2 AVX512
+Jibri 2026-12-27 04:19:21.598 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x633fb2cb4bc0] profile Constrained Baseline, level 3.1, 4:2:0, 8-bit
+Jibri 2026-12-27 04:19:22.599 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x633fb2cb4bc0] 264 - core 164 r3095 baee400 - H.264/MPEG-4 AVC codec - Copyleft 2003-2022 - http://www.videolan.org/x264.html - options: cabac=0 ref=1 deblock=0:0:0 analyse=0:0 me=dia subme=0 psy=1 psy_rd=1.00:0.00 mixed_ref=0 me_range=16 chroma_me=1 trellis=0 8x8dct=0 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=0 threads=3 lookahead_threads=1 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=0 weightp=0 keyint=250 keyint_min=25 scenecut=0 intra_refresh=0 rc=crf mbtree=0 crf=25.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=0
+Jibri 2026-12-27 04:19:22.599 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: Output #0, mp4, to '/config/recordings/05c9f926-0979-41ca-8b4e-373653b4ba6e/testing_2026-12-27-04-19-18.mp4':
+Jibri 2026-12-27 04:19:22.599 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:   Metadata:
+Jibri 2026-12-27 04:19:22.599 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:     creation_time   : 2026-12-26T23:19:21+0000
+Jibri 2026-12-27 04:19:22.599 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:     encoder         : Lavf59.27.100
+Jibri 2026-12-27 04:19:22.599 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:   Stream #0:0: Video: h264 (avc1 / 0x31637661), yuv420p(tv, progressive), 1280x720, q=2-31, 30 fps, 15360 tbn
+Jibri 2026-12-27 04:19:22.599 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:     Metadata:
+Jibri 2026-12-27 04:19:22.599 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:       encoder         : Lavc59.37.100 libx264
+Jibri 2026-12-27 04:19:22.599 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:     Side data:
+Jibri 2026-12-27 04:19:22.599 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:       cpb: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+Jibri 2026-12-27 04:19:22.599 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:   Stream #0:1: Audio: aac (LC) (mp4a / 0x6134706D), 44100 Hz, stereo, fltp, 128 kb/s
+Jibri 2026-12-27 04:19:22.599 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:     Metadata:
+Jibri 2026-12-27 04:19:22.599 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:       encoder         : Lavc59.37.100 aac
+Jibri 2026-12-27 04:19:22.599 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=    1 fps=0.0 q=0.0 size=       0kB time=00:00:00.00 bitrate=N/A speed=   0x    
+Jibri 2026-12-27 04:19:22.599 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=   29 fps=0.0 q=15.0 size=       0kB time=00:00:00.81 bitrate=   0.5kbits/s speed=1.52x    
+Jibri 2026-12-27 04:19:23.599 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=   45 fps= 43 q=15.0 size=       0kB time=00:00:01.33 bitrate=   0.3kbits/s speed=1.28x    
+Jibri 2026-12-27 04:19:23.600 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=   60 fps= 39 q=15.0 size=       0kB time=00:00:01.83 bitrate=   0.2kbits/s speed=1.19x    
+Jibri 2026-12-27 04:19:24.600 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=   74 fps= 36 q=15.0 size=       0kB time=00:00:02.30 bitrate=   0.2kbits/s speed=1.13x    
+Jibri 2026-12-27 04:19:24.600 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=   89 fps= 35 q=15.0 size=       0kB time=00:00:02.80 bitrate=   0.1kbits/s speed= 1.1x    
+Jibri 2026-12-27 04:19:25.600 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=  104 fps= 34 q=15.0 size=       0kB time=00:00:03.32 bitrate=   0.1kbits/s speed=1.09x    
+Jibri 2026-12-27 04:19:25.600 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=  120 fps= 34 q=15.0 size=       0kB time=00:00:03.83 bitrate=   0.1kbits/s speed=1.08x    
+Jibri 2026-12-27 04:19:26.601 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=  135 fps= 33 q=15.0 size=       0kB time=00:00:04.34 bitrate=   0.1kbits/s speed=1.07x    
+Jibri 2026-12-27 04:19:26.601 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=  150 fps= 33 q=15.0 size=       0kB time=00:00:04.85 bitrate=   0.1kbits/s speed=1.06x    
+Jibri 2026-12-27 04:19:27.601 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=  166 fps= 33 q=15.0 size=       0kB time=00:00:05.36 bitrate=   0.1kbits/s speed=1.06x    
+Jibri 2026-12-27 04:19:27.601 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=  181 fps= 32 q=15.0 size=       0kB time=00:00:05.87 bitrate=   0.1kbits/s speed=1.05x    
+Jibri 2026-12-27 04:19:28.602 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=  196 fps= 32 q=15.0 size=       0kB time=00:00:06.38 bitrate=   0.1kbits/s speed=1.05x    
+Jibri 2026-12-27 04:19:28.602 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=  210 fps= 32 q=15.0 size=       0kB time=00:00:06.89 bitrate=   0.1kbits/s speed=1.04x    
+Jibri 2026-12-27 04:19:29.602 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=  226 fps= 32 q=15.0 size=       0kB time=00:00:07.40 bitrate=   0.1kbits/s speed=1.04x    
+Jibri 2026-12-27 04:19:29.602 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=  241 fps= 32 q=15.0 size=       0kB time=00:00:07.87 bitrate=   0.0kbits/s speed=1.03x    
+Jibri 2026-12-27 04:19:30.603 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=  256 fps= 32 q=17.0 size=       0kB time=00:00:08.38 bitrate=   0.0kbits/s speed=1.03x    
+Jibri 2026-12-27 04:19:30.604 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=  272 fps= 32 q=15.0 size=       0kB time=00:00:08.90 bitrate=   0.0kbits/s speed=1.03x    
+Jibri 2026-12-27 04:19:31.517 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=  287 fps= 31 q=15.0 size=       0kB time=00:00:09.40 bitrate=   0.0kbits/s speed=1.03x    
+Jibri 2026-12-27 04:19:31.517 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=  302 fps= 31 q=15.0 size=       0kB time=00:00:09.91 bitrate=   0.0kbits/s speed=1.03x    
+Jibri 2026-12-27 04:19:31.517 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=  309 fps= 31 q=-1.0 Lsize=     173kB time=00:00:10.26 bitrate= 137.7kbits/s speed=1.03x    
+Jibri 2026-12-27 04:19:31.517 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: video:34kB audio:129kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 6.030054%
+Jibri 2026-12-27 04:19:31.518 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x633fb2cb4bc0] frame I:2     Avg QP:17.00  size: 10510
+Jibri 2026-12-27 04:19:31.518 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x633fb2cb4bc0] frame P:307   Avg QP:15.10  size:    43
+Jibri 2026-12-27 04:19:31.518 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x633fb2cb4bc0] mb I  I16..4: 100.0%  0.0%  0.0%
+Jibri 2026-12-27 04:19:31.518 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x633fb2cb4bc0] mb P  I16..4:  0.0%  0.0%  0.0%  P16..4:  0.0%  0.0%  0.0%  0.0%  0.0%    skip:99.9%
+Jibri 2026-12-27 04:19:31.518 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x633fb2cb4bc0] coded y,uvDC,uvAC intra: 3.2% 3.0% 2.8% inter: 0.0% 0.0% 0.0%
+Jibri 2026-12-27 04:19:31.518 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x633fb2cb4bc0] i16 v,h,dc,p: 95%  2%  2%  0%
+Jibri 2026-12-27 04:19:31.518 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x633fb2cb4bc0] i8c dc,h,v,p: 95%  3%  2%  0%
+Jibri 2026-12-27 04:19:31.518 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x633fb2cb4bc0] kb/s:26.70
+Jibri 2026-12-27 04:19:31.518 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: [aac @ 0x633fb2cb6280] Qavg: 16296.242
+Jibri 2026-12-27 04:19:31.518 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: Exiting normally, received signal 2.
+Jibri 2026-12-27 04:19:59.147 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: ffmpeg version 5.1.9-0+deb12u1 Copyright (c) 2000-2026 the FFmpeg developers
+Jibri 2026-12-27 04:19:59.147 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:   built with gcc 12 (Debian 12.2.0-14+deb12u1)
+Jibri 2026-12-27 04:19:59.217 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:   configuration: --prefix=/usr --extra-version=0+deb12u1 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --enable-gnutls --enable-ladspa --enable-libaom --enable-libass --enable-libbluray --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libjack --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-libpulse --enable-librabbitmq --enable-librist --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-libzmq --enable-libzvbi --enable-lv2 --enable-omx --enable-openal --enable-opencl --enable-opengl --enable-sdl2 --disable-sndio --enable-libjxl --enable-pocketsphinx --enable-librsvg --enable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-libx264 --enable-libplacebo --enable-librav1e --enable-shared
+Jibri 2026-12-27 04:19:59.217 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:   libavutil      57. 28.100 / 57. 28.100
+Jibri 2026-12-27 04:19:59.217 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:   libavcodec     59. 37.100 / 59. 37.100
+Jibri 2026-12-27 04:19:59.217 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:   libavformat    59. 27.100 / 59. 27.100
+Jibri 2026-12-27 04:19:59.217 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:   libavdevice    59.  7.100 / 59.  7.100
+Jibri 2026-12-27 04:19:59.217 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:   libavfilter     8. 44.100 /  8. 44.100
+Jibri 2026-12-27 04:19:59.217 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:   libswscale      6.  7.100 /  6.  7.100
+Jibri 2026-12-27 04:19:59.217 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:   libswresample   4.  7.100 /  4.  7.100
+Jibri 2026-12-27 04:19:59.217 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:   libpostproc    56.  6.100 / 56.  6.100
+Jibri 2026-12-27 04:19:59.217 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: [x11grab @ 0x5da0f721fe80] Stream #0: not enough frames to estimate rate; consider increasing probesize
+Jibri 2026-12-27 04:19:59.217 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: Input #0, x11grab, from ':0.0+0,0':
+Jibri 2026-12-27 04:19:59.217 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:   Duration: N/A, start: 1798327199.180436, bitrate: 884736 kb/s
+Jibri 2026-12-27 04:20:00.217 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:   Stream #0:0: Video: rawvideo (BGR[0] / 0x524742), bgr0, 1280x720, 884736 kb/s, 30 fps, 1000k tbr, 1000k tbn
+Jibri 2026-12-27 04:20:00.261 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: Guessed Channel Layout for Input Stream #1.0 : stereo
+Jibri 2026-12-27 04:20:00.261 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: Input #1, pulse, from 'default':
+Jibri 2026-12-27 04:20:00.261 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:   Duration: N/A, start: 1798327199.850423, bitrate: 1536 kb/s
+Jibri 2026-12-27 04:20:00.261 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:   Stream #1:0: Audio: pcm_s16le, 48000 Hz, stereo, s16, 1536 kb/s
+Jibri 2026-12-27 04:20:00.261 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: timestamp is deprecated, set the 'creation_time' metadata tag instead.
+Jibri 2026-12-27 04:20:00.261 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: Stream mapping:
+Jibri 2026-12-27 04:20:00.261 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:   Stream #0:0 -> #0:0 (rawvideo (native) -> h264 (libx264))
+Jibri 2026-12-27 04:20:00.261 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:   Stream #1:0 -> #0:1 (pcm_s16le (native) -> aac (native))
+Jibri 2026-12-27 04:20:00.261 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: Press [q] to stop, [?] for help
+Jibri 2026-12-27 04:20:00.261 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x5da0f7238bc0] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2 AVX512
+Jibri 2026-12-27 04:20:00.261 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x5da0f7238bc0] profile Constrained Baseline, level 3.1, 4:2:0, 8-bit
+Jibri 2026-12-27 04:20:01.263 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x5da0f7238bc0] 264 - core 164 r3095 baee400 - H.264/MPEG-4 AVC codec - Copyleft 2003-2022 - http://www.videolan.org/x264.html - options: cabac=0 ref=1 deblock=0:0:0 analyse=0:0 me=dia subme=0 psy=1 psy_rd=1.00:0.00 mixed_ref=0 me_range=16 chroma_me=1 trellis=0 8x8dct=0 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=0 threads=3 lookahead_threads=1 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=0 weightp=0 keyint=250 keyint_min=25 scenecut=0 intra_refresh=0 rc=crf mbtree=0 crf=25.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=0
+Jibri 2026-12-27 04:20:01.265 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: Output #0, mp4, to '/config/recordings/fa9d0c9a-e896-4adc-ac51-bb8c1e36ec45/testing_2026-12-27-04-19-57.mp4':
+Jibri 2026-12-27 04:20:01.265 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:   Metadata:
+Jibri 2026-12-27 04:20:01.265 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:     creation_time   : 2026-12-26T23:20:00+0000
+Jibri 2026-12-27 04:20:01.265 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:     encoder         : Lavf59.27.100
+Jibri 2026-12-27 04:20:01.265 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:   Stream #0:0: Video: h264 (avc1 / 0x31637661), yuv420p(tv, progressive), 1280x720, q=2-31, 30 fps, 15360 tbn
+Jibri 2026-12-27 04:20:01.265 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:     Metadata:
+Jibri 2026-12-27 04:20:01.265 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:       encoder         : Lavc59.37.100 libx264
+Jibri 2026-12-27 04:20:01.265 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:     Side data:
+Jibri 2026-12-27 04:20:01.265 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:       cpb: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+Jibri 2026-12-27 04:20:01.265 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:   Stream #0:1: Audio: aac (LC) (mp4a / 0x6134706D), 44100 Hz, stereo, fltp, 128 kb/s
+Jibri 2026-12-27 04:20:01.265 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:     Metadata:
+Jibri 2026-12-27 04:20:01.265 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:       encoder         : Lavc59.37.100 aac
+Jibri 2026-12-27 04:20:01.265 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: frame=    1 fps=0.0 q=0.0 size=       0kB time=00:00:00.00 bitrate=N/A speed=   0x    
+Jibri 2026-12-27 04:20:01.265 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: frame=   29 fps=0.0 q=15.0 size=       0kB time=00:00:00.81 bitrate=   0.5kbits/s speed=1.54x    
+Jibri 2026-12-27 04:20:02.266 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: frame=   45 fps= 44 q=15.0 size=       0kB time=00:00:01.33 bitrate=   0.3kbits/s speed= 1.3x    
+Jibri 2026-12-27 04:20:02.266 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: frame=   58 fps= 38 q=15.0 size=       0kB time=00:00:01.83 bitrate=   0.2kbits/s speed= 1.2x    
+Jibri 2026-12-27 04:20:03.266 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: frame=   74 fps= 36 q=15.0 size=       0kB time=00:00:02.30 bitrate=   0.2kbits/s speed=1.13x    
+Jibri 2026-12-27 04:20:03.267 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: frame=   89 fps= 35 q=15.0 size=       0kB time=00:00:02.80 bitrate=   0.1kbits/s speed= 1.1x    
+Jibri 2026-12-27 04:20:04.267 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: frame=  104 fps= 34 q=15.0 size=       0kB time=00:00:03.32 bitrate=   0.1kbits/s speed=1.09x    
+Jibri 2026-12-27 04:20:04.267 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: frame=  120 fps= 34 q=15.0 size=       0kB time=00:00:03.83 bitrate=   0.1kbits/s speed=1.08x    
+Jibri 2026-12-27 04:20:05.267 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: frame=  135 fps= 33 q=15.0 size=       0kB time=00:00:04.34 bitrate=   0.1kbits/s speed=1.07x    
+Jibri 2026-12-27 04:20:05.267 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: frame=  149 fps= 33 q=15.0 size=       0kB time=00:00:04.85 bitrate=   0.1kbits/s speed=1.07x    
+Jibri 2026-12-27 04:20:06.267 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: frame=  164 fps= 32 q=15.0 size=       0kB time=00:00:05.36 bitrate=   0.1kbits/s speed=1.06x    
+Jibri 2026-12-27 04:20:06.267 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: frame=  180 fps= 32 q=15.0 size=       0kB time=00:00:05.87 bitrate=   0.1kbits/s speed=1.05x    
+Jibri 2026-12-27 04:20:07.268 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: frame=  195 fps= 32 q=15.0 size=       0kB time=00:00:06.38 bitrate=   0.1kbits/s speed=1.05x    
+Jibri 2026-12-27 04:20:07.268 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: frame=  210 fps= 32 q=15.0 size=       0kB time=00:00:06.84 bitrate=   0.1kbits/s speed=1.04x    
+Jibri 2026-12-27 04:20:08.268 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: frame=  226 fps= 32 q=15.0 size=       0kB time=00:00:07.36 bitrate=   0.1kbits/s speed=1.04x    
+Jibri 2026-12-27 04:20:08.268 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: frame=  241 fps= 32 q=15.0 size=       0kB time=00:00:07.87 bitrate=   0.0kbits/s speed=1.04x    
+Jibri 2026-12-27 04:20:09.268 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: frame=  256 fps= 32 q=17.0 size=       0kB time=00:00:08.38 bitrate=   0.0kbits/s speed=1.03x    
+Jibri 2026-12-27 04:20:09.269 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: frame=  272 fps= 32 q=15.0 size=       0kB time=00:00:08.90 bitrate=   0.0kbits/s speed=1.03x    
+Jibri 2026-12-27 04:20:10.269 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: frame=  287 fps= 31 q=15.0 size=       0kB time=00:00:09.40 bitrate=   0.0kbits/s speed=1.03x    
+Jibri 2026-12-27 04:20:10.269 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: frame=  302 fps= 31 q=15.0 size=       0kB time=00:00:09.91 bitrate=   0.0kbits/s speed=1.03x    
+Jibri 2026-12-27 04:20:11.111 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: frame=  318 fps= 31 q=15.0 size=       0kB time=00:00:10.43 bitrate=   0.0kbits/s speed=1.03x    
+Jibri 2026-12-27 04:20:11.111 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: frame=  332 fps= 31 q=15.0 size=       0kB time=00:00:10.90 bitrate=   0.0kbits/s speed=1.03x    
+Jibri 2026-12-27 04:20:11.111 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: frame=  338 fps= 31 q=-1.0 Lsize=     210kB time=00:00:11.23 bitrate= 152.8kbits/s speed=1.03x    
+Jibri 2026-12-27 04:20:11.111 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: video:28kB audio:171kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 5.340037%
+Jibri 2026-12-27 04:20:11.111 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x5da0f7238bc0] frame I:2     Avg QP:17.00  size: 10510
+Jibri 2026-12-27 04:20:11.111 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x5da0f7238bc0] frame P:336   Avg QP:15.06  size:    20
+Jibri 2026-12-27 04:20:11.111 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x5da0f7238bc0] mb I  I16..4: 100.0%  0.0%  0.0%
+Jibri 2026-12-27 04:20:11.111 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x5da0f7238bc0] mb P  I16..4:  0.0%  0.0%  0.0%  P16..4:  0.0%  0.0%  0.0%  0.0%  0.0%    skip:100.0%
+Jibri 2026-12-27 04:20:11.111 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x5da0f7238bc0] coded y,uvDC,uvAC intra: 2.6% 2.2% 2.1% inter: 0.0% 0.0% 0.0%
+Jibri 2026-12-27 04:20:11.111 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x5da0f7238bc0] i16 v,h,dc,p: 96%  2%  2%  0%
+Jibri 2026-12-27 04:20:11.111 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x5da0f7238bc0] i8c dc,h,v,p: 97%  1%  1%  0%
+Jibri 2026-12-27 04:20:11.111 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x5da0f7238bc0] kb/s:19.81
+Jibri 2026-12-27 04:20:11.111 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: [aac @ 0x5da0f723a280] Qavg: 13646.443
+Jibri 2026-12-27 04:20:11.111 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: Exiting normally, received signal 2.
+Jibri 2026-12-27 04:20:18.456 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: ffmpeg version 5.1.9-0+deb12u1 Copyright (c) 2000-2026 the FFmpeg developers
+Jibri 2026-12-27 04:20:18.456 INFO: [68] JibriSubprocess.launch$lambda$1$0#61:   built with gcc 12 (Debian 12.2.0-14+deb12u1)
+Jibri 2026-12-27 04:20:18.526 INFO: [68] JibriSubprocess.launch$lambda$1$0#61:   configuration: --prefix=/usr --extra-version=0+deb12u1 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --enable-gnutls --enable-ladspa --enable-libaom --enable-libass --enable-libbluray --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libjack --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-libpulse --enable-librabbitmq --enable-librist --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-libzmq --enable-libzvbi --enable-lv2 --enable-omx --enable-openal --enable-opencl --enable-opengl --enable-sdl2 --disable-sndio --enable-libjxl --enable-pocketsphinx --enable-librsvg --enable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-libx264 --enable-libplacebo --enable-librav1e --enable-shared
+Jibri 2026-12-27 04:20:18.526 INFO: [68] JibriSubprocess.launch$lambda$1$0#61:   libavutil      57. 28.100 / 57. 28.100
+Jibri 2026-12-27 04:20:18.526 INFO: [68] JibriSubprocess.launch$lambda$1$0#61:   libavcodec     59. 37.100 / 59. 37.100
+Jibri 2026-12-27 04:20:18.526 INFO: [68] JibriSubprocess.launch$lambda$1$0#61:   libavformat    59. 27.100 / 59. 27.100
+Jibri 2026-12-27 04:20:18.526 INFO: [68] JibriSubprocess.launch$lambda$1$0#61:   libavdevice    59.  7.100 / 59.  7.100
+Jibri 2026-12-27 04:20:18.526 INFO: [68] JibriSubprocess.launch$lambda$1$0#61:   libavfilter     8. 44.100 /  8. 44.100
+Jibri 2026-12-27 04:20:18.527 INFO: [68] JibriSubprocess.launch$lambda$1$0#61:   libswscale      6.  7.100 /  6.  7.100
+Jibri 2026-12-27 04:20:18.527 INFO: [68] JibriSubprocess.launch$lambda$1$0#61:   libswresample   4.  7.100 /  4.  7.100
+Jibri 2026-12-27 04:20:18.527 INFO: [68] JibriSubprocess.launch$lambda$1$0#61:   libpostproc    56.  6.100 / 56.  6.100
+Jibri 2026-12-27 04:20:18.527 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: [x11grab @ 0x5d3cc4b06e80] Stream #0: not enough frames to estimate rate; consider increasing probesize
+Jibri 2026-12-27 04:20:18.527 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: Input #0, x11grab, from ':0.0+0,0':
+Jibri 2026-12-27 04:20:18.527 INFO: [68] JibriSubprocess.launch$lambda$1$0#61:   Duration: N/A, start: 1798327218.489926, bitrate: 884736 kb/s
+Jibri 2026-12-27 04:20:19.527 INFO: [68] JibriSubprocess.launch$lambda$1$0#61:   Stream #0:0: Video: rawvideo (BGR[0] / 0x524742), bgr0, 1280x720, 884736 kb/s, 30 fps, 1000k tbr, 1000k tbn
+Jibri 2026-12-27 04:20:19.628 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: Guessed Channel Layout for Input Stream #1.0 : stereo
+Jibri 2026-12-27 04:20:19.629 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: Input #1, pulse, from 'default':
+Jibri 2026-12-27 04:20:19.629 INFO: [68] JibriSubprocess.launch$lambda$1$0#61:   Duration: N/A, start: 1798327219.159304, bitrate: 1536 kb/s
+Jibri 2026-12-27 04:20:19.629 INFO: [68] JibriSubprocess.launch$lambda$1$0#61:   Stream #1:0: Audio: pcm_s16le, 48000 Hz, stereo, s16, 1536 kb/s
+Jibri 2026-12-27 04:20:19.629 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: timestamp is deprecated, set the 'creation_time' metadata tag instead.
+Jibri 2026-12-27 04:20:19.629 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: Stream mapping:
+Jibri 2026-12-27 04:20:19.629 INFO: [68] JibriSubprocess.launch$lambda$1$0#61:   Stream #0:0 -> #0:0 (rawvideo (native) -> h264 (libx264))
+Jibri 2026-12-27 04:20:19.629 INFO: [68] JibriSubprocess.launch$lambda$1$0#61:   Stream #1:0 -> #0:1 (pcm_s16le (native) -> aac (native))
+Jibri 2026-12-27 04:20:19.629 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: Press [q] to stop, [?] for help
+Jibri 2026-12-27 04:20:19.629 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x5d3cc4b1fbc0] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2 AVX512
+Jibri 2026-12-27 04:20:19.629 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x5d3cc4b1fbc0] profile Constrained Baseline, level 3.1, 4:2:0, 8-bit
+Jibri 2026-12-27 04:20:20.631 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x5d3cc4b1fbc0] 264 - core 164 r3095 baee400 - H.264/MPEG-4 AVC codec - Copyleft 2003-2022 - http://www.videolan.org/x264.html - options: cabac=0 ref=1 deblock=0:0:0 analyse=0:0 me=dia subme=0 psy=1 psy_rd=1.00:0.00 mixed_ref=0 me_range=16 chroma_me=1 trellis=0 8x8dct=0 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=0 threads=3 lookahead_threads=1 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=0 weightp=0 keyint=250 keyint_min=25 scenecut=0 intra_refresh=0 rc=crf mbtree=0 crf=25.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=0
+Jibri 2026-12-27 04:20:20.631 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: Output #0, mp4, to '/config/recordings/80ddf1fe-e4c7-40da-878c-07197c5432bc/testing_2026-12-27-04-20-16.mp4':
+Jibri 2026-12-27 04:20:20.631 INFO: [68] JibriSubprocess.launch$lambda$1$0#61:   Metadata:
+Jibri 2026-12-27 04:20:20.631 INFO: [68] JibriSubprocess.launch$lambda$1$0#61:     creation_time   : 2026-12-26T23:20:19+0000
+Jibri 2026-12-27 04:20:20.631 INFO: [68] JibriSubprocess.launch$lambda$1$0#61:     encoder         : Lavf59.27.100
+Jibri 2026-12-27 04:20:20.631 INFO: [68] JibriSubprocess.launch$lambda$1$0#61:   Stream #0:0: Video: h264 (avc1 / 0x31637661), yuv420p(tv, progressive), 1280x720, q=2-31, 30 fps, 15360 tbn
+Jibri 2026-12-27 04:20:20.631 INFO: [68] JibriSubprocess.launch$lambda$1$0#61:     Metadata:
+Jibri 2026-12-27 04:20:20.631 INFO: [68] JibriSubprocess.launch$lambda$1$0#61:       encoder         : Lavc59.37.100 libx264
+Jibri 2026-12-27 04:20:20.631 INFO: [68] JibriSubprocess.launch$lambda$1$0#61:     Side data:
+Jibri 2026-12-27 04:20:20.631 INFO: [68] JibriSubprocess.launch$lambda$1$0#61:       cpb: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+Jibri 2026-12-27 04:20:20.631 INFO: [68] JibriSubprocess.launch$lambda$1$0#61:   Stream #0:1: Audio: aac (LC) (mp4a / 0x6134706D), 44100 Hz, stereo, fltp, 128 kb/s
+Jibri 2026-12-27 04:20:20.631 INFO: [68] JibriSubprocess.launch$lambda$1$0#61:     Metadata:
+Jibri 2026-12-27 04:20:20.631 INFO: [68] JibriSubprocess.launch$lambda$1$0#61:       encoder         : Lavc59.37.100 aac
+Jibri 2026-12-27 04:20:20.631 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: frame=    1 fps=0.0 q=0.0 size=       0kB time=00:00:00.00 bitrate=N/A speed=   0x    
+Jibri 2026-12-27 04:20:20.631 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: frame=   33 fps=0.0 q=15.0 size=       0kB time=00:00:00.93 bitrate=   0.4kbits/s speed=1.76x    
+Jibri 2026-12-27 04:20:21.631 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: frame=   48 fps= 46 q=15.0 size=       0kB time=00:00:01.43 bitrate=   0.3kbits/s speed=1.39x    
+Jibri 2026-12-27 04:20:21.631 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: frame=   62 fps= 40 q=15.0 size=       0kB time=00:00:01.95 bitrate=   0.2kbits/s speed=1.27x    
+Jibri 2026-12-27 04:20:22.632 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: frame=   77 fps= 38 q=15.0 size=       0kB time=00:00:02.46 bitrate=   0.2kbits/s speed= 1.2x    
+Jibri 2026-12-27 04:20:22.632 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: frame=   93 fps= 36 q=15.0 size=       0kB time=00:00:02.93 bitrate=   0.1kbits/s speed=1.15x    
+Jibri 2026-12-27 04:20:23.632 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: frame=  108 fps= 35 q=15.0 size=       0kB time=00:00:03.43 bitrate=   0.1kbits/s speed=1.12x    
+Jibri 2026-12-27 04:20:23.632 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: frame=  123 fps= 35 q=15.0 size=       0kB time=00:00:03.94 bitrate=   0.1kbits/s speed=1.11x    
+Jibri 2026-12-27 04:20:24.632 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: frame=  139 fps= 34 q=15.0 size=       0kB time=00:00:04.46 bitrate=   0.1kbits/s speed= 1.1x    
+Jibri 2026-12-27 04:20:24.632 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: frame=  154 fps= 34 q=15.0 size=       0kB time=00:00:04.96 bitrate=   0.1kbits/s speed=1.09x    
+Jibri 2026-12-27 04:20:25.632 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: frame=  169 fps= 33 q=15.0 size=       0kB time=00:00:05.47 bitrate=   0.1kbits/s speed=1.08x    
+Jibri 2026-12-27 04:20:25.633 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: frame=  185 fps= 33 q=15.0 size=       0kB time=00:00:06.00 bitrate=   0.1kbits/s speed=1.08x    
+Jibri 2026-12-27 04:20:26.633 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: frame=  198 fps= 33 q=15.0 size=       0kB time=00:00:06.45 bitrate=   0.1kbits/s speed=1.06x    
+Jibri 2026-12-27 04:20:26.633 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: frame=  214 fps= 33 q=15.0 size=       0kB time=00:00:06.96 bitrate=   0.1kbits/s speed=1.06x    
+Jibri 2026-12-27 04:20:27.633 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: frame=  229 fps= 32 q=15.0 size=       0kB time=00:00:07.47 bitrate=   0.1kbits/s speed=1.05x    
+Jibri 2026-12-27 04:20:27.633 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: frame=  244 fps= 32 q=15.0 size=       0kB time=00:00:07.98 bitrate=   0.0kbits/s speed=1.05x    
+Jibri 2026-12-27 04:20:28.633 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: frame=  260 fps= 32 q=15.0 size=       0kB time=00:00:08.50 bitrate=   0.0kbits/s speed=1.05x    
+Jibri 2026-12-27 04:20:28.634 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: frame=  275 fps= 32 q=15.0 size=       0kB time=00:00:09.00 bitrate=   0.0kbits/s speed=1.05x    
+Jibri 2026-12-27 04:20:29.634 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: frame=  289 fps= 32 q=15.0 size=       0kB time=00:00:09.52 bitrate=   0.0kbits/s speed=1.05x    
+Jibri 2026-12-27 04:20:29.634 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: frame=  304 fps= 32 q=15.0 size=       0kB time=00:00:10.03 bitrate=   0.0kbits/s speed=1.04x    
+Jibri 2026-12-27 04:20:30.634 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: frame=  320 fps= 32 q=15.0 size=       0kB time=00:00:10.54 bitrate=   0.0kbits/s speed=1.04x    
+Jibri 2026-12-27 04:20:30.634 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: frame=  335 fps= 32 q=15.0 size=       0kB time=00:00:11.00 bitrate=   0.0kbits/s speed=1.04x    
+Jibri 2026-12-27 04:20:31.634 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: frame=  350 fps= 31 q=15.0 size=       0kB time=00:00:11.51 bitrate=   0.0kbits/s speed=1.03x    
+Jibri 2026-12-27 04:20:31.634 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: frame=  366 fps= 31 q=15.0 size=       0kB time=00:00:12.03 bitrate=   0.0kbits/s speed=1.03x    
+Jibri 2026-12-27 04:20:32.635 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: frame=  381 fps= 31 q=15.0 size=       0kB time=00:00:12.53 bitrate=   0.0kbits/s speed=1.03x    
+Jibri 2026-12-27 04:20:32.635 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: frame=  396 fps= 31 q=15.0 size=       0kB time=00:00:13.04 bitrate=   0.0kbits/s speed=1.03x    
+Jibri 2026-12-27 04:20:33.635 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: frame=  412 fps= 31 q=15.0 size=       0kB time=00:00:13.56 bitrate=   0.0kbits/s speed=1.03x    
+Jibri 2026-12-27 04:20:33.635 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: frame=  427 fps= 31 q=15.0 size=       0kB time=00:00:14.07 bitrate=   0.0kbits/s speed=1.03x    
+Jibri 2026-12-27 04:20:34.635 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: frame=  442 fps= 31 q=15.0 size=       0kB time=00:00:14.58 bitrate=   0.0kbits/s speed=1.03x    
+Jibri 2026-12-27 04:20:34.636 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: frame=  458 fps= 31 q=15.0 size=     256kB time=00:00:15.10 bitrate= 138.9kbits/s speed=1.03x    
+Jibri 2026-12-27 04:20:35.636 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: frame=  472 fps= 31 q=15.0 size=     256kB time=00:00:15.60 bitrate= 134.4kbits/s speed=1.03x    
+Jibri 2026-12-27 04:20:35.636 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: frame=  487 fps= 31 q=15.0 size=     256kB time=00:00:16.11 bitrate= 130.2kbits/s speed=1.03x    
+Jibri 2026-12-27 04:20:35.677 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: frame=  498 fps= 31 q=-1.0 Lsize=     298kB time=00:00:16.56 bitrate= 147.6kbits/s speed=1.03x    
+Jibri 2026-12-27 04:20:35.677 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: video:30kB audio:254kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 5.295941%
+Jibri 2026-12-27 04:20:35.677 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x5d3cc4b1fbc0] frame I:2     Avg QP:17.00  size: 10510
+Jibri 2026-12-27 04:20:35.677 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x5d3cc4b1fbc0] frame P:496   Avg QP:15.04  size:    18
+Jibri 2026-12-27 04:20:35.677 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x5d3cc4b1fbc0] mb I  I16..4: 100.0%  0.0%  0.0%
+Jibri 2026-12-27 04:20:35.677 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x5d3cc4b1fbc0] mb P  I16..4:  0.0%  0.0%  0.0%  P16..4:  0.0%  0.0%  0.0%  0.0%  0.0%    skip:100.0%
+Jibri 2026-12-27 04:20:35.677 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x5d3cc4b1fbc0] coded y,uvDC,uvAC intra: 2.6% 2.2% 2.1% inter: 0.0% 0.0% 0.0%
+Jibri 2026-12-27 04:20:35.677 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x5d3cc4b1fbc0] i16 v,h,dc,p: 96%  2%  2%  0%
+Jibri 2026-12-27 04:20:35.677 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x5d3cc4b1fbc0] i8c dc,h,v,p: 97%  1%  1%  0%
+Jibri 2026-12-27 04:20:35.677 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x5d3cc4b1fbc0] kb/s:14.37
+Jibri 2026-12-27 04:20:35.677 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: [aac @ 0x5d3cc4b21280] Qavg: 15766.501
+Jibri 2026-12-27 04:20:35.677 INFO: [68] JibriSubprocess.launch$lambda$1$0#61: Exiting normally, received signal 2.
+Jibri 2026-12-27 04:20:48.895 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: ffmpeg version 5.1.9-0+deb12u1 Copyright (c) 2000-2026 the FFmpeg developers
+Jibri 2026-12-27 04:20:48.896 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:   built with gcc 12 (Debian 12.2.0-14+deb12u1)
+Jibri 2026-12-27 04:20:48.967 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:   configuration: --prefix=/usr --extra-version=0+deb12u1 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --enable-gnutls --enable-ladspa --enable-libaom --enable-libass --enable-libbluray --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libjack --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-libpulse --enable-librabbitmq --enable-librist --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-libzmq --enable-libzvbi --enable-lv2 --enable-omx --enable-openal --enable-opencl --enable-opengl --enable-sdl2 --disable-sndio --enable-libjxl --enable-pocketsphinx --enable-librsvg --enable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-libx264 --enable-libplacebo --enable-librav1e --enable-shared
+Jibri 2026-12-27 04:20:48.968 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:   libavutil      57. 28.100 / 57. 28.100
+Jibri 2026-12-27 04:20:48.968 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:   libavcodec     59. 37.100 / 59. 37.100
+Jibri 2026-12-27 04:20:48.968 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:   libavformat    59. 27.100 / 59. 27.100
+Jibri 2026-12-27 04:20:48.968 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:   libavdevice    59.  7.100 / 59.  7.100
+Jibri 2026-12-27 04:20:48.968 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:   libavfilter     8. 44.100 /  8. 44.100
+Jibri 2026-12-27 04:20:48.968 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:   libswscale      6.  7.100 /  6.  7.100
+Jibri 2026-12-27 04:20:48.968 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:   libswresample   4.  7.100 /  4.  7.100
+Jibri 2026-12-27 04:20:48.968 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:   libpostproc    56.  6.100 / 56.  6.100
+Jibri 2026-12-27 04:20:48.968 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: [x11grab @ 0x56ae0a951e80] Stream #0: not enough frames to estimate rate; consider increasing probesize
+Jibri 2026-12-27 04:20:48.968 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: Input #0, x11grab, from ':0.0+0,0':
+Jibri 2026-12-27 04:20:48.968 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:   Duration: N/A, start: 1798327248.929785, bitrate: 884736 kb/s
+Jibri 2026-12-27 04:20:49.968 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:   Stream #0:0: Video: rawvideo (BGR[0] / 0x524742), bgr0, 1280x720, 884736 kb/s, 30 fps, 1000k tbr, 1000k tbn
+Jibri 2026-12-27 04:20:50.043 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: Guessed Channel Layout for Input Stream #1.0 : stereo
+Jibri 2026-12-27 04:20:50.043 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: Input #1, pulse, from 'default':
+Jibri 2026-12-27 04:20:50.043 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:   Duration: N/A, start: 1798327249.601906, bitrate: 1536 kb/s
+Jibri 2026-12-27 04:20:50.043 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:   Stream #1:0: Audio: pcm_s16le, 48000 Hz, stereo, s16, 1536 kb/s
+Jibri 2026-12-27 04:20:50.043 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: timestamp is deprecated, set the 'creation_time' metadata tag instead.
+Jibri 2026-12-27 04:20:50.043 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: Stream mapping:
+Jibri 2026-12-27 04:20:50.043 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:   Stream #0:0 -> #0:0 (rawvideo (native) -> h264 (libx264))
+Jibri 2026-12-27 04:20:50.043 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:   Stream #1:0 -> #0:1 (pcm_s16le (native) -> aac (native))
+Jibri 2026-12-27 04:20:50.043 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: Press [q] to stop, [?] for help
+Jibri 2026-12-27 04:20:50.043 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x56ae0a96abc0] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2 AVX512
+Jibri 2026-12-27 04:20:50.043 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x56ae0a96abc0] profile Constrained Baseline, level 3.1, 4:2:0, 8-bit
+Jibri 2026-12-27 04:20:51.047 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x56ae0a96abc0] 264 - core 164 r3095 baee400 - H.264/MPEG-4 AVC codec - Copyleft 2003-2022 - http://www.videolan.org/x264.html - options: cabac=0 ref=1 deblock=0:0:0 analyse=0:0 me=dia subme=0 psy=1 psy_rd=1.00:0.00 mixed_ref=0 me_range=16 chroma_me=1 trellis=0 8x8dct=0 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=0 threads=3 lookahead_threads=1 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=0 weightp=0 keyint=250 keyint_min=25 scenecut=0 intra_refresh=0 rc=crf mbtree=0 crf=25.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=0
+Jibri 2026-12-27 04:20:51.047 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: Output #0, mp4, to '/config/recordings/2b43c24b-78aa-402a-81f8-69abd3689a4a/testing_2026-12-27-04-20-47.mp4':
+Jibri 2026-12-27 04:20:51.047 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:   Metadata:
+Jibri 2026-12-27 04:20:51.047 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:     creation_time   : 2026-12-26T23:20:50+0000
+Jibri 2026-12-27 04:20:51.047 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:     encoder         : Lavf59.27.100
+Jibri 2026-12-27 04:20:51.048 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:   Stream #0:0: Video: h264 (avc1 / 0x31637661), yuv420p(tv, progressive), 1280x720, q=2-31, 30 fps, 15360 tbn
+Jibri 2026-12-27 04:20:51.048 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:     Metadata:
+Jibri 2026-12-27 04:20:51.048 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:       encoder         : Lavc59.37.100 libx264
+Jibri 2026-12-27 04:20:51.048 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:     Side data:
+Jibri 2026-12-27 04:20:51.048 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:       cpb: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+Jibri 2026-12-27 04:20:51.048 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:   Stream #0:1: Audio: aac (LC) (mp4a / 0x6134706D), 44100 Hz, stereo, fltp, 128 kb/s
+Jibri 2026-12-27 04:20:51.048 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:     Metadata:
+Jibri 2026-12-27 04:20:51.048 INFO: [65] JibriSubprocess.launch$lambda$1$0#61:       encoder         : Lavc59.37.100 aac
+Jibri 2026-12-27 04:20:51.048 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: frame=    1 fps=0.0 q=0.0 size=       0kB time=00:00:00.00 bitrate=N/A speed=   0x    
+Jibri 2026-12-27 04:20:51.048 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: frame=   29 fps=0.0 q=15.0 size=       0kB time=00:00:00.81 bitrate=   0.5kbits/s speed=1.53x    
+Jibri 2026-12-27 04:20:52.048 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: frame=   45 fps= 44 q=15.0 size=       0kB time=00:00:01.33 bitrate=   0.3kbits/s speed=1.29x    
+Jibri 2026-12-27 04:20:52.048 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: frame=   58 fps= 38 q=15.0 size=       0kB time=00:00:01.83 bitrate=   0.2kbits/s speed=1.19x    
+Jibri 2026-12-27 04:20:53.048 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: frame=   74 fps= 36 q=15.0 size=       0kB time=00:00:02.30 bitrate=   0.2kbits/s speed=1.13x    
+Jibri 2026-12-27 04:20:53.048 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: frame=   89 fps= 35 q=15.0 size=       0kB time=00:00:02.80 bitrate=   0.1kbits/s speed=1.11x    
+Jibri 2026-12-27 04:20:54.049 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: frame=  104 fps= 34 q=15.0 size=       0kB time=00:00:03.32 bitrate=   0.1kbits/s speed=1.09x    
+Jibri 2026-12-27 04:20:54.049 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: frame=  120 fps= 34 q=15.0 size=       0kB time=00:00:03.85 bitrate=   0.1kbits/s speed=1.09x    
+Jibri 2026-12-27 04:20:55.049 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: frame=  134 fps= 33 q=15.0 size=       0kB time=00:00:04.31 bitrate=   0.1kbits/s speed=1.07x    
+Jibri 2026-12-27 04:20:55.049 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: frame=  150 fps= 33 q=17.0 size=       0kB time=00:00:04.83 bitrate=   0.1kbits/s speed=1.06x    
+Jibri 2026-12-27 04:20:56.049 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: frame=  165 fps= 33 q=15.0 size=       0kB time=00:00:05.34 bitrate=   0.1kbits/s speed=1.06x    
+Jibri 2026-12-27 04:20:56.049 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: frame=  180 fps= 32 q=15.0 size=       0kB time=00:00:05.85 bitrate=   0.1kbits/s speed=1.05x    
+Jibri 2026-12-27 04:20:57.049 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: frame=  196 fps= 32 q=15.0 size=       0kB time=00:00:06.36 bitrate=   0.1kbits/s speed=1.05x    
+Jibri 2026-12-27 04:20:57.050 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: frame=  210 fps= 32 q=15.0 size=       0kB time=00:00:06.87 bitrate=   0.1kbits/s speed=1.05x    
+Jibri 2026-12-27 04:20:58.050 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: frame=  225 fps= 32 q=15.0 size=       0kB time=00:00:07.33 bitrate=   0.1kbits/s speed=1.04x    
+Jibri 2026-12-27 04:20:58.050 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: frame=  240 fps= 32 q=15.0 size=       0kB time=00:00:07.84 bitrate=   0.0kbits/s speed=1.04x    
+Jibri 2026-12-27 04:20:59.050 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: frame=  256 fps= 32 q=17.0 size=       0kB time=00:00:08.36 bitrate=   0.0kbits/s speed=1.04x    
+Jibri 2026-12-27 04:20:59.050 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: frame=  271 fps= 32 q=15.0 size=       0kB time=00:00:08.87 bitrate=   0.0kbits/s speed=1.03x    
+Jibri 2026-12-27 04:21:00.050 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: frame=  286 fps= 31 q=15.0 size=       0kB time=00:00:09.38 bitrate=   0.0kbits/s speed=1.03x    
+Jibri 2026-12-27 04:21:00.050 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: frame=  302 fps= 31 q=15.0 size=       0kB time=00:00:09.90 bitrate=   0.0kbits/s speed=1.03x    
+Jibri 2026-12-27 04:21:01.051 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: frame=  317 fps= 31 q=15.0 size=       0kB time=00:00:10.40 bitrate=   0.0kbits/s speed=1.03x    
+Jibri 2026-12-27 04:21:01.051 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: frame=  331 fps= 31 q=15.0 size=       0kB time=00:00:10.91 bitrate=   0.0kbits/s speed=1.03x    
+Jibri 2026-12-27 04:21:02.051 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: frame=  346 fps= 31 q=15.0 size=       0kB time=00:00:11.42 bitrate=   0.0kbits/s speed=1.03x    
+Jibri 2026-12-27 04:21:02.051 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: frame=  361 fps= 31 q=15.0 size=       0kB time=00:00:11.88 bitrate=   0.0kbits/s speed=1.02x    
+Jibri 2026-12-27 04:21:02.248 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: frame=  377 fps= 31 q=15.0 size=       0kB time=00:00:12.40 bitrate=   0.0kbits/s speed=1.02x    
+Jibri 2026-12-27 04:21:02.248 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: frame=  378 fps= 31 q=-1.0 Lsize=     269kB time=00:00:12.56 bitrate= 175.4kbits/s speed=1.03x    
+Jibri 2026-12-27 04:21:02.248 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: video:65kB audio:192kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 4.549645%
+Jibri 2026-12-27 04:21:02.248 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x56ae0a96abc0] frame I:2     Avg QP:17.00  size: 10510
+Jibri 2026-12-27 04:21:02.248 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x56ae0a96abc0] frame P:376   Avg QP:15.13  size:   121
+Jibri 2026-12-27 04:21:02.248 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x56ae0a96abc0] mb I  I16..4: 100.0%  0.0%  0.0%
+Jibri 2026-12-27 04:21:02.248 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x56ae0a96abc0] mb P  I16..4:  0.0%  0.0%  0.0%  P16..4:  0.1%  0.0%  0.0%  0.0%  0.0%    skip:99.9%
+Jibri 2026-12-27 04:21:02.248 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x56ae0a96abc0] coded y,uvDC,uvAC intra: 3.5% 2.9% 2.7% inter: 0.0% 0.0% 0.0%
+Jibri 2026-12-27 04:21:02.248 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x56ae0a96abc0] i16 v,h,dc,p: 95%  2%  3%  0%
+Jibri 2026-12-27 04:21:02.248 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x56ae0a96abc0] i8c dc,h,v,p: 96%  1%  2%  0%
+Jibri 2026-12-27 04:21:02.248 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x56ae0a96abc0] kb/s:42.13
+Jibri 2026-12-27 04:21:02.248 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: [aac @ 0x56ae0a96c280] Qavg: 31760.383
+Jibri 2026-12-27 04:21:02.248 INFO: [65] JibriSubprocess.launch$lambda$1$0#61: Exiting normally, received signal 2.
+Jibri 2026-12-27 04:21:11.389 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: ffmpeg version 5.1.9-0+deb12u1 Copyright (c) 2000-2026 the FFmpeg developers
+Jibri 2026-12-27 04:21:11.390 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:   built with gcc 12 (Debian 12.2.0-14+deb12u1)
+Jibri 2026-12-27 04:21:11.460 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:   configuration: --prefix=/usr --extra-version=0+deb12u1 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --enable-gnutls --enable-ladspa --enable-libaom --enable-libass --enable-libbluray --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libjack --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-libpulse --enable-librabbitmq --enable-librist --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-libzmq --enable-libzvbi --enable-lv2 --enable-omx --enable-openal --enable-opencl --enable-opengl --enable-sdl2 --disable-sndio --enable-libjxl --enable-pocketsphinx --enable-librsvg --enable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-libx264 --enable-libplacebo --enable-librav1e --enable-shared
+Jibri 2026-12-27 04:21:11.460 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:   libavutil      57. 28.100 / 57. 28.100
+Jibri 2026-12-27 04:21:11.460 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:   libavcodec     59. 37.100 / 59. 37.100
+Jibri 2026-12-27 04:21:11.460 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:   libavformat    59. 27.100 / 59. 27.100
+Jibri 2026-12-27 04:21:11.460 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:   libavdevice    59.  7.100 / 59.  7.100
+Jibri 2026-12-27 04:21:11.460 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:   libavfilter     8. 44.100 /  8. 44.100
+Jibri 2026-12-27 04:21:11.460 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:   libswscale      6.  7.100 /  6.  7.100
+Jibri 2026-12-27 04:21:11.460 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:   libswresample   4.  7.100 /  4.  7.100
+Jibri 2026-12-27 04:21:11.460 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:   libpostproc    56.  6.100 / 56.  6.100
+Jibri 2026-12-27 04:21:11.460 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: [x11grab @ 0x5d2e9e36ee80] Stream #0: not enough frames to estimate rate; consider increasing probesize
+Jibri 2026-12-27 04:21:11.460 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: Input #0, x11grab, from ':0.0+0,0':
+Jibri 2026-12-27 04:21:11.460 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:   Duration: N/A, start: 1798327271.423899, bitrate: 884736 kb/s
+Jibri 2026-12-27 04:21:12.460 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:   Stream #0:0: Video: rawvideo (BGR[0] / 0x524742), bgr0, 1280x720, 884736 kb/s, 30 fps, 1000k tbr, 1000k tbn
+Jibri 2026-12-27 04:21:12.530 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: Guessed Channel Layout for Input Stream #1.0 : stereo
+Jibri 2026-12-27 04:21:12.531 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: Input #1, pulse, from 'default':
+Jibri 2026-12-27 04:21:12.531 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:   Duration: N/A, start: 1798327272.095488, bitrate: 1536 kb/s
+Jibri 2026-12-27 04:21:12.531 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:   Stream #1:0: Audio: pcm_s16le, 48000 Hz, stereo, s16, 1536 kb/s
+Jibri 2026-12-27 04:21:12.531 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: timestamp is deprecated, set the 'creation_time' metadata tag instead.
+Jibri 2026-12-27 04:21:12.531 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: Stream mapping:
+Jibri 2026-12-27 04:21:12.531 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:   Stream #0:0 -> #0:0 (rawvideo (native) -> h264 (libx264))
+Jibri 2026-12-27 04:21:12.531 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:   Stream #1:0 -> #0:1 (pcm_s16le (native) -> aac (native))
+Jibri 2026-12-27 04:21:12.531 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: Press [q] to stop, [?] for help
+Jibri 2026-12-27 04:21:12.531 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x5d2e9e387bc0] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2 AVX512
+Jibri 2026-12-27 04:21:12.531 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x5d2e9e387bc0] profile Constrained Baseline, level 3.1, 4:2:0, 8-bit
+Jibri 2026-12-27 04:21:13.532 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x5d2e9e387bc0] 264 - core 164 r3095 baee400 - H.264/MPEG-4 AVC codec - Copyleft 2003-2022 - http://www.videolan.org/x264.html - options: cabac=0 ref=1 deblock=0:0:0 analyse=0:0 me=dia subme=0 psy=1 psy_rd=1.00:0.00 mixed_ref=0 me_range=16 chroma_me=1 trellis=0 8x8dct=0 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=0 threads=3 lookahead_threads=1 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=0 weightp=0 keyint=250 keyint_min=25 scenecut=0 intra_refresh=0 rc=crf mbtree=0 crf=25.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=0
+Jibri 2026-12-27 04:21:13.533 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: Output #0, mp4, to '/config/recordings/965cf4a2-ce98-4d5b-b1c7-4badad081f44/testing_2026-12-27-04-21-09.mp4':
+Jibri 2026-12-27 04:21:13.533 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:   Metadata:
+Jibri 2026-12-27 04:21:13.533 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:     creation_time   : 2026-12-26T23:21:12+0000
+Jibri 2026-12-27 04:21:13.533 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:     encoder         : Lavf59.27.100
+Jibri 2026-12-27 04:21:13.533 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:   Stream #0:0: Video: h264 (avc1 / 0x31637661), yuv420p(tv, progressive), 1280x720, q=2-31, 30 fps, 15360 tbn
+Jibri 2026-12-27 04:21:13.533 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:     Metadata:
+Jibri 2026-12-27 04:21:13.533 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:       encoder         : Lavc59.37.100 libx264
+Jibri 2026-12-27 04:21:13.533 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:     Side data:
+Jibri 2026-12-27 04:21:13.533 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:       cpb: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+Jibri 2026-12-27 04:21:13.533 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:   Stream #0:1: Audio: aac (LC) (mp4a / 0x6134706D), 44100 Hz, stereo, fltp, 128 kb/s
+Jibri 2026-12-27 04:21:13.533 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:     Metadata:
+Jibri 2026-12-27 04:21:13.533 INFO: [70] JibriSubprocess.launch$lambda$1$0#61:       encoder         : Lavc59.37.100 aac
+Jibri 2026-12-27 04:21:13.533 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=    1 fps=0.0 q=0.0 size=       0kB time=00:00:00.00 bitrate=N/A speed=   0x    
+Jibri 2026-12-27 04:21:13.533 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=   29 fps=0.0 q=15.0 size=       0kB time=00:00:00.81 bitrate=   0.5kbits/s speed=1.52x    
+Jibri 2026-12-27 04:21:14.533 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=   45 fps= 43 q=15.0 size=       0kB time=00:00:01.33 bitrate=   0.3kbits/s speed=1.29x    
+Jibri 2026-12-27 04:21:14.533 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=   58 fps= 38 q=15.0 size=       0kB time=00:00:01.83 bitrate=   0.2kbits/s speed=1.19x    
+Jibri 2026-12-27 04:21:15.533 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=   74 fps= 36 q=15.0 size=       0kB time=00:00:02.34 bitrate=   0.2kbits/s speed=1.14x    
+Jibri 2026-12-27 04:21:15.533 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=   89 fps= 35 q=15.0 size=       0kB time=00:00:02.80 bitrate=   0.1kbits/s speed= 1.1x    
+Jibri 2026-12-27 04:21:16.533 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=  104 fps= 34 q=15.0 size=       0kB time=00:00:03.32 bitrate=   0.1kbits/s speed=1.09x    
+Jibri 2026-12-27 04:21:16.534 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=  120 fps= 34 q=15.0 size=       0kB time=00:00:03.85 bitrate=   0.1kbits/s speed=1.08x    
+Jibri 2026-12-27 04:21:17.534 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=  136 fps= 33 q=15.0 size=       0kB time=00:00:04.36 bitrate=   0.1kbits/s speed=1.08x    
+Jibri 2026-12-27 04:21:17.534 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=  150 fps= 33 q=15.0 size=       0kB time=00:00:04.87 bitrate=   0.1kbits/s speed=1.07x    
+Jibri 2026-12-27 04:21:18.534 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=  165 fps= 33 q=15.0 size=       0kB time=00:00:05.34 bitrate=   0.1kbits/s speed=1.05x    
+Jibri 2026-12-27 04:21:18.534 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=  180 fps= 32 q=15.0 size=       0kB time=00:00:05.85 bitrate=   0.1kbits/s speed=1.05x    
+Jibri 2026-12-27 04:21:19.534 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=  196 fps= 32 q=15.0 size=       0kB time=00:00:06.36 bitrate=   0.1kbits/s speed=1.05x    
+Jibri 2026-12-27 04:21:19.534 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=  211 fps= 32 q=15.0 size=       0kB time=00:00:06.87 bitrate=   0.1kbits/s speed=1.04x    
+Jibri 2026-12-27 04:21:20.535 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=  226 fps= 32 q=15.0 size=       0kB time=00:00:07.38 bitrate=   0.1kbits/s speed=1.04x    
+Jibri 2026-12-27 04:21:20.535 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=  242 fps= 32 q=15.0 size=       0kB time=00:00:07.90 bitrate=   0.0kbits/s speed=1.04x    
+Jibri 2026-12-27 04:21:21.535 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=  257 fps= 32 q=16.0 size=       0kB time=00:00:08.40 bitrate=   0.0kbits/s speed=1.04x    
+Jibri 2026-12-27 04:21:21.535 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=  271 fps= 31 q=15.0 size=       0kB time=00:00:08.91 bitrate=   0.0kbits/s speed=1.04x    
+Jibri 2026-12-27 04:21:22.535 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=  286 fps= 31 q=15.0 size=       0kB time=00:00:09.38 bitrate=   0.0kbits/s speed=1.03x    
+Jibri 2026-12-27 04:21:22.536 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=  302 fps= 31 q=16.0 size=       0kB time=00:00:09.90 bitrate=   0.0kbits/s speed=1.03x    
+Jibri 2026-12-27 04:21:23.536 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=  317 fps= 31 q=15.0 size=       0kB time=00:00:10.40 bitrate=   0.0kbits/s speed=1.03x    
+Jibri 2026-12-27 04:21:23.536 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=  332 fps= 31 q=15.0 size=       0kB time=00:00:10.91 bitrate=   0.0kbits/s speed=1.03x    
+Jibri 2026-12-27 04:21:24.536 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=  348 fps= 31 q=15.0 size=       0kB time=00:00:11.43 bitrate=   0.0kbits/s speed=1.03x    
+Jibri 2026-12-27 04:21:24.536 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=  363 fps= 31 q=15.0 size=     256kB time=00:00:11.93 bitrate= 175.7kbits/s speed=1.03x    
+Jibri 2026-12-27 04:21:25.536 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=  378 fps= 31 q=15.0 size=     256kB time=00:00:12.44 bitrate= 168.5kbits/s speed=1.03x    
+Jibri 2026-12-27 04:21:25.536 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=  392 fps= 31 q=15.0 size=     256kB time=00:00:12.91 bitrate= 162.5kbits/s speed=1.02x    
+Jibri 2026-12-27 04:21:26.537 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=  407 fps= 31 q=15.0 size=     256kB time=00:00:13.42 bitrate= 156.3kbits/s speed=1.02x    
+Jibri 2026-12-27 04:21:26.537 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=  423 fps= 31 q=15.0 size=     256kB time=00:00:13.93 bitrate= 150.5kbits/s speed=1.02x    
+Jibri 2026-12-27 04:21:27.537 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=  438 fps= 31 q=15.0 size=     256kB time=00:00:14.44 bitrate= 145.2kbits/s speed=1.02x    
+Jibri 2026-12-27 04:21:27.537 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=  453 fps= 31 q=15.0 size=     256kB time=00:00:14.95 bitrate= 140.3kbits/s speed=1.02x    
+Jibri 2026-12-27 04:21:28.537 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=  467 fps= 31 q=15.0 size=     256kB time=00:00:15.46 bitrate= 135.6kbits/s speed=1.02x    
+Jibri 2026-12-27 04:21:28.537 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=  483 fps= 31 q=15.0 size=     256kB time=00:00:15.97 bitrate= 131.3kbits/s speed=1.02x    
+Jibri 2026-12-27 04:21:29.537 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=  498 fps= 31 q=15.0 size=     256kB time=00:00:16.48 bitrate= 127.2kbits/s speed=1.02x    
+Jibri 2026-12-27 04:21:29.538 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=  513 fps= 31 q=15.0 size=     256kB time=00:00:16.95 bitrate= 123.7kbits/s speed=1.02x    
+Jibri 2026-12-27 04:21:30.538 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=  529 fps= 31 q=15.0 size=     256kB time=00:00:17.46 bitrate= 120.1kbits/s speed=1.02x    
+Jibri 2026-12-27 04:21:30.538 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=  544 fps= 31 q=15.0 size=     256kB time=00:00:17.97 bitrate= 116.7kbits/s speed=1.02x    
+Jibri 2026-12-27 04:21:31.376 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=  559 fps= 31 q=15.0 size=     256kB time=00:00:18.48 bitrate= 113.5kbits/s speed=1.02x    
+Jibri 2026-12-27 04:21:31.378 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=  575 fps= 31 q=15.0 size=     256kB time=00:00:19.00 bitrate= 110.4kbits/s speed=1.02x    
+Jibri 2026-12-27 04:21:31.378 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: frame=  579 fps= 31 q=-1.0 Lsize=     405kB time=00:00:19.26 bitrate= 172.1kbits/s speed=1.02x    
+Jibri 2026-12-27 04:21:31.378 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: video:92kB audio:296kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 4.452757%
+Jibri 2026-12-27 04:21:31.378 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x5d2e9e387bc0] frame I:3     Avg QP:15.33  size: 11110
+Jibri 2026-12-27 04:21:31.378 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x5d2e9e387bc0] frame P:576   Avg QP:15.13  size:   104
+Jibri 2026-12-27 04:21:31.378 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x5d2e9e387bc0] mb I  I16..4: 100.0%  0.0%  0.0%
+Jibri 2026-12-27 04:21:31.378 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x5d2e9e387bc0] mb P  I16..4:  0.0%  0.0%  0.0%  P16..4:  0.1%  0.0%  0.0%  0.0%  0.0%    skip:99.9%
+Jibri 2026-12-27 04:21:31.378 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x5d2e9e387bc0] coded y,uvDC,uvAC intra: 3.7% 2.8% 2.6% inter: 0.0% 0.0% 0.0%
+Jibri 2026-12-27 04:21:31.378 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x5d2e9e387bc0] i16 v,h,dc,p: 95%  2%  2%  0%
+Jibri 2026-12-27 04:21:31.378 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x5d2e9e387bc0] i8c dc,h,v,p: 97%  1%  2%  0%
+Jibri 2026-12-27 04:21:31.378 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: [libx264 @ 0x5d2e9e387bc0] kb/s:38.74
+Jibri 2026-12-27 04:21:31.378 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: [aac @ 0x5d2e9e389280] Qavg: 29522.559
+Jibri 2026-12-27 04:21:31.378 INFO: [70] JibriSubprocess.launch$lambda$1$0#61: Exiting normally, received signal 2.
